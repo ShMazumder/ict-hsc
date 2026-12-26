@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .b1 { font-size: 14px; font-weight: 900; fill: #047857; }
+      .b0 { font-size: 13.5px; font-weight: 600; fill: #94A3B8; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH3-19</text>
+  <rect x="1308" y="40" width="240" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1428" y="62" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.7.9  (pp. 107–108)</text>
+
+  <text x="52" y="114" class="sans title">3-to-8 Decoder: Binary Address → One Active Line</text>
+  <text x="52" y="143" class="sans subtitle">Exact reverse of an encoder: a 3-bit code (<tspan class="mono" font-weight="800">A₂ A₁ A₀</tspan>) switches ON exactly ONE of 8 output lines!</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- LEFT: TRUTH TABLE (CONSISTENT A2 MSB -> A0 LSB!) -->
+  <g transform="translate(52, 194)">
+    <rect width="632" height="876" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="592" height="6" rx="3" fill="#7C3AED"/>
+    <text x="28" y="44" class="sans" font-size="20" font-weight="800" fill="#0F172A">1. Truth Table (Spotlight: 101₂ → Q₅ = 1)</text>
+    <text x="28" y="68" class="sans" font-size="13" font-weight="700" fill="#6D28D9">Consistent ordering: A₂ = MSB, A₁ = middle, A₀ = LSB</text>
+
+    <g transform="translate(26, 94)">
+      <rect width="580" height="642" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="580" height="50" rx="14" fill="#F1F5F9"/><rect y="36" width="580" height="14" fill="#F1F5F9"/>
+      <!-- Row 5 highlight: y = 50 + 5*74 = 420 -->
+      <rect x="2" y="420" width="576" height="74" fill="#ECFDF5"/>
+      <line x1="186" y1="0" x2="186" y2="642" stroke="#7C3AED" stroke-width="2"/>
+      <line x1="0" y1="50" x2="580" y2="50" stroke="#CBD5E1" stroke-width="1.5"/>
+
+      <g class="mono" font-size="13" font-weight="800" text-anchor="middle" fill="#334155">
+        <text x="34" y="31" fill="#6D28D9">A₂</text><text x="93" y="31" fill="#6D28D9">A₁</text><text x="152" y="31" fill="#6D28D9">A₀</text>
+        <text x="214" y="31">Q₀</text><text x="263" y="31">Q₁</text><text x="312" y="31">Q₂</text><text x="361" y="31">Q₃</text>
+        <text x="410" y="31">Q₄</text><text x="459" y="31" fill="#047857">Q₅</text><text x="508" y="31">Q₆</text><text x="556" y="31">Q₇</text>
+      </g>
+
+      <g stroke="#E2E8F0">
+        <line x1="0" y1="124" x2="580" y2="124"/><line x1="0" y1="198" x2="580" y2="198"/>
+        <line x1="0" y1="272" x2="580" y2="272"/><line x1="0" y1="346" x2="580" y2="346"/>
+        <line x1="0" y1="420" x2="580" y2="420" stroke="#10B981" stroke-width="1.5"/>
+        <line x1="0" y1="494" x2="580" y2="494" stroke="#10B981" stroke-width="1.5"/>
+        <line x1="0" y1="568" x2="580" y2="568"/>
+      </g>
+
+      <g class="mono" text-anchor="middle">
+        <!-- 000 -> Q0 -->
+        <text x="34" y="92" class="b0">0</text><text x="93" y="92" class="b0">0</text><text x="152" y="92" class="b0">0</text>
+        <text x="214" y="92" class="b1">1</text><text x="263" y="92" class="b0">0</text><text x="312" y="92" class="b0">0</text><text x="361" y="92" class="b0">0</text><text x="410" y="92" class="b0">0</text><text x="459" y="92" class="b0">0</text><text x="508" y="92" class="b0">0</text><text x="556" y="92" class="b0">0</text>
+        <!-- 001 -> Q1 -->
+        <text x="34" y="166" class="b0">0</text><text x="93" y="166" class="b0">0</text><text x="152" y="166" class="b1">1</text>
+        <text x="214" y="166" class="b0">0</text><text x="263" y="166" class="b1">1</text><text x="312" y="166" class="b0">0</text><text x="361" y="166" class="b0">0</text><text x="410" y="166" class="b0">0</text><text x="459" y="166" class="b0">0</text><text x="508" y="166" class="b0">0</text><text x="556" y="166" class="b0">0</text>
+        <!-- 010 -> Q2 -->
+        <text x="34" y="240" class="b0">0</text><text x="93" y="240" class="b1">1</text><text x="152" y="240" class="b0">0</text>
+        <text x="214" y="240" class="b0">0</text><text x="263" y="240" class="b0">0</text><text x="312" y="240" class="b1">1</text><text x="361" y="240" class="b0">0</text><text x="410" y="240" class="b0">0</text><text x="459" y="240" class="b0">0</text><text x="508" y="240" class="b0">0</text><text x="556" y="240" class="b0">0</text>
+        <!-- 011 -> Q3 -->
+        <text x="34" y="314" class="b0">0</text><text x="93" y="314" class="b1">1</text><text x="152" y="314" class="b1">1</text>
+        <text x="214" y="314" class="b0">0</text><text x="263" y="314" class="b0">0</text><text x="312" y="314" class="b0">0</text><text x="361" y="314" class="b1">1</text><text x="410" y="314" class="b0">0</text><text x="459" y="314" class="b0">0</text><text x="508" y="314" class="b0">0</text><text x="556" y="314" class="b0">0</text>
+        <!-- 100 -> Q4 -->
+        <text x="34" y="388" class="b1">1</text><text x="93" y="388" class="b0">0</text><text x="152" y="388" class="b0">0</text>
+        <text x="214" y="388" class="b0">0</text><text x="263" y="388" class="b0">0</text><text x="312" y="388" class="b0">0</text><text x="361" y="388" class="b0">0</text><text x="410" y="388" class="b1">1</text><text x="459" y="388" class="b0">0</text><text x="508" y="388" class="b0">0</text><text x="556" y="388" class="b0">0</text>
+        <!-- 101 -> Q5 (SPOTLIGHT!) -->
+        <text x="34" y="462" class="b1">1</text><text x="93" y="462" class="b0">0</text><text x="152" y="462" class="b1">1</text>
+        <text x="214" y="462" class="b0">0</text><text x="263" y="462" class="b0">0</text><text x="312" y="462" class="b0">0</text><text x="361" y="462" class="b0">0</text><text x="410" y="462" class="b0">0</text>
+        <rect x="443" y="442" width="32" height="28" rx="6" fill="#10B981"/><text x="459" y="462" fill="#FFFFFF" font-size="14.5" font-weight="900">1</text>
+        <text x="508" y="462" class="b0">0</text><text x="556" y="462" class="b0">0</text>
+        <!-- 110 -> Q6 -->
+        <text x="34" y="536" class="b1">1</text><text x="93" y="536" class="b1">1</text><text x="152" y="536" class="b0">0</text>
+        <text x="214" y="536" class="b0">0</text><text x="263" y="536" class="b0">0</text><text x="312" y="536" class="b0">0</text><text x="361" y="536" class="b0">0</text><text x="410" y="536" class="b0">0</text><text x="459" y="536" class="b0">0</text><text x="508" y="536" class="b1">1</text><text x="556" y="536" class="b0">0</text>
+        <!-- 111 -> Q7 -->
+        <text x="34" y="610" class="b1">1</text><text x="93" y="610" class="b1">1</text><text x="152" y="610" class="b1">1</text>
+        <text x="214" y="610" class="b0">0</text><text x="263" y="610" class="b0">0</text><text x="312" y="610" class="b0">0</text><text x="361" y="610" class="b0">0</text><text x="410" y="610" class="b0">0</text><text x="459" y="610" class="b0">0</text><text x="508" y="610" class="b0">0</text><text x="556" y="610" class="b1">1</text>
+      </g>
+    </g>
+
+    <rect x="26" y="758" width="580" height="92" rx="14" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="46" y="788" class="sans" font-size="13.5" font-weight="800" fill="#5B21B6">Errata fixed vs. Textbook Fig. 3.17:</text>
+    <text x="46" y="812" class="sans" font-size="12.5" font-weight="500" fill="#475569">Textbook p. 107 table lists A₂ as MSB, while Fig. 3.17 flips A₀ as MSB.</text>
+    <text x="46" y="832" class="sans" font-size="12.5" font-weight="700" fill="#6D28D9">Here, A₂ (MSB) → A₀ (LSB) is 100% consistent in both table &amp; circuit!</text>
+  </g>
+
+  <!-- RIGHT: 8 THREE-INPUT AND GATES SCHEMATIC -->
+  <g transform="translate(708, 194)">
+    <rect width="840" height="876" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="800" height="6" rx="3" fill="#2563EB"/>
+    <text x="32" y="44" class="sans" font-size="20" font-weight="800" fill="#0F172A">2. Logic Circuit  (8 Three-Input AND Gates)</text>
+    <text x="32" y="68" class="sans" font-size="13" font-weight="600" fill="#64748B">Each gate fires ONLY for its own exact 3-bit pattern. Active path shown: 101₂ → Q₅!</text>
+
+    <g transform="translate(32, 102)">
+      <!-- 6 Vertical Rails: A2, ~A2, A1, ~A1, A0, ~A0 -->
+      <!-- x = 36, 90 | 158, 212 | 280, 334 -->
+      <g class="mono" font-size="14" font-weight="900" text-anchor="middle">
+        <text x="36" y="18" fill="#1D4ED8">A₂</text>
+        <text x="90" y="18" fill="#64748B">A₂</text><line x1="81" y1="2" x2="99" y2="2" stroke="#64748B" stroke-width="2.2"/>
+        <text x="158" y="18" fill="#0F766E">A₁</text>
+        <text x="212" y="18" fill="#64748B">A₁</text><line x1="203" y1="2" x2="221" y2="2" stroke="#64748B" stroke-width="2.2"/>
+        <text x="280" y="18" fill="#6D28D9">A₀</text>
+        <text x="334" y="18" fill="#64748B">A₀</text><line x1="325" y1="2" x2="343" y2="2" stroke="#64748B" stroke-width="2.2"/>
+
+        <text x="36" y="38" font-size="11" fill="#10B981">(1)</text>
+        <text x="90" y="38" font-size="11" fill="#94A3B8">(0)</text>
+        <text x="158" y="38" font-size="11" fill="#94A3B8">(0)</text>
+        <text x="212" y="38" font-size="11" fill="#10B981">(1)</text>
+        <text x="280" y="38" font-size="11" fill="#10B981">(1)</text>
+        <text x="334" y="38" font-size="11" fill="#94A3B8">(0)</text>
+      </g>
+
+      <!-- Tiny inverter bars at top -->
+      <g stroke-width="2.8">
+        <line x1="36" y1="48" x2="36" y2="740" stroke="#10B981"/>
+        <line x1="90" y1="48" x2="90" y2="740" stroke="#CBD5E1"/>
+        <line x1="158" y1="48" x2="158" y2="740" stroke="#CBD5E1"/>
+        <line x1="212" y1="48" x2="212" y2="740" stroke="#10B981"/>
+        <line x1="280" y1="48" x2="280" y2="740" stroke="#10B981"/>
+        <line x1="334" y1="48" x2="334" y2="740" stroke="#CBD5E1"/>
+      </g>
+
+      <!-- 8 AND gates stacked vertically: step 86px starting y=64 -->
+      <!-- Helper layout: gate x=440..500, out=500..570, label x=582 -->
+      <!-- Q0 (000): ~A2(90), ~A1(212), ~A0(334) -->
+      <g transform="translate(0, 64)">
+        <line x1="90" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="90" cy="14" r="4" fill="#64748B"/>
+        <line x1="212" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="212" cy="30" r="4" fill="#64748B"/>
+        <line x1="334" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="334" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₀ = 0   <tspan font-size="12" fill="#94A3B8">(000: Ā₂Ā₁Ā₀)</tspan></text>
+      </g>
+      <!-- Q1 (001): ~A2(90), ~A1(212), A0(280) -->
+      <g transform="translate(0, 150)">
+        <line x1="90" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="90" cy="14" r="4" fill="#64748B"/>
+        <line x1="212" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="212" cy="30" r="4" fill="#64748B"/>
+        <line x1="280" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="280" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₁ = 0   <tspan font-size="12" fill="#94A3B8">(001: Ā₂Ā₁A₀)</tspan></text>
+      </g>
+      <!-- Q2 (010): ~A2(90), A1(158), ~A0(334) -->
+      <g transform="translate(0, 236)">
+        <line x1="90" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="90" cy="14" r="4" fill="#64748B"/>
+        <line x1="158" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="158" cy="30" r="4" fill="#64748B"/>
+        <line x1="334" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="334" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₂ = 0   <tspan font-size="12" fill="#94A3B8">(010: Ā₂A₁Ā₀)</tspan></text>
+      </g>
+      <!-- Q3 (011): ~A2(90), A1(158), A0(280) -->
+      <g transform="translate(0, 322)">
+        <line x1="90" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="90" cy="14" r="4" fill="#64748B"/>
+        <line x1="158" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="158" cy="30" r="4" fill="#64748B"/>
+        <line x1="280" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="280" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₃ = 0   <tspan font-size="12" fill="#94A3B8">(011: Ā₂A₁A₀)</tspan></text>
+      </g>
+      <!-- Q4 (100): A2(36), ~A1(212), ~A0(334) -->
+      <g transform="translate(0, 408)">
+        <line x1="36" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="36" cy="14" r="4" fill="#64748B"/>
+        <line x1="212" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="212" cy="30" r="4" fill="#64748B"/>
+        <line x1="334" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="334" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₄ = 0   <tspan font-size="12" fill="#94A3B8">(100: A₂Ā₁Ā₀)</tspan></text>
+      </g>
+      <!-- Q5 (101) HIGHLIGHTED: A2(36), ~A1(212), A0(280) -->
+      <g transform="translate(0, 494)">
+        <rect x="424" y="-6" width="352" height="72" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+        <line x1="36" y1="14" x2="440" y2="14" stroke="#10B981" stroke-width="3"/><circle cx="36" cy="14" r="5" fill="#10B981"/>
+        <line x1="212" y1="30" x2="440" y2="30" stroke="#10B981" stroke-width="3"/><circle cx="212" cy="30" r="5" fill="#10B981"/>
+        <line x1="280" y1="46" x2="440" y2="46" stroke="#10B981" stroke-width="3"/><circle cx="280" cy="46" r="5" fill="#10B981"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#10B981" stroke="#047857" stroke-width="3"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#FFFFFF">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#10B981" stroke-width="3.5"/>
+        <text x="556" y="35" class="mono" font-size="15" font-weight="900" fill="#047857">Q₅ = 1 ★  <tspan font-size="12">(101: A₂Ā₁A₀)</tspan></text>
+      </g>
+      <!-- Q6 (110): A2(36), A1(158), ~A0(334) -->
+      <g transform="translate(0, 580)">
+        <line x1="36" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="36" cy="14" r="4" fill="#64748B"/>
+        <line x1="158" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="158" cy="30" r="4" fill="#64748B"/>
+        <line x1="334" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="334" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₆ = 0   <tspan font-size="12" fill="#94A3B8">(110: A₂A₁Ā₀)</tspan></text>
+      </g>
+      <!-- Q7 (111): A2(36), A1(158), A0(280) -->
+      <g transform="translate(0, 666)">
+        <line x1="36" y1="14" x2="440" y2="14" stroke="#94A3B8" stroke-width="2"/><circle cx="36" cy="14" r="4" fill="#64748B"/>
+        <line x1="158" y1="30" x2="440" y2="30" stroke="#94A3B8" stroke-width="2"/><circle cx="158" cy="30" r="4" fill="#64748B"/>
+        <line x1="280" y1="46" x2="440" y2="46" stroke="#94A3B8" stroke-width="2"/><circle cx="280" cy="46" r="4" fill="#64748B"/>
+        <path d="M440 4 L472 4 A26 26 0 0 1 472 56 L440 56 Z" fill="#F8FAFC" stroke="#64748B" stroke-width="2.6"/>
+        <text x="464" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#475569">AND</text>
+        <line x1="498" y1="30" x2="544" y2="30" stroke="#94A3B8" stroke-width="2.4"/>
+        <text x="556" y="35" class="mono" font-size="14" font-weight="800" fill="#475569">Q₇ = 0   <tspan font-size="12" fill="#94A3B8">(111: A₂A₁A₀)</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1096" width="1496" height="66" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1135" class="sans caption">A decoder unpacks an n-bit binary number back into one specific active line — used to pick memory slots or display digits.</text>
+  <text x="1520" y="1135" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

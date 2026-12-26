@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH3-11</text>
+  <rect x="1340" y="36" width="208" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1444" y="57" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.6.2  (p. 93)</text>
+
+  <text x="52" y="106" class="sans title">UTF-8, UTF-16, UTF-32 &amp; Bangla Unicode</text>
+  <text x="52" y="133" class="sans subtitle">Three ways to store Unicode characters in bytes — UTF-8 keeps English tiny while supporting Bangla &amp; every script.</text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- LEFT: 3 Encoding Cards -->
+  <g transform="translate(52, 184)">
+    <!-- UTF-8 -->
+    <rect width="836" height="196" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2.2" filter="url(#sh)"/>
+    <rect x="20" y="0" width="796" height="6" rx="3" fill="#10B981"/>
+    <text x="28" y="42" class="sans" font-size="22" font-weight="900" fill="#047857">UTF-8</text>
+    <rect x="116" y="21" width="170" height="26" rx="13" fill="#ECFDF5"/>
+    <text x="201" y="39" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#065F46">★ Standard for Web &amp; Email</text>
+    <text x="808" y="40" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#047857">1 to 4 bytes / char</text>
+
+    <text x="28" y="72" class="sans" font-size="13.5" font-weight="600" fill="#475569">Variable size — saves huge space for English, expands cleanly for Bangla &amp; Emoji:</text>
+
+    <!-- Visual byte bars -->
+    <g transform="translate(28, 92)">
+      <text x="0" y="24" class="mono" font-size="16" font-weight="800" fill="#0F172A">'A'  (U+0041)</text>
+      <rect x="196" y="4" width="120" height="30" rx="8" fill="#10B981"/>
+      <text x="256" y="24" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFFFFF">1 byte (41)</text>
+
+      <text x="0" y="64" class="mono" font-size="16" font-weight="800" fill="#0F172A">'ক'  (U+0995)</text>
+      <rect x="196" y="44" width="110" height="30" rx="8" fill="#0D9488"/>
+      <rect x="312" y="44" width="110" height="30" rx="8" fill="#0D9488"/>
+      <rect x="428" y="44" width="110" height="30" rx="8" fill="#0D9488"/>
+      <text x="251" y="64" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFFFFF">E0</text>
+      <text x="367" y="64" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFFFFF">A6</text>
+      <text x="483" y="64" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFFFFF">95</text>
+      <text x="556" y="64" class="sans" font-size="13" font-weight="700" fill="#0F766E">(3 bytes)</text>
+    </g>
+
+    <!-- UTF-16 -->
+    <g transform="translate(0, 214)">
+      <rect width="836" height="176" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+      <rect x="20" y="0" width="796" height="6" rx="3" fill="#2563EB"/>
+      <text x="28" y="42" class="sans" font-size="22" font-weight="900" fill="#1D4ED8">UTF-16</text>
+      <text x="808" y="40" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#1D4ED8">2 or 4 bytes (1–2 16-bit units)</text>
+      <text x="28" y="72" class="sans" font-size="13.5" font-weight="500" fill="#475569">Uses 16-bit (<tspan class="mono" font-weight="700">short</tspan>) units — most common scripts fit in 2 bytes; emojis take 4 bytes.</text>
+
+      <g transform="translate(28, 92)">
+        <text x="0" y="24" class="mono" font-size="16" font-weight="800" fill="#0F172A">'A'  (U+0041)</text>
+        <rect x="196" y="4" width="220" height="30" rx="8" fill="#2563EB"/>
+        <text x="306" y="24" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFFFFF">2 bytes (00 41)</text>
+        <text x="434" y="24" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Errata note: Book p. 93 writes "1–2 bytes"</text>
+        <text x="434" y="40" class="sans" font-size="12.5" font-weight="600" fill="#64748B">(means 1–2 code units = 2–4 bytes).</text>
+      </g>
+    </g>
+
+    <!-- UTF-32 -->
+    <g transform="translate(0, 408)">
+      <rect width="836" height="176" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+      <rect x="20" y="0" width="796" height="6" rx="3" fill="#7C3AED"/>
+      <text x="28" y="42" class="sans" font-size="22" font-weight="900" fill="#6D28D9">UTF-32</text>
+      <text x="808" y="40" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#6D28D9">Always 4 bytes (fixed 32-bit)</text>
+      <text x="28" y="72" class="sans" font-size="13.5" font-weight="500" fill="#475569">Uses 32-bit (<tspan class="mono" font-weight="700">long</tspan>) units — simple direct lookup, but wastes RAM on English text.</text>
+
+      <g transform="translate(28, 92)">
+        <text x="0" y="24" class="mono" font-size="16" font-weight="800" fill="#0F172A">'A'  (U+0041)</text>
+        <rect x="196" y="4" width="440" height="30" rx="8" fill="#7C3AED"/>
+        <text x="416" y="24" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFFFFF">4 bytes  (00  00  00  41)</text>
+        <text x="28" y="60" class="sans" font-size="12.5" font-weight="700" fill="#5B21B6">Full Unicode Range:  U+0000  to  U+10FFFF  (fixes book typo "IOFFFF")</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT: BANGLA UNICODE BLOCK HIGHLIGHT (U+0980 - U+09FF) -->
+  <g transform="translate(916, 184)">
+    <rect width="632" height="584" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="592" height="6" rx="3" fill="#0D9488"/>
+    <text x="28" y="42" class="sans" font-size="21" font-weight="800" fill="#0F766E">Bangla Unicode Block</text>
+    <rect x="424" y="21" width="180" height="28" rx="14" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="514" y="40" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0F766E">U+0980 – U+09FF</text>
+    <text x="28" y="68" class="sans" font-size="13.5" font-weight="500" fill="#475569">Key characters from Textbook Table 3.5 (128 dedicated slots):</text>
+
+    <!-- 3×4 Clean Landmark Grid -->
+    <g transform="translate(28, 92)">
+      <!-- Row 1: Vowels -->
+      <text x="0" y="14" class="sans" font-size="12" font-weight="800" fill="#64748B">VOWELS</text>
+      <g transform="translate(0, 24)">
+        <rect width="132" height="106" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">অ</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0F766E">U+0985</text>
+      </g>
+      <g transform="translate(148, 24)">
+        <rect width="132" height="106" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">আ</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0F766E">U+0986</text>
+      </g>
+      <g transform="translate(296, 24)">
+        <rect width="132" height="106" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">ই</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0F766E">U+0987</text>
+      </g>
+      <g transform="translate(444, 24)">
+        <rect width="132" height="106" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">উ</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0F766E">U+0989</text>
+      </g>
+
+      <!-- Row 2: Consonants -->
+      <text x="0" y="160" class="sans" font-size="12" font-weight="800" fill="#64748B">CONSONANTS</text>
+      <g transform="translate(0, 170)">
+        <rect width="132" height="106" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#047857">ক</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#047857">U+0995</text>
+      </g>
+      <g transform="translate(148, 170)">
+        <rect width="132" height="106" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">খ</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#1D4ED8">U+0996</text>
+      </g>
+      <g transform="translate(296, 170)">
+        <rect width="132" height="106" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">গ</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#1D4ED8">U+0997</text>
+      </g>
+      <g transform="translate(444, 170)">
+        <rect width="132" height="106" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#0F172A">ম</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#1D4ED8">U+09AE</text>
+      </g>
+
+      <!-- Row 3: Bangla Digits -->
+      <text x="0" y="306" class="sans" font-size="12" font-weight="800" fill="#64748B">BANGLA DIGITS</text>
+      <g transform="translate(0, 316)">
+        <rect width="132" height="106" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#92400E">০</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#B45309">U+09E6</text>
+      </g>
+      <g transform="translate(148, 316)">
+        <rect width="132" height="106" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#92400E">১</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#B45309">U+09E7</text>
+      </g>
+      <g transform="translate(296, 316)">
+        <rect width="132" height="106" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#92400E">২</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#B45309">U+09E8</text>
+      </g>
+      <g transform="translate(444, 316)">
+        <rect width="132" height="106" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2"/>
+        <text x="66" y="58" text-anchor="middle" font-size="42" font-weight="800" fill="#92400E">৯</text>
+        <text x="66" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#B45309">U+09EF</text>
+      </g>
+
+      <rect x="0" y="438" width="576" height="32" rx="10" fill="#F1F5F9"/>
+      <text x="288" y="459" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#334155">HTML tip: Put &lt;meta charset="utf-8"&gt; in &lt;head&gt; so Bangla displays cleanly!</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">UTF-8 uses just 1 byte for English and 3 bytes for Bangla — making it the compact standard behind the modern web.</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

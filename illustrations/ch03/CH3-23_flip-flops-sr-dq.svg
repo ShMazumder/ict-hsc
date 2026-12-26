@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .pin { font-size: 14px; font-weight: 800; fill: #0F2A56; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0EA5E9"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#0F2A56"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH3-23</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 3  ·  NUMBER SYSTEMS &amp; DIGITAL DEVICES</text>
+  <rect x="1340" y="28" width="212" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1446" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§3.7.11  (pp. 110–112)</text>
+
+  <text x="48" y="98" class="sans title">Flip-Flops: SR Latch &amp; Clocked DQ Flip-Flop</text>
+  <text x="48" y="124" class="sans subtitle">The tiniest memory cell in a computer — feedback wires let two gates remember 1 bit (0 or 1) until the clock says update!</text>
+
+  <!-- ==================== LEFT: ACTIVE-LOW NAND SR LATCH ==================== -->
+  <g transform="translate(48, 150)">
+    <rect width="612" height="534" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="18" y="0" width="576" height="6" rx="3" fill="#7C3AED"/>
+    <text x="26" y="38" class="sans" font-size="18.5" font-weight="800" fill="#0F2A56">1. Active-Low NAND SR Latch  (Fig. 3.21)</text>
+    <text x="26" y="59" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Two cross-coupled NAND gates remember Q even after inputs stop!</text>
+
+    <!-- Cross-coupled NAND Latch -->
+    <g transform="translate(86, 86)">
+      <!-- Input x (top) & y (bottom) -->
+      <line x1="20" y1="30" x2="112" y2="30" stroke="#0EA5E9" stroke-width="3.2"/>
+      <text x="6" y="35" text-anchor="end" class="mono pin" fill="#0284C7">x</text>
+      <line x1="20" y1="166" x2="112" y2="166" stroke="#F97316" stroke-width="3.2"/>
+      <text x="6" y="171" text-anchor="end" class="mono pin" fill="#C2410C">y</text>
+
+      <!-- Top NAND -->
+      <path d="M112 16 L146 16 A30 30 0 0 1 146 76 L112 76 Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3.2"/>
+      <circle cx="185" cy="46" r="7.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3"/>
+      <text x="136" y="51" text-anchor="middle" class="sans" font-size="10.5" font-weight="900" fill="#5B21B6">NAND</text>
+
+      <!-- Bottom NAND -->
+      <path d="M112 120 L146 120 A30 30 0 0 1 146 180 L112 180 Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3.2"/>
+      <circle cx="185" cy="150" r="7.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3"/>
+      <text x="136" y="155" text-anchor="middle" class="sans" font-size="10.5" font-weight="900" fill="#5B21B6">NAND</text>
+
+      <!-- Cross feedback wires -->
+      <path d="M193 46 L256 46 L256 80 L78 120 L78 134 L112 134" fill="none" stroke="#16A34A" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M193 150 L256 150 L256 116 L78 76 L78 62 L112 62" fill="none" stroke="#0D9488" stroke-width="2.8" stroke-linejoin="round"/>
+
+      <!-- Outputs Q & Q-bar -->
+      <circle cx="256" cy="46" r="4.5" fill="#16A34A"/>
+      <line x1="256" y1="46" x2="342" y2="46" stroke="#16A34A" stroke-width="3.6"/>
+      <text x="354" y="52" class="mono" font-size="19" font-weight="900" fill="#15803D">Q</text>
+
+      <circle cx="256" cy="150" r="4.5" fill="#0D9488"/>
+      <line x1="256" y1="150" x2="342" y2="150" stroke="#0D9488" stroke-width="3.6"/>
+      <line x1="352" y1="133" x2="368" y2="133" stroke="#0F766E" stroke-width="2.8"/>
+      <text x="360" y="156" text-anchor="middle" class="mono" font-size="19" font-weight="900" fill="#0F766E">Q</text>
+    </g>
+
+    <!-- Truth Table -->
+    <g transform="translate(26, 298)">
+      <rect width="560" height="190" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="560" height="38" rx="12" fill="#0F2A56"/><rect y="24" width="560" height="14" fill="#0F2A56"/>
+      <rect x="2" y="38" width="556" height="38" fill="#FEE2E2" opacity="0.7"/>
+      <rect x="2" y="152" width="556" height="36" fill="#E0F2FE" opacity="0.7"/>
+      <line x1="0" y1="76" x2="560" y2="76" stroke="#E2E8F0"/>
+      <line x1="0" y1="114" x2="560" y2="114" stroke="#E2E8F0"/>
+      <line x1="0" y1="152" x2="560" y2="152" stroke="#E2E8F0"/>
+      <line x1="160" y1="0" x2="160" y2="190" stroke="#CBD5E1"/>
+      <line x1="320" y1="0" x2="320" y2="190" stroke="#CBD5E1"/>
+      <g class="mono" font-size="13.5" font-weight="800" text-anchor="middle" fill="#FFFFFF">
+        <text x="44" y="25">x</text><text x="116" y="25">y</text>
+        <text x="206" y="25" fill="#86EFAC">Q</text><text x="276" y="25" fill="#99F6E4">Q̄</text>
+        <text x="440" y="25">Memory Action</text>
+      </g>
+      <g class="mono" font-size="13.5" font-weight="800" text-anchor="middle">
+        <text x="44" y="62" fill="#DC2626">0</text><text x="116" y="62" fill="#DC2626">0</text><text x="206" y="62" fill="#DC2626">1</text><text x="276" y="62" fill="#DC2626">1</text><text x="440" y="62" class="sans" fill="#B91C1C">Invalid (not allowed!)</text>
+        <text x="44" y="100" fill="#DC2626">0</text><text x="116" y="100" fill="#15803D">1</text><text x="206" y="100" fill="#15803D">1</text><text x="276" y="100" fill="#64748B">0</text><text x="440" y="100" class="sans" fill="#15803D">Set  →  stores 1</text>
+        <text x="44" y="138" fill="#15803D">1</text><text x="116" y="138" fill="#DC2626">0</text><text x="206" y="138" fill="#64748B">0</text><text x="276" y="138" fill="#15803D">1</text><text x="440" y="138" class="sans" fill="#C2410C">Reset  →  stores 0</text>
+        <text x="44" y="176" fill="#0369A1">1</text><text x="116" y="176" fill="#0369A1">1</text><text x="206" y="176" fill="#0369A1">Q₀</text><text x="276" y="176" fill="#0369A1">Q̄₀</text><text x="440" y="176" class="sans" fill="#0369A1">Hold previous state!</text>
+      </g>
+    </g>
+    <text x="306" y="514" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#64748B">Errata fixed: Textbook p. 111 prints "!" for Q̄ and "`" for "1".</text>
+  </g>
+
+  <!-- ==================== RIGHT: CLOCKED DQ FLIP-FLOP ==================== -->
+  <g transform="translate(684, 150)">
+    <rect width="868" height="534" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="18" y="0" width="832" height="6" rx="3" fill="#0EA5E9"/>
+    <text x="26" y="38" class="sans" font-size="18.5" font-weight="800" fill="#0F2A56">2. Clocked DQ Flip-Flop  (Figs. 3.22–3.23)</text>
+    <text x="26" y="59" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Prevents the invalid (0,0) state and only copies D → Q when CLK = 1!</text>
+
+    <!-- Full 4-NAND + NOT DQ Schematic -->
+    <g transform="translate(56, 86)">
+      <!-- Input D & CLK -->
+      <text x="8" y="36" text-anchor="end" class="mono pin" fill="#0284C7">D</text>
+      <text x="8" y="114" text-anchor="end" class="mono pin" fill="#F97316">CLK</text>
+
+      <!-- D line top + branch through inverter to bottom gating NAND -->
+      <line x1="20" y1="30" x2="210" y2="30" stroke="#0EA5E9" stroke-width="3.2"/>
+      <circle cx="52" cy="30" r="4.5" fill="#0EA5E9"/>
+      <path d="M52 30 L52 190 L98 190" fill="none" stroke="#0EA5E9" stroke-width="2.8"/>
+      <!-- NOT inverter for D -->
+      <polygon points="98,174 98,206 130,190" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.8"/>
+      <circle cx="137" cy="190" r="6" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2.8"/>
+      <line x1="143" y1="190" x2="210" y2="190" stroke="#0EA5E9" stroke-width="3"/>
+
+      <!-- CLK line splits to both gating NANDs -->
+      <line x1="20" y1="108" x2="174" y2="108" stroke="#F97316" stroke-width="3.2"/>
+      <circle cx="174" cy="108" r="5" fill="#F97316"/>
+      <path d="M174 108 L174 62 L210 62 M174 108 L174 156 L210 156" fill="none" stroke="#F97316" stroke-width="3"/>
+
+      <!-- Gating NAND top -->
+      <path d="M210 16 L242 16 A30 30 0 0 1 242 76 L210 76 Z" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="3"/>
+      <circle cx="280" cy="46" r="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2.8"/>
+      <line x1="287" y1="46" x2="404" y2="46" stroke="#0F2A56" stroke-width="2.8"/>
+      <text x="342" y="38" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#0F2A56">x</text>
+
+      <!-- Gating NAND bottom -->
+      <path d="M210 142 L242 142 A30 30 0 0 1 242 202 L210 202 Z" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="3"/>
+      <circle cx="280" cy="172" r="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2.8"/>
+      <line x1="287" y1="172" x2="404" y2="172" stroke="#0F2A56" stroke-width="2.8"/>
+      <text x="342" y="164" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#0F2A56">y</text>
+
+      <!-- SR Latch Box Highlight -->
+      <rect x="366" y="4" width="290" height="212" rx="16" fill="#EDE9FE" opacity="0.38" stroke="#7C3AED" stroke-dasharray="6 4"/>
+      <text x="511" y="210" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#6D28D9">SR NAND Latch (same as left!)</text>
+
+      <!-- SR NAND top -->
+      <path d="M404 32 L434 32 A28 28 0 0 1 434 88 L404 88 Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/>
+      <circle cx="470" cy="60" r="7" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.8"/>
+
+      <!-- SR NAND bottom -->
+      <path d="M404 130 L434 130 A28 28 0 0 1 434 186 L404 186 Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/>
+      <circle cx="470" cy="158" r="7" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.8"/>
+
+      <!-- Cross links -->
+      <path d="M477 60 L542 60 L542 90 L382 132 L382 144 L404 144" fill="none" stroke="#16A34A" stroke-width="2.6"/>
+      <path d="M477 158 L542 158 L542 128 L382 86 L382 74 L404 74" fill="none" stroke="#0D9488" stroke-width="2.6"/>
+
+      <!-- Outputs -->
+      <circle cx="542" cy="60" r="4.5" fill="#16A34A"/>
+      <line x1="542" y1="60" x2="684" y2="60" stroke="#16A34A" stroke-width="3.6"/>
+      <text x="698" y="66" class="mono" font-size="20" font-weight="900" fill="#15803D">Q</text>
+
+      <circle cx="542" cy="158" r="4.5" fill="#0D9488"/>
+      <line x1="542" y1="158" x2="684" y2="158" stroke="#0D9488" stroke-width="3.6"/>
+      <line x1="697" y1="141" x2="713" y2="141" stroke="#0F766E" stroke-width="2.8"/>
+      <text x="705" y="164" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#0F766E">Q</text>
+    </g>
+
+    <!-- 3-Step Loading Trace (Fig. 3.23!) -->
+    <text x="26" y="346" class="sans" font-size="15.5" font-weight="800" fill="#0F2A56">3-Step Demo: How D = 1 Gets Loaded Into Q (Textbook Fig. 3.23)</text>
+
+    <g transform="translate(26, 362)">
+      <!-- Step 1 -->
+      <rect x="0" y="0" width="246" height="148" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect x="16" y="12" width="106" height="22" rx="11" fill="#0F2A56"/>
+      <text x="69" y="27" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#FFFFFF">STEP 1: WAIT</text>
+      <text x="16" y="62" class="mono" font-size="15" font-weight="800" fill="#0284C7">D = 1</text>
+      <text x="16" y="88" class="mono" font-size="15" font-weight="800" fill="#64748B">CLK = 0</text>
+      <rect x="134" y="46" width="94" height="52" rx="10" fill="#E2E8F0"/>
+      <text x="181" y="79" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#475569">Q = 0</text>
+      <text x="123" y="124" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#475569">Clock is OFF → door locked;</text>
+      <text x="123" y="139" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#475569">Q stays unchanged (0).</text>
+
+      <line x1="252" y1="74" x2="280" y2="74" stroke="#0EA5E9" stroke-width="3.5" marker-end="url(#arrB)"/>
+
+      <!-- Step 2 -->
+      <rect x="285" y="0" width="246" height="148" rx="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+      <rect x="301" y="12" width="124" height="22" rx="11" fill="#16A34A"/>
+      <text x="363" y="27" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#FFFFFF">STEP 2: PULSE!</text>
+      <text x="301" y="62" class="mono" font-size="15" font-weight="800" fill="#0284C7">D = 1</text>
+      <text x="301" y="88" class="mono" font-size="15" font-weight="900" fill="#EA580C">CLK = 1 ↑</text>
+      <rect x="419" y="46" width="94" height="52" rx="10" fill="#16A34A"/>
+      <text x="466" y="79" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">Q = 1</text>
+      <text x="408" y="124" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#166534">Clock ticks ON → gate opens</text>
+      <text x="408" y="139" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#166534">and copies D (1) into Q!</text>
+
+      <line x1="537" y1="74" x2="565" y2="74" stroke="#0EA5E9" stroke-width="3.5" marker-end="url(#arrB)"/>
+
+      <!-- Step 3 -->
+      <rect x="570" y="0" width="246" height="148" rx="14" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+      <rect x="586" y="12" width="120" height="22" rx="11" fill="#7C3AED"/>
+      <text x="646" y="27" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#FFFFFF">STEP 3: LOCKED</text>
+      <text x="586" y="62" class="mono" font-size="15" font-weight="800" fill="#DC2626">D = 0</text>
+      <text x="586" y="88" class="mono" font-size="15" font-weight="800" fill="#64748B">CLK = 0</text>
+      <rect x="704" y="46" width="94" height="52" rx="10" fill="#7C3AED"/>
+      <text x="751" y="79" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">Q = 1</text>
+      <text x="693" y="124" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#5B21B6">Even if D changes to 0,</text>
+      <text x="693" y="139" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#5B21B6">Q safely HOLDS 1!</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Each gate's output loops back into the other gate,</text>
+    <text x="20" y="90" class="sans ep-txt">trapping a <tspan class="mono" font-weight="700">0</tspan> or <tspan class="mono" font-weight="700">1</tspan> in place. The DQ Flip-Flop adds</text>
+    <text x="20" y="112" class="sans ep-txt">two gating NANDs controlled by <tspan class="mono" font-weight="700">CLK</tspan>, so new</text>
+    <text x="20" y="134" class="sans ep-txt">data only enters on a clock pulse.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Like a <tspan font-weight="700">camera shutter</tspan>: whatever scene (<tspan class="mono" font-weight="700">D</tspan>)</text>
+    <text x="527" y="90" class="sans ep-txt">stands in front changes constantly, but the photo</text>
+    <text x="527" y="112" class="sans ep-txt">(<tspan class="mono" font-weight="700">Q</tspan>) only updates the instant you press the</text>
+    <text x="527" y="134" class="sans ep-txt">shutter button (<tspan class="mono" font-weight="700">CLK = 1</tspan>)!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">1 Flip-Flop = 1 bit of memory.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Group 4 DQ Flip-Flops together and you build</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">registers (CH3-24) and binary counters (CH3-25)!</text>
+  </g>
+</svg>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .pin { font-size: 18px; font-weight: 800; fill: #0F172A; }
+      .b1 { font-size: 18px; font-weight: 900; fill: #047857; }
+      .b0 { font-size: 18px; font-weight: 800; fill: #B91C1C; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH3-20</text>
+  <rect x="1324" y="36" width="224" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1436" y="57" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.7.10  (p. 108)</text>
+
+  <text x="52" y="106" class="sans title">Half Adder: Adding Two Single Bits</text>
+  <text x="52" y="133" class="sans subtitle">The simplest arithmetic circuit inside every CPU — just 1 XOR gate (Sum) and 1 AND gate (Carry)!</text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- PANEL 1: BLOCK DIAGRAM (Left) -->
+  <g transform="translate(52, 186)">
+    <rect width="380" height="590" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="340" height="7" rx="3.5" fill="#7C3AED"/>
+    <text x="28" y="46" class="sans" font-size="20" font-weight="800" fill="#0F172A">1. Block Diagram</text>
+    <text x="28" y="68" class="sans" font-size="13.5" font-weight="500" fill="#64748B">Inputs &amp; outputs at a glance</text>
+
+    <!-- HA Block -->
+    <g transform="translate(106, 174)">
+      <line x1="-54" y1="54" x2="0" y2="54" stroke="#2563EB" stroke-width="4"/>
+      <line x1="-54" y1="138" x2="0" y2="138" stroke="#0D9488" stroke-width="4"/>
+      <text x="-66" y="60" text-anchor="end" class="mono pin" fill="#2563EB">x</text>
+      <text x="-66" y="144" text-anchor="end" class="mono pin" fill="#0D9488">y</text>
+
+      <rect width="168" height="192" rx="20" fill="#F5F3FF" stroke="#7C3AED" stroke-width="4"/>
+      <text x="84" y="92" text-anchor="middle" class="sans" font-size="28" font-weight="900" fill="#5B21B6">HA</text>
+      <text x="84" y="118" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#6D28D9">Half Adder</text>
+
+      <line x1="168" y1="54" x2="222" y2="54" stroke="#0D9488" stroke-width="4"/>
+      <line x1="168" y1="138" x2="222" y2="138" stroke="#F59E0B" stroke-width="4"/>
+      <text x="232" y="59" class="mono pin" fill="#0F766E">S</text>
+      <text x="232" y="143" class="mono pin" fill="#B45309">C</text>
+    </g>
+
+    <rect x="28" y="424" width="324" height="134" rx="14" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="190" y="454" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#92400E">Why only "Half"?</text>
+    <text x="190" y="482" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#78350F">It has NO Carry-In pin — so it can't</text>
+    <text x="190" y="502" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#78350F">accept a carry from a previous column.</text>
+    <text x="190" y="532" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#B45309">Next: Full Adder (CH3-21 →)</text>
+  </g>
+
+  <!-- PANEL 2: INSIDE THE HALF ADDER (Center) -->
+  <g transform="translate(458, 186)">
+    <rect width="584" height="590" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="544" height="7" rx="3.5" fill="#0D9488"/>
+    <text x="28" y="46" class="sans" font-size="20" font-weight="800" fill="#0F172A">2. Logic Circuit  (Just 2 Gates!)</text>
+    <text x="28" y="68" class="sans" font-size="13.5" font-weight="500" fill="#64748B">XOR computes Sum · AND computes Carry</text>
+
+    <g transform="translate(76, 126)">
+      <!-- Input rails -->
+      <line x1="20" y1="54" x2="176" y2="54" stroke="#2563EB" stroke-width="4"/>
+      <line x1="20" y1="112" x2="176" y2="112" stroke="#0D9488" stroke-width="4"/>
+      <text x="6" y="60" text-anchor="end" class="mono pin" fill="#2563EB">x</text>
+      <text x="6" y="118" text-anchor="end" class="mono pin" fill="#0D9488">y</text>
+
+      <!-- Branch down to AND -->
+      <circle cx="88" cy="54" r="6" fill="#2563EB"/>
+      <path d="M88 54 L88 228 L176 228" fill="none" stroke="#2563EB" stroke-width="4"/>
+      <circle cx="128" cy="112" r="6" fill="#0D9488"/>
+      <path d="M128 112 L128 286 L176 286" fill="none" stroke="#0D9488" stroke-width="4"/>
+
+      <!-- XOR Gate (Sum) -->
+      <path d="M160 32 Q196 83 160 134" fill="none" stroke="#0D9488" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M178 32 Q214 83 178 134 L224 134 Q274 134 308 83 Q274 32 224 32 Z" fill="#F0FDFA" stroke="#0D9488" stroke-width="4.5"/>
+      <text x="234" y="89" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#0F766E">XOR</text>
+      <line x1="308" y1="83" x2="366" y2="83" stroke="#0D9488" stroke-width="4"/>
+      <text x="378" y="82" class="mono pin" fill="#0F766E">S (Sum)</text>
+      <text x="378" y="102" class="mono" font-size="13.5" font-weight="800" fill="#64748B">x ⊕ y</text>
+
+      <!-- AND Gate (Carry) -->
+      <path d="M176 206 L236 206 A51 51 0 0 1 236 308 L176 308 Z" fill="#FFFBEB" stroke="#F59E0B" stroke-width="4.5"/>
+      <text x="228" y="263" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#B45309">AND</text>
+      <line x1="287" y1="257" x2="366" y2="257" stroke="#F59E0B" stroke-width="4"/>
+      <text x="378" y="256" class="mono pin" fill="#B45309">C (Carry)</text>
+      <text x="378" y="276" class="mono" font-size="13.5" font-weight="800" fill="#64748B">x · y</text>
+    </g>
+
+    <!-- Equations Strip -->
+    <rect x="28" y="476" width="256" height="82" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2"/>
+    <text x="156" y="510" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#0F766E">SUM EQUATION</text>
+    <text x="156" y="540" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#0F766E">S = x ⊕ y</text>
+
+    <rect x="300" y="476" width="256" height="82" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2"/>
+    <text x="428" y="510" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#B45309">CARRY EQUATION</text>
+    <text x="428" y="540" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#B45309">C = x · y</text>
+  </g>
+
+  <!-- PANEL 3: TRUTH TABLE (Right) -->
+  <g transform="translate(1068, 186)">
+    <rect width="480" height="590" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="440" height="7" rx="3.5" fill="#F59E0B"/>
+    <text x="28" y="46" class="sans" font-size="20" font-weight="800" fill="#0F172A">3. Truth Table</text>
+    <text x="28" y="68" class="sans" font-size="13.5" font-weight="500" fill="#64748B">Read Carry + Sum together as 2 bits!</text>
+
+    <g transform="translate(36, 114)">
+      <rect width="408" height="290" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="408" height="54" rx="14" fill="#F1F5F9"/><rect y="40" width="408" height="14" fill="#F1F5F9"/>
+      <!-- Spotlight 1+1 row -->
+      <rect x="2" y="230" width="404" height="58" rx="0" fill="#FFFBEB"/>
+      <line x1="0" y1="54" x2="408" y2="54" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="0" y1="113" x2="408" y2="113" stroke="#E2E8F0"/>
+      <line x1="0" y1="172" x2="408" y2="172" stroke="#E2E8F0"/>
+      <line x1="0" y1="230" x2="408" y2="230" stroke="#F59E0B" stroke-width="1.8"/>
+      <line x1="204" y1="0" x2="204" y2="290" stroke="#CBD5E1" stroke-width="2"/>
+      <line x1="102" y1="0" x2="102" y2="290" stroke="#E2E8F0"/>
+      <line x1="306" y1="0" x2="306" y2="290" stroke="#E2E8F0"/>
+
+      <g class="mono" font-size="16" font-weight="800" text-anchor="middle" fill="#334155">
+        <text x="51" y="34">x</text><text x="153" y="34">y</text>
+        <text x="255" y="34" fill="#0F766E">S</text><text x="357" y="34" fill="#B45309">C</text>
+      </g>
+      <g class="mono" text-anchor="middle">
+        <text x="51" y="90" class="b0">0</text><text x="153" y="90" class="b0">0</text><text x="255" y="90" class="b0">0</text><text x="357" y="90" class="b0">0</text>
+        <text x="51" y="149" class="b0">0</text><text x="153" y="149" class="b1">1</text><text x="255" y="149" class="b1">1</text><text x="357" y="149" class="b0">0</text>
+        <text x="51" y="208" class="b1">1</text><text x="153" y="208" class="b0">0</text><text x="255" y="208" class="b1">1</text><text x="357" y="208" class="b0">0</text>
+        <text x="51" y="266" class="b1">1</text><text x="153" y="266" class="b1">1</text><text x="255" y="266" class="b0">0</text>
+        <rect x="331" y="244" width="52" height="32" rx="8" fill="#F59E0B"/><text x="357" y="266" fill="#FFFFFF" font-size="18" font-weight="900">1</text>
+      </g>
+    </g>
+
+    <rect x="36" y="438" width="408" height="118" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="240" y="472" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#065F46">Watch the bottom row:</text>
+    <text x="240" y="508" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#047857">1 + 1  =  10₂  (= 2)</text>
+    <text x="240" y="538" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#047857">Carry C = 1  &amp;  Sum S = 0</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">A half adder adds two 1-bit numbers: XOR computes the Sum digit, and AND catches the Carry — ready to scale up in CH3-21!</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Textbook Fig. 3.18 (Upgraded)</text>
+</svg>

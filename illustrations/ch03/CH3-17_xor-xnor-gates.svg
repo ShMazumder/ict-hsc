@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .pin { font-size: 15px; font-weight: 800; fill: #0F172A; }
+      .b1 { font-size: 15.5px; font-weight: 800; fill: #047857; }
+      .b0 { font-size: 15.5px; font-weight: 800; fill: #B91C1C; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH3-17</text>
+  <rect x="1308" y="40" width="240" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1428" y="62" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.7.7  (pp. 104–105)</text>
+
+  <text x="52" y="114" class="sans title">Special Gates: XOR &amp; XNOR</text>
+  <text x="52" y="143" class="sans subtitle">XOR asks "Are the inputs DIFFERENT?" (key for adding!); XNOR asks "Are they the SAME?" (key for comparing!).</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ==================== LEFT: XOR ==================== -->
+  <g transform="translate(52, 194)">
+    <rect width="732" height="876" rx="20" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="7" rx="3.5" fill="#0D9488"/>
+    <text x="32" y="48" class="sans" font-size="25" font-weight="900" fill="#0F766E">XOR  (Exclusive OR)</text>
+    <rect x="504" y="24" width="196" height="30" rx="15" fill="#F0FDFA"/>
+    <text x="602" y="44" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#0F766E">DIFFERENT  ⇒  1</text>
+
+    <!-- Equation -->
+    <g class="mono" font-size="19" font-weight="800" fill="#1E293B" text-anchor="middle">
+      <text x="114" y="84">Q = x ⊕ y = x·</text>
+      <line x1="200" y1="62" x2="216" y2="62" stroke="#0F766E" stroke-width="2.6"/>
+      <text x="208" y="84">y</text>
+      <text x="234" y="84">+</text>
+      <line x1="252" y1="62" x2="268" y2="62" stroke="#0F766E" stroke-width="2.6"/>
+      <text x="260" y="84">x</text>
+      <text x="282" y="84">·y</text>
+    </g>
+
+    <!-- Symbol + Truth Table -->
+    <g transform="translate(32, 108)">
+      <rect width="668" height="226" rx="14" fill="#F0FDFA" stroke="#99F6E4"/>
+      <g transform="translate(44, 62)">
+        <!-- Extra curved input bar for XOR! -->
+        <line x1="20" y1="30" x2="78" y2="30" stroke="#0F172A" stroke-width="3.5"/>
+        <line x1="20" y1="74" x2="78" y2="74" stroke="#0F172A" stroke-width="3.5"/>
+        <path d="M62 12 Q92 52 62 92" fill="none" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+        <path d="M78 12 Q108 52 78 92 L116 92 Q156 92 184 52 Q156 12 116 12 Z" fill="#FFFFFF" stroke="#0D9488" stroke-width="4"/>
+        <line x1="184" y1="52" x2="236" y2="52" stroke="#0F172A" stroke-width="3.5"/>
+        <text x="10" y="36" text-anchor="end" class="mono pin">x</text>
+        <text x="10" y="80" text-anchor="end" class="mono pin">y</text>
+        <text x="246" y="58" class="mono pin">Q</text>
+      </g>
+      <g transform="translate(362, 24)">
+        <rect width="276" height="176" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect width="276" height="38" rx="12" fill="#F1F5F9"/><rect y="26" width="276" height="12" fill="#F1F5F9"/>
+        <rect x="2" y="72" width="272" height="70" fill="#ECFDF5" opacity="0.75"/>
+        <line x1="0" y1="38" x2="276" y2="38" stroke="#CBD5E1"/>
+        <line x1="0" y1="72" x2="276" y2="72" stroke="#E2E8F0"/>
+        <line x1="0" y1="106" x2="276" y2="106" stroke="#E2E8F0"/>
+        <line x1="0" y1="140" x2="276" y2="140" stroke="#E2E8F0"/>
+        <line x1="92" y1="0" x2="92" y2="176" stroke="#CBD5E1"/>
+        <line x1="184" y1="0" x2="184" y2="176" stroke="#CBD5E1"/>
+        <g class="mono" font-size="14.5" font-weight="800" text-anchor="middle">
+          <text x="46" y="25">x</text><text x="138" y="25">y</text><text x="230" y="25">Q</text>
+          <text x="46" y="61" class="b0">0</text><text x="138" y="61" class="b0">0</text><text x="230" y="61" class="b0">0</text>
+          <text x="46" y="95" class="b0">0</text><text x="138" y="95" class="b1">1</text><text x="230" y="95" class="b1">1 ★</text>
+          <text x="46" y="129" class="b1">1</text><text x="138" y="129" class="b0">0</text><text x="230" y="129" class="b1">1 ★</text>
+          <text x="46" y="163" class="b1">1</text><text x="138" y="163" class="b1">1</text><text x="230" y="163" class="b0">0</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Minimal 4-NAND XOR Build (verified!) -->
+    <g transform="translate(32, 360)">
+      <rect width="668" height="330" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect x="20" y="18" width="234" height="28" rx="14" fill="#2563EB"/>
+      <text x="137" y="37" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#FFFFFF">Minimal 4-NAND Build (Verified!)</text>
+
+      <g transform="translate(52, 74)">
+        <!-- Inputs x, y -->
+        <text x="12" y="42" text-anchor="end" class="mono pin" fill="#2563EB">x</text>
+        <text x="12" y="172" text-anchor="end" class="mono pin" fill="#0D9488">y</text>
+
+        <!-- Rails -->
+        <path d="M22 36 L220 36" stroke="#2563EB" stroke-width="3" fill="none"/>
+        <path d="M22 166 L220 166" stroke="#0D9488" stroke-width="3" fill="none"/>
+
+        <!-- g1 = NAND(x, y) centered y=101 -->
+        <circle cx="52" cy="36" r="4.5" fill="#2563EB"/>
+        <path d="M52 36 L52 87 L94 87" stroke="#2563EB" stroke-width="2.5" fill="none"/>
+        <circle cx="52" cy="166" r="4.5" fill="#0D9488"/>
+        <path d="M52 166 L52 115 L94 115" stroke="#0D9488" stroke-width="2.5" fill="none"/>
+        <path d="M94 74 L122 74 A27 27 0 0 1 122 128 L94 128 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+        <circle cx="156" cy="101" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+
+        <!-- Fanout of g1 to g2 (y=58) and g3 (y=144) -->
+        <path d="M163 101 L188 101" stroke="#0F172A" stroke-width="2.5"/>
+        <circle cx="188" cy="101" r="4" fill="#0F172A"/>
+        <path d="M188 101 L188 58 L220 58 M188 101 L188 144 L220 144" stroke="#0F172A" stroke-width="2.5" fill="none"/>
+
+        <!-- g2 = NAND(x, g1) -->
+        <path d="M220 20 L248 20 A27 27 0 0 1 248 74 L220 74 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+        <circle cx="282" cy="47" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+
+        <!-- g3 = NAND(g1, y) -->
+        <path d="M220 128 L248 128 A27 27 0 0 1 248 182 L220 182 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+        <circle cx="282" cy="155" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+
+        <!-- g4 = NAND(g2, g3) -->
+        <path d="M289 47 L334 47 L334 86 L368 86" stroke="#0F172A" stroke-width="2.6" fill="none"/>
+        <path d="M289 155 L334 155 L334 116 L368 116" stroke="#0F172A" stroke-width="2.6" fill="none"/>
+        <path d="M368 74 L396 74 A27 27 0 0 1 396 128 L368 128 Z" fill="#F0FDFA" stroke="#0D9488" stroke-width="3.2"/>
+        <circle cx="430" cy="101" r="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+        <line x1="437" y1="101" x2="492" y2="101" stroke="#0F172A" stroke-width="3"/>
+        <text x="502" y="107" class="mono pin" fill="#0F766E">x ⊕ y</text>
+      </g>
+
+      <text x="334" y="308" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Note: Textbook Fig. 3.14 shows an equivalent 5-NAND build; this 4-NAND layout is minimal!</text>
+    </g>
+
+    <rect x="32" y="716" width="668" height="132" rx="14" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="54" y="748" class="sans" font-size="15" font-weight="800" fill="#0F766E">Where XOR is used every day:</text>
+    <text x="54" y="778" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">• Binary Half Adders &amp; Full Adders (Sum bit: 1+1 = 0!)</text>
+    <text x="54" y="804" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">• Error checking (parity bits) &amp; simple encryption</text>
+    <text x="54" y="830" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Errata note: Book p. 104 says "AND gate" typo where it means OR gate.</text>
+  </g>
+
+  <!-- ==================== RIGHT: XNOR ==================== -->
+  <g transform="translate(816, 194)">
+    <rect width="732" height="876" rx="20" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="7" rx="3.5" fill="#F59E0B"/>
+    <text x="32" y="48" class="sans" font-size="25" font-weight="900" fill="#B45309">XNOR  (NOT + XOR)</text>
+    <rect x="504" y="24" width="196" height="30" rx="15" fill="#FFFBEB"/>
+    <text x="602" y="44" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#B45309">MATCHING  ⇒  1</text>
+
+    <!-- Equation -->
+    <g class="mono" font-size="19" font-weight="800" fill="#1E293B" text-anchor="middle">
+      <text x="50" y="84">Q =</text>
+      <line x1="78" y1="62" x2="146" y2="62" stroke="#B45309" stroke-width="2.6"/>
+      <text x="112" y="84">x ⊕ y</text>
+      <text x="192" y="84">= x·y +</text>
+      <line x1="246" y1="62" x2="262" y2="62" stroke="#B45309" stroke-width="2.6"/>
+      <text x="254" y="84">x</text>
+      <text x="272" y="84">·</text>
+      <line x1="282" y1="62" x2="298" y2="62" stroke="#B45309" stroke-width="2.6"/>
+      <text x="290" y="84">y</text>
+    </g>
+
+    <!-- Symbol + Truth Table -->
+    <g transform="translate(32, 108)">
+      <rect width="668" height="226" rx="14" fill="#FFFBEB" stroke="#FCD34D"/>
+      <g transform="translate(44, 62)">
+        <line x1="20" y1="30" x2="78" y2="30" stroke="#0F172A" stroke-width="3.5"/>
+        <line x1="20" y1="74" x2="78" y2="74" stroke="#0F172A" stroke-width="3.5"/>
+        <path d="M62 12 Q92 52 62 92" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+        <path d="M78 12 Q108 52 78 92 L114 92 Q152 92 178 52 Q152 12 114 12 Z" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+        <circle cx="188" cy="52" r="9.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3.8"/>
+        <line x1="198" y1="52" x2="236" y2="52" stroke="#0F172A" stroke-width="3.5"/>
+        <text x="10" y="36" text-anchor="end" class="mono pin">x</text>
+        <text x="10" y="80" text-anchor="end" class="mono pin">y</text>
+        <text x="246" y="58" class="mono pin">Q</text>
+      </g>
+      <g transform="translate(362, 24)">
+        <rect width="276" height="176" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect width="276" height="38" rx="12" fill="#F1F5F9"/><rect y="26" width="276" height="12" fill="#F1F5F9"/>
+        <rect x="2" y="38" width="272" height="34" fill="#ECFDF5" opacity="0.75"/>
+        <rect x="2" y="140" width="272" height="34" fill="#ECFDF5" opacity="0.75"/>
+        <line x1="0" y1="38" x2="276" y2="38" stroke="#CBD5E1"/>
+        <line x1="0" y1="72" x2="276" y2="72" stroke="#E2E8F0"/>
+        <line x1="0" y1="106" x2="276" y2="106" stroke="#E2E8F0"/>
+        <line x1="0" y1="140" x2="276" y2="140" stroke="#E2E8F0"/>
+        <line x1="92" y1="0" x2="92" y2="176" stroke="#CBD5E1"/>
+        <line x1="184" y1="0" x2="184" y2="176" stroke="#CBD5E1"/>
+        <g class="mono" font-size="14.5" font-weight="800" text-anchor="middle">
+          <text x="46" y="25">x</text><text x="138" y="25">y</text><text x="230" y="25">Q</text>
+          <text x="46" y="61" class="b0">0</text><text x="138" y="61" class="b0">0</text><text x="230" y="61" class="b1">1 ★</text>
+          <text x="46" y="95" class="b0">0</text><text x="138" y="95" class="b1">1</text><text x="230" y="95" class="b0">0</text>
+          <text x="46" y="129" class="b1">1</text><text x="138" y="129" class="b0">0</text><text x="230" y="129" class="b0">0</text>
+          <text x="46" y="163" class="b1">1</text><text x="138" y="163" class="b1">1</text><text x="230" y="163" class="b1">1 ★</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Minimal 4-NOR XNOR Build (verified!) -->
+    <g transform="translate(32, 360)">
+      <rect width="668" height="330" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect x="20" y="18" width="224" height="28" rx="14" fill="#7C3AED"/>
+      <text x="132" y="37" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#FFFFFF">Minimal 4-NOR Build (Verified!)</text>
+
+      <g transform="translate(52, 74)">
+        <text x="12" y="42" text-anchor="end" class="mono pin" fill="#2563EB">x</text>
+        <text x="12" y="172" text-anchor="end" class="mono pin" fill="#0D9488">y</text>
+        <path d="M22 36 L220 36" stroke="#2563EB" stroke-width="3" fill="none"/>
+        <path d="M22 166 L220 166" stroke="#0D9488" stroke-width="3" fill="none"/>
+
+        <!-- g1 = NOR(x, y) -->
+        <circle cx="52" cy="36" r="4.5" fill="#2563EB"/>
+        <path d="M52 36 L52 87 L92 87" stroke="#2563EB" stroke-width="2.5" fill="none"/>
+        <circle cx="52" cy="166" r="4.5" fill="#0D9488"/>
+        <path d="M52 166 L52 115 L92 115" stroke="#0D9488" stroke-width="2.5" fill="none"/>
+        <path d="M84 74 Q104 101 84 128 L112 128 Q138 128 152 101 Q138 74 112 74 Z" fill="#F5F3FF" stroke="#7C3AED" stroke-width="3"/>
+        <circle cx="159" cy="101" r="6.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.8"/>
+
+        <path d="M166 101 L188 101" stroke="#0F172A" stroke-width="2.5"/>
+        <circle cx="188" cy="101" r="4" fill="#0F172A"/>
+        <path d="M188 101 L188 58 L220 58 M188 101 L188 144 L220 144" stroke="#0F172A" stroke-width="2.5" fill="none"/>
+
+        <!-- g2 = NOR(x, g1) -->
+        <path d="M212 20 Q232 47 212 74 L238 74 Q264 74 278 47 Q264 20 238 20 Z" fill="#F5F3FF" stroke="#7C3AED" stroke-width="3"/>
+        <circle cx="285" cy="47" r="6.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.8"/>
+
+        <!-- g3 = NOR(g1, y) -->
+        <path d="M212 128 Q232 155 212 182 L238 182 Q264 182 278 155 Q264 128 238 128 Z" fill="#F5F3FF" stroke="#7C3AED" stroke-width="3"/>
+        <circle cx="285" cy="155" r="6.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.8"/>
+
+        <!-- g4 = NOR(g2, g3) -->
+        <path d="M292 47 L334 47 L334 86 L368 86" stroke="#0F172A" stroke-width="2.6" fill="none"/>
+        <path d="M292 155 L334 155 L334 116 L368 116" stroke="#0F172A" stroke-width="2.6" fill="none"/>
+        <path d="M360 74 Q380 101 360 128 L386 128 Q412 128 426 101 Q412 74 386 74 Z" fill="#FFFBEB" stroke="#F59E0B" stroke-width="3.2"/>
+        <circle cx="434" cy="101" r="7" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+        <line x1="441" y1="101" x2="492" y2="101" stroke="#0F172A" stroke-width="3"/>
+        <text x="502" y="107" class="mono pin" fill="#B45309">XNOR</text>
+      </g>
+
+      <text x="334" y="308" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Note: Textbook Fig. 3.15 shows an equivalent 6-NOR build; this 4-NOR layout is minimal!</text>
+    </g>
+
+    <rect x="32" y="716" width="668" height="132" rx="14" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="54" y="748" class="sans" font-size="15" font-weight="800" fill="#B45309">Where XNOR is used every day:</text>
+    <text x="54" y="778" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">• Equality comparators (checks if two bits are identical!)</text>
+    <text x="54" y="804" class="sans" font-size="13.5" font-weight="600" fill="#1E293B">• 2-switch hallway light control (same circuit as Fig. 3.5)</text>
+    <text x="54" y="830" class="sans" font-size="12.5" font-weight="600" fill="#92400E">Easy rule: XNOR is literally just XOR followed by a NOT bubble.</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1096" width="1496" height="66" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1135" class="sans caption">Remember the 1-word shortcut: XOR = "Different" (1 if inputs disagree); XNOR = "Same" (1 if inputs match).</text>
+  <text x="1520" y="1135" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

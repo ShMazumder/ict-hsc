@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrOr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F97316"/>
+    </marker>
+    <marker id="arrGr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#0F2A56"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH3-25</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 3  ·  NUMBER SYSTEMS &amp; DIGITAL DEVICES</text>
+  <rect x="1332" y="28" width="220" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1442" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§3.7.12  (pp. 113–114)</text>
+
+  <text x="48" y="98" class="sans title">4-Bit Ripple Counter (Corrected Up-Counter)</text>
+  <text x="48" y="124" class="sans subtitle">Every flip-flop toggles at half the speed of the one before it — turning steady clock pulses into a binary count: 0000 → 1111!</text>
+
+  <!-- ==================== TOP CARD: 4-FF RIPPLE COUNTER SCHEMATIC ==================== -->
+  <g transform="translate(48, 148)">
+    <rect width="1504" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="28" y="34" class="sans" font-size="16.5" font-weight="800" fill="#0F2A56">1. Ripple Counter Circuit  (  Q  →  D  =  Toggle mode! )</text>
+    <line x1="238" y1="19" x2="251" y2="19" stroke="#0F2A56" stroke-width="2.2"/>
+    <rect x="960" y="14" width="516" height="28" rx="14" fill="#EDE9FE"/>
+    <text x="1218" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#5B21B6">Critical fix: Falling-edge bubbles (○▷) make it count UP matching Table 3.7!</text>
+
+    <!-- External CLK entering FF0 on right (LSB) — standard right-to-left? Or left-to-right q0->q3 matching textbook Fig 3.26! -->
+    <!-- Draw q0 LEFT -> q3 RIGHT exactly matching Textbook Fig. 3.26, clearly labeled LSB -> MSB! -->
+    <g transform="translate(0, 84)">
+      <!-- External CLK -->
+      <rect x="26" y="38" width="90" height="44" rx="10" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+      <text x="71" y="65" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#C2410C">CLK</text>
+      <line x1="116" y1="60" x2="174" y2="60" stroke="#F97316" stroke-width="3.5"/>
+      <!-- Falling-edge bubble -->
+      <circle cx="182" cy="60" r="7" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+
+      <!-- FF0 (q0 LSB) -->
+      <g transform="translate(190, 0)">
+        <rect width="166" height="106" rx="16" fill="#0F2A56" stroke="#16A34A" stroke-width="3"/>
+        <polygon points="0,50 16,60 0,70" fill="#F97316"/>
+        <text x="20" y="34" class="mono" font-size="14" font-weight="800" fill="#93C5FD">D</text>
+        <text x="83" y="54" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">FF₀</text>
+        <text x="83" y="74" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#86EFAC">LSB · ÷2</text>
+        <text x="150" y="34" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+        <text x="150" y="92" text-anchor="end" class="mono" font-size="13.5" font-weight="800" fill="#FDBA74">Q̄</text>
+        <!-- Q-bar feedback to D -->
+        <path d="M166 86 L190 86 L190 -20 L-22 -20 L-22 28 L0 28" fill="none" stroke="#7C3AED" stroke-width="2.6" stroke-linejoin="round"/>
+        <!-- Q output UP to q0 -->
+        <line x1="166" y1="28" x2="210" y2="28" stroke="#16A34A" stroke-width="3"/>
+        <line x1="210" y1="28" x2="210" y2="128" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <text x="210" y="148" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#15803D">q₀</text>
+        <!-- Q drives next falling-edge CLK -->
+        <path d="M210 28 L250 28 L250 60 L300 60" fill="none" stroke="#16A34A" stroke-width="3"/>
+        <circle cx="308" cy="60" r="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+      </g>
+
+      <!-- FF1 (q1) -->
+      <g transform="translate(506, 0)">
+        <rect width="166" height="106" rx="16" fill="#0F2A56" stroke="#0D9488" stroke-width="3"/>
+        <polygon points="0,50 16,60 0,70" fill="#16A34A"/>
+        <text x="20" y="34" class="mono" font-size="14" font-weight="800" fill="#93C5FD">D</text>
+        <text x="83" y="54" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">FF₁</text>
+        <text x="83" y="74" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#5EEAD4">Bit 1 · ÷4</text>
+        <text x="150" y="34" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+        <text x="150" y="92" text-anchor="end" class="mono" font-size="13.5" font-weight="800" fill="#FDBA74">Q̄</text>
+        <path d="M166 86 L190 86 L190 -20 L-22 -20 L-22 28 L0 28" fill="none" stroke="#7C3AED" stroke-width="2.6" stroke-linejoin="round"/>
+        <line x1="166" y1="28" x2="210" y2="28" stroke="#0D9488" stroke-width="3"/>
+        <line x1="210" y1="28" x2="210" y2="128" stroke="#0D9488" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <text x="210" y="148" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#0F766E">q₁</text>
+        <path d="M210 28 L250 28 L250 60 L300 60" fill="none" stroke="#0D9488" stroke-width="3"/>
+        <circle cx="308" cy="60" r="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+      </g>
+
+      <!-- FF2 (q2) -->
+      <g transform="translate(822, 0)">
+        <rect width="166" height="106" rx="16" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+        <polygon points="0,50 16,60 0,70" fill="#0D9488"/>
+        <text x="20" y="34" class="mono" font-size="14" font-weight="800" fill="#93C5FD">D</text>
+        <text x="83" y="54" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">FF₂</text>
+        <text x="83" y="74" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#7DD3FC">Bit 2 · ÷8</text>
+        <text x="150" y="34" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+        <text x="150" y="92" text-anchor="end" class="mono" font-size="13.5" font-weight="800" fill="#FDBA74">Q̄</text>
+        <path d="M166 86 L190 86 L190 -20 L-22 -20 L-22 28 L0 28" fill="none" stroke="#7C3AED" stroke-width="2.6" stroke-linejoin="round"/>
+        <line x1="166" y1="28" x2="210" y2="28" stroke="#0EA5E9" stroke-width="3"/>
+        <line x1="210" y1="28" x2="210" y2="128" stroke="#0EA5E9" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <text x="210" y="148" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#0284C7">q₂</text>
+        <path d="M210 28 L250 28 L250 60 L300 60" fill="none" stroke="#0EA5E9" stroke-width="3"/>
+        <circle cx="308" cy="60" r="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="3"/>
+      </g>
+
+      <!-- FF3 (q3 MSB) -->
+      <g transform="translate(1138, 0)">
+        <rect width="166" height="106" rx="16" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+        <polygon points="0,50 16,60 0,70" fill="#0EA5E9"/>
+        <text x="20" y="34" class="mono" font-size="14" font-weight="800" fill="#93C5FD">D</text>
+        <text x="83" y="54" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">FF₃</text>
+        <text x="83" y="74" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#C4B5FD">MSB · ÷16</text>
+        <text x="150" y="34" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+        <text x="150" y="92" text-anchor="end" class="mono" font-size="13.5" font-weight="800" fill="#FDBA74">Q̄</text>
+        <path d="M166 86 L190 86 L190 -20 L-22 -20 L-22 28 L0 28" fill="none" stroke="#7C3AED" stroke-width="2.6" stroke-linejoin="round"/>
+        <line x1="166" y1="28" x2="226" y2="28" stroke="#7C3AED" stroke-width="3"/>
+        <line x1="226" y1="28" x2="226" y2="128" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <text x="226" y="148" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#6D28D9">q₃ (MSB)</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== MIDDLE SPLIT: WAVEFORM + TABLE 3.7 ==================== -->
+  <!-- Left: Timing Waveform (0..8 ticks) -->
+  <g transform="translate(48, 426)">
+    <rect width="738" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="26" y="32" class="sans" font-size="16" font-weight="800" fill="#0F2A56">2. Timing Waveform  (Each bit flips HALF as fast!)</text>
+
+    <!-- Grid lines for 8 falling edges: x=104 + i*72 -->
+    <g stroke="#E2E8F0" stroke-dasharray="4 4">
+      <line x1="104" y1="48" x2="104" y2="232"/><line x1="176" y1="48" x2="176" y2="232"/>
+      <line x1="248" y1="48" x2="248" y2="232"/><line x1="320" y1="48" x2="320" y2="232"/>
+      <line x1="392" y1="48" x2="392" y2="232"/><line x1="464" y1="48" x2="464" y2="232"/>
+      <line x1="536" y1="48" x2="536" y2="232"/><line x1="608" y1="48" x2="608" y2="232"/>
+      <line x1="680" y1="48" x2="680" y2="232"/>
+    </g>
+
+    <!-- Row labels -->
+    <g class="mono" font-size="13.5" font-weight="900" text-anchor="end">
+      <text x="86" y="72" fill="#EA580C">CLK</text>
+      <text x="86" y="116" fill="#15803D">q₀</text>
+      <text x="86" y="158" fill="#0F766E">q₁</text>
+      <text x="86" y="200" fill="#0284C7">q₂</text>
+      <text x="86" y="232" fill="#6D28D9">Count</text>
+    </g>
+
+    <!-- CLK (8 full pulses, falling edge at 104, 176, 248, 320, 392, 464, 536, 608) -->
+    <polyline fill="none" stroke="#F97316" stroke-width="2.8"
+      points="104,54 140,54 140,76 176,76 176,54 212,54 212,76 248,76 248,54 284,54 284,76 320,76 320,54 356,54 356,76 392,76 392,54 428,54 428,76 464,76 464,54 500,54 500,76 536,76 536,54 572,54 572,76 608,76 608,54 644,54 644,76 680,76"/>
+
+    <!-- q0 toggles on CLK falling edge (140, 212, 284, 356, 428, 500, 572, 644) -->
+    <polyline fill="none" stroke="#16A34A" stroke-width="3"
+      points="104,118 140,118 140,94 212,94 212,118 284,118 284,94 356,94 356,118 428,118 428,94 500,94 500,118 572,118 572,94 644,94 644,118 680,118"/>
+
+    <!-- q1 toggles on q0 falling edge (212, 356, 500, 644) -->
+    <polyline fill="none" stroke="#0D9488" stroke-width="3"
+      points="104,160 212,160 212,136 356,136 356,160 500,160 500,136 644,136 644,160 680,160"/>
+
+    <!-- q2 toggles on q1 falling edge (356, 644) -->
+    <polyline fill="none" stroke="#0EA5E9" stroke-width="3"
+      points="104,202 356,202 356,178 644,178 644,202 680,202"/>
+
+    <!-- Count labels -->
+    <g class="mono" font-size="13.5" font-weight="900" fill="#6D28D9" text-anchor="middle">
+      <text x="122" y="232">0</text><text x="176" y="232">1</text><text x="248" y="232">2</text>
+      <text x="320" y="232">3</text><text x="392" y="232">4</text><text x="464" y="232">5</text>
+      <text x="536" y="232">6</text><text x="608" y="232">7</text><text x="662" y="232">8</text>
+    </g>
+    <text x="380" y="250" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#64748B">Reads binary as q₃ q₂ q₁ q₀  (q₃ stays 0 until pulse 8, then toggles 0 → 1!)</text>
+  </g>
+
+  <!-- Right: Table 3.7 (Pulses 0..11) -->
+  <g transform="translate(808, 426)">
+    <rect width="744" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="26" y="32" class="sans" font-size="16" font-weight="800" fill="#0F2A56">3. Counting Table  (Textbook Table 3.7: Pulses 0–11)</text>
+
+    <!-- 2 side-by-side mini tables (0..5 and 6..11) so text stays crisp & huge! -->
+    <!-- Left half: 0..5 -->
+    <g transform="translate(26, 48)">
+      <rect width="336" height="190" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect width="336" height="32" rx="10" fill="#0F2A56"/><rect y="20" width="336" height="12" fill="#0F2A56"/>
+      <g class="mono" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+        <text x="46" y="21">CLK</text><text x="114" y="21" fill="#C4B5FD">q₃</text><text x="172" y="21" fill="#7DD3FC">q₂</text><text x="230" y="21" fill="#5EEAD4">q₁</text><text x="288" y="21" fill="#86EFAC">q₀</text>
+      </g>
+      <g class="mono" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1E293B">
+        <line x1="0" y1="58" x2="336" y2="58" stroke="#E2E8F0"/><text x="46" y="51" font-weight="900">0</text><text x="114" y="51">0</text><text x="172" y="51">0</text><text x="230" y="51">0</text><text x="288" y="51">0</text>
+        <line x1="0" y1="84" x2="336" y2="84" stroke="#E2E8F0"/><text x="46" y="77" font-weight="900">1</text><text x="114" y="77">0</text><text x="172" y="77">0</text><text x="230" y="77">0</text><text x="288" y="77" fill="#15803D">1</text>
+        <line x1="0" y1="110" x2="336" y2="110" stroke="#E2E8F0"/><text x="46" y="103" font-weight="900">2</text><text x="114" y="103">0</text><text x="172" y="103">0</text><text x="230" y="103" fill="#0F766E">1</text><text x="288" y="103">0</text>
+        <line x1="0" y1="136" x2="336" y2="136" stroke="#E2E8F0"/><text x="46" y="129" font-weight="900">3</text><text x="114" y="129">0</text><text x="172" y="129">0</text><text x="230" y="129" fill="#0F766E">1</text><text x="288" y="129" fill="#15803D">1</text>
+        <line x1="0" y1="162" x2="336" y2="162" stroke="#E2E8F0"/><text x="46" y="155" font-weight="900">4</text><text x="114" y="155">0</text><text x="172" y="155" fill="#0284C7">1</text><text x="230" y="155">0</text><text x="288" y="155">0</text>
+        <text x="46" y="181" font-weight="900">5</text><text x="114" y="181">0</text><text x="172" y="181" fill="#0284C7">1</text><text x="230" y="181">0</text><text x="288" y="181" fill="#15803D">1</text>
+      </g>
+    </g>
+
+    <!-- Right half: 6..11 -->
+    <g transform="translate(382, 48)">
+      <rect width="336" height="190" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect width="336" height="32" rx="10" fill="#0F2A56"/><rect y="20" width="336" height="12" fill="#0F2A56"/>
+      <g class="mono" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+        <text x="46" y="21">CLK</text><text x="114" y="21" fill="#C4B5FD">q₃</text><text x="172" y="21" fill="#7DD3FC">q₂</text><text x="230" y="21" fill="#5EEAD4">q₁</text><text x="288" y="21" fill="#86EFAC">q₀</text>
+      </g>
+      <g class="mono" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1E293B">
+        <line x1="0" y1="58" x2="336" y2="58" stroke="#E2E8F0"/><text x="46" y="51" font-weight="900">6</text><text x="114" y="51">0</text><text x="172" y="51" fill="#0284C7">1</text><text x="230" y="51" fill="#0F766E">1</text><text x="288" y="51">0</text>
+        <line x1="0" y1="84" x2="336" y2="84" stroke="#E2E8F0"/><text x="46" y="77" font-weight="900">7</text><text x="114" y="77">0</text><text x="172" y="77" fill="#0284C7">1</text><text x="230" y="77" fill="#0F766E">1</text><text x="288" y="77" fill="#15803D">1</text>
+        <line x1="0" y1="110" x2="336" y2="110" stroke="#E2E8F0"/><text x="46" y="103" font-weight="900">8</text><text x="114" y="103" fill="#6D28D9">1</text><text x="172" y="103">0</text><text x="230" y="103">0</text><text x="288" y="103">0</text>
+        <line x1="0" y1="136" x2="336" y2="136" stroke="#E2E8F0"/><text x="46" y="129" font-weight="900">9</text><text x="114" y="129" fill="#6D28D9">1</text><text x="172" y="129">0</text><text x="230" y="129">0</text><text x="288" y="129" fill="#15803D">1</text>
+        <line x1="0" y1="162" x2="336" y2="162" stroke="#E2E8F0"/><text x="46" y="155" font-weight="900">10</text><text x="114" y="155" fill="#6D28D9">1</text><text x="172" y="155">0</text><text x="230" y="155" fill="#0F766E">1</text><text x="288" y="155">0</text>
+        <text x="46" y="181" font-weight="900">11</text><text x="114" y="181" fill="#6D28D9">1</text><text x="172" y="181">0</text><text x="230" y="181" fill="#0F766E">1</text><text x="288" y="181" fill="#15803D">1</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Looping <tspan class="mono" font-weight="700">Q̄</tspan> back to <tspan class="mono" font-weight="700">D</tspan> makes each flip-flop flip</text>
+    <text x="20" y="90" class="sans ep-txt">(0↔1) every time its clock drops from 1 to 0.</text>
+    <text x="20" y="112" class="sans ep-txt">Each stage's Q drives the next stage's clock —</text>
+    <text x="20" y="134" class="sans ep-txt">creating a clean binary "ripple" count!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Just like a <tspan font-weight="700">car odometer</tspan>: the rightmost wheel</text>
+    <text x="527" y="90" class="sans ep-txt">spins fastest; only when it rolls back from 1→0</text>
+    <text x="527" y="112" class="sans ep-txt">does it nudge the next wheel left forward by 1!</text>
+    <text x="527" y="134" class="sans ep-txt">Used in digital clocks, timers &amp; frequency dividers.</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">4 Flip-Flops count 0 → 15 (2⁴ = 16 states).</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">After 15 (1111), the 16th pulse wraps back to 0000.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Triggering on falling edge (○▷) ensures UP-counting!</text>
+  </g>
+</svg>

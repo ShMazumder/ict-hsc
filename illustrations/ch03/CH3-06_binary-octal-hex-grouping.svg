@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-6%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH3-06</text>
+  <rect x="1312" y="36" width="236" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1430" y="57" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.2.2  (pp. 84–86)</text>
+
+  <text x="52" y="106" class="sans title">Shortcut Grouping: Binary ↔ Octal &amp; Hex</text>
+  <text x="52" y="133" class="sans subtitle">The fastest exam trick: group bits by 3 for Octal, by 4 for Hex — and pass through Binary to jump Octal ↔ Hex.</text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ==================== STRIP 1: BINARY -> OCTAL (3-bit) ==================== -->
+  <g transform="translate(52, 178)">
+    <rect width="1496" height="186" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="150" rx="4" fill="#7C3AED"/>
+    <text x="32" y="42" class="sans" font-size="19" font-weight="800" fill="#6D28D9">1. Binary → Octal   (Group in 3s from RIGHT to LEFT)</text>
+    <text x="32" y="64" class="sans" font-size="13.5" font-weight="500" fill="#475569">Because 2³ = 8. Pad the leftmost group with leading 0(s) if short!</text>
+    <rect x="1206" y="22" width="258" height="30" rx="15" fill="#F5F3FF"/>
+    <text x="1335" y="42" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#5B21B6">10100101011₂ → ?</text>
+
+    <!-- 4 Groups of 3 bits -->
+    <g transform="translate(240, 88)">
+      <rect x="0" y="0" width="160" height="48" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.2"/>
+      <text x="80" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A"><tspan fill="#94A3B8">0</tspan>10</text>
+      <text x="80" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#6D28D9">2</text>
+
+      <rect x="190" y="0" width="160" height="48" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.2"/>
+      <text x="270" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A">100</text>
+      <text x="270" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#6D28D9">4</text>
+
+      <rect x="380" y="0" width="160" height="48" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.2"/>
+      <text x="460" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A">101</text>
+      <text x="460" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#6D28D9">5</text>
+
+      <rect x="570" y="0" width="160" height="48" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.2"/>
+      <text x="650" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A">011</text>
+      <text x="650" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#6D28D9">3</text>
+
+      <text x="-10" y="30" text-anchor="end" class="sans" font-size="12" font-weight="700" fill="#6D28D9">pad 0 →</text>
+    </g>
+
+    <rect x="1140" y="88" width="320" height="62" rx="14" fill="#7C3AED"/>
+    <text x="1300" y="128" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#FFFFFF">Answer: 2453₈</text>
+    <text x="32" y="114" class="sans" font-size="13" font-weight="700" fill="#64748B">Weights inside</text>
+    <text x="32" y="132" class="sans" font-size="13" font-weight="700" fill="#6D28D9">each group: 4 · 2 · 1</text>
+  </g>
+
+  <!-- ==================== STRIP 2: BINARY -> HEX (4-bit) ==================== -->
+  <g transform="translate(52, 386)">
+    <rect width="1496" height="186" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="150" rx="4" fill="#F59E0B"/>
+    <text x="32" y="42" class="sans" font-size="19" font-weight="800" fill="#B45309">2. Binary → Hexadecimal   (Group in 4s from RIGHT to LEFT)</text>
+    <text x="32" y="64" class="sans" font-size="13.5" font-weight="500" fill="#475569">Because 2⁴ = 16. Pad left with 00 to complete the final nibble!</text>
+    <rect x="1186" y="22" width="278" height="30" rx="15" fill="#FFFBEB"/>
+    <text x="1325" y="42" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#92400E">10110111000011₂ → ?</text>
+
+    <g transform="translate(240, 88)">
+      <rect x="0" y="0" width="160" height="48" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2"/>
+      <text x="80" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A"><tspan fill="#94A3B8">00</tspan>10</text>
+      <text x="80" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#B45309">2</text>
+
+      <rect x="190" y="0" width="160" height="48" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2"/>
+      <text x="270" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A">1101</text>
+      <text x="270" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#B45309">D <tspan font-size="15" fill="#92400E">(13)</tspan></text>
+
+      <rect x="380" y="0" width="160" height="48" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2"/>
+      <text x="460" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A">1100</text>
+      <text x="460" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#B45309">C <tspan font-size="15" fill="#92400E">(12)</tspan></text>
+
+      <rect x="570" y="0" width="160" height="48" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2"/>
+      <text x="650" y="33" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#0F172A">0011</text>
+      <text x="650" y="76" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#B45309">3</text>
+
+      <text x="-10" y="30" text-anchor="end" class="sans" font-size="12" font-weight="700" fill="#B45309">pad 00 →</text>
+    </g>
+
+    <rect x="1140" y="88" width="320" height="62" rx="14" fill="#F59E0B"/>
+    <text x="1300" y="128" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#FFFFFF">Answer: 2DC3₁₆</text>
+    <text x="32" y="114" class="sans" font-size="13" font-weight="700" fill="#64748B">Weights inside</text>
+    <text x="32" y="132" class="sans" font-size="13" font-weight="700" fill="#B45309">each group: 8·4·2·1</text>
+  </g>
+
+  <!-- ==================== STRIP 3: HEX <-> OCTAL BRIDGE ==================== -->
+  <g transform="translate(52, 594)">
+    <rect width="1496" height="190" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="154" rx="4" fill="#10B981"/>
+    <text x="32" y="42" class="sans" font-size="19" font-weight="800" fill="#047857">3. Hex ↔ Octal Bridge   (Always go through BINARY in 2 quick hops!)</text>
+
+    <!-- 3-Stage Bridge -->
+    <g transform="translate(52, 72)">
+      <!-- Step 1: Hex -->
+      <rect x="0" y="10" width="260" height="82" rx="16" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.5"/>
+      <text x="130" y="34" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#92400E">STEP 1: HEXADECIMAL</text>
+      <text x="130" y="72" text-anchor="middle" class="mono" font-size="30" font-weight="900" fill="#B45309">B   2   F₁₆</text>
+
+      <!-- Arrow 1 -> 2 -->
+      <text x="304" y="50" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#10B981">→</text>
+      <text x="304" y="70" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#475569">4 bits each</text>
+
+      <!-- Step 2: Binary Middle -->
+      <rect x="350" y="4" width="690" height="94" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+      <text x="695" y="28" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#065F46">STEP 2: BINARY BRIDGE (12 BITS)</text>
+      <text x="695" y="58" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#0F172A">1011   0010   1111</text>
+      <text x="695" y="83" text-anchor="middle" class="mono" font-size="17" font-weight="800" fill="#6D28D9">Regroup in 3s:   101  |  100  |  101  |  111</text>
+
+      <!-- Arrow 2 -> 3 -->
+      <text x="1084" y="50" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#7C3AED">→</text>
+      <text x="1084" y="70" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#475569">3 bits each</text>
+
+      <!-- Step 3: Octal -->
+      <rect x="1130" y="10" width="262" height="82" rx="16" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.5"/>
+      <text x="1261" y="34" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#5B21B6">STEP 3: OCTAL RESULT</text>
+      <text x="1261" y="72" text-anchor="middle" class="mono" font-size="30" font-weight="900" fill="#6D28D9">5457₈</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">No heavy division needed: group bits by 3 for octal, by 4 for hex — and use binary as the quick bridge between octal and hex.</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

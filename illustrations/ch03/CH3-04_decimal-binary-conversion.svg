@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <marker id="arrUp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrDn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH3-04</text>
+  <rect x="1312" y="40" width="236" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1430" y="62" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.2.2  (pp. 82–83)</text>
+
+  <text x="52" y="114" class="sans title">Converting Decimal ↔ Binary (Integers &amp; Fractions)</text>
+  <text x="52" y="143" class="sans subtitle">Three golden recipes — pay close attention to which direction you read the answer arrow!</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ==================== BOX 1: BINARY -> DECIMAL (Top Full Width) ==================== -->
+  <g transform="translate(52, 192)">
+    <rect width="1496" height="276" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="1456" height="6" rx="3" fill="#2563EB"/>
+    <circle cx="46" cy="48" r="18" fill="#2563EB"/><text x="46" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="78" y="55" class="sans" font-size="22" font-weight="800" fill="#0F172A">Binary → Decimal   (Multiply each bit by 2ᵏ and add up)</text>
+    <rect x="1220" y="34" width="244" height="30" rx="15" fill="#EFF6FF"/>
+    <text x="1342" y="54" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#1D4ED8">Example: 101101₂ → ?</text>
+
+    <!-- 6 bit columns -->
+    <g transform="translate(150, 88)">
+      <!-- 1×32 -->
+      <rect x="0" y="0" width="128" height="58" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+      <text x="64" y="40" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#0F172A">1</text>
+      <text x="64" y="82" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#475569">× 2⁵ (32)</text>
+      <text x="64" y="108" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#1D4ED8">32</text>
+
+      <!-- 0×16 -->
+      <rect x="160" y="0" width="128" height="58" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+      <text x="224" y="40" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#94A3B8">0</text>
+      <text x="224" y="82" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#94A3B8">× 2⁴ (16)</text>
+      <text x="224" y="108" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#94A3B8">0</text>
+
+      <!-- 1×8 -->
+      <rect x="320" y="0" width="128" height="58" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+      <text x="384" y="40" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#0F172A">1</text>
+      <text x="384" y="82" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#475569">× 2³ (8)</text>
+      <text x="384" y="108" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#1D4ED8">8</text>
+
+      <!-- 1×4 -->
+      <rect x="480" y="0" width="128" height="58" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+      <text x="544" y="40" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#0F172A">1</text>
+      <text x="544" y="82" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#475569">× 2² (4)</text>
+      <text x="544" y="108" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#1D4ED8">4</text>
+
+      <!-- 0×2 -->
+      <rect x="640" y="0" width="128" height="58" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+      <text x="704" y="40" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#94A3B8">0</text>
+      <text x="704" y="82" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#94A3B8">× 2¹ (2)</text>
+      <text x="704" y="108" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#94A3B8">0</text>
+
+      <!-- 1×1 -->
+      <rect x="800" y="0" width="128" height="58" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+      <text x="864" y="40" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#0F172A">1</text>
+      <text x="864" y="82" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#475569">× 2⁰ (1)</text>
+      <text x="864" y="108" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#1D4ED8">1</text>
+
+      <!-- Plus signs -->
+      <g font-size="20" font-weight="800" fill="#94A3B8" text-anchor="middle" class="mono">
+        <text x="144" y="108">+</text><text x="304" y="108">+</text><text x="464" y="108">+</text>
+        <text x="624" y="108">+</text><text x="784" y="108">+</text>
+      </g>
+
+      <!-- Result box -->
+      <text x="970" y="108" text-anchor="middle" class="mono" font-size="24" font-weight="800" fill="#0F172A">=</text>
+      <rect x="1008" y="66" width="180" height="62" rx="14" fill="#2563EB"/>
+      <text x="1098" y="106" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#FFFFFF">45₁₀</text>
+    </g>
+
+    <rect x="34" y="218" width="1428" height="36" rx="10" fill="#EFF6FF"/>
+    <text x="748" y="241" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1E40AF">Tip: Powers of 2 double from right to left (1, 2, 4, 8, 16, 32, …). Just add up every column that has a "1"!</text>
+  </g>
+
+  <!-- ==================== BOX 2: DECIMAL INTEGER -> BINARY (Bottom-Left) ==================== -->
+  <g transform="translate(52, 494)">
+    <rect width="732" height="580" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="6" rx="3" fill="#10B981"/>
+    <circle cx="46" cy="48" r="18" fill="#10B981"/><text x="46" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="78" y="55" class="sans" font-size="21" font-weight="800" fill="#0F172A">Whole Number → Binary</text>
+    <text x="78" y="78" class="sans" font-size="14" font-weight="600" fill="#047857">Repeatedly DIVIDE by 2 — keep each remainder</text>
+
+    <rect x="34" y="102" width="220" height="34" rx="17" fill="#ECFDF5"/>
+    <text x="144" y="124" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#065F46">Example: 25₁₀ → ?</text>
+
+    <!-- Division Table -->
+    <g transform="translate(34, 152)">
+      <rect width="540" height="288" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="540" height="44" rx="14" fill="#ECFDF5"/>
+      <rect y="30" width="540" height="14" fill="#ECFDF5"/>
+      <text x="130" y="29" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#065F46">Division</text>
+      <text x="315" y="29" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#065F46">Quotient</text>
+      <text x="462" y="29" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#065F46">Remainder</text>
+
+      <g class="mono" font-size="18" font-weight="700" text-anchor="middle" fill="#1E293B">
+        <line x1="0" y1="92" x2="540" y2="92" stroke="#E2E8F0"/>
+        <text x="130" y="75">25 ÷ 2</text><text x="315" y="75">12</text>
+        <rect x="424" y="54" width="76" height="30" rx="8" fill="#10B981"/><text x="462" y="75" fill="#FFFFFF" font-weight="900">1</text>
+
+        <line x1="0" y1="140" x2="540" y2="140" stroke="#E2E8F0"/>
+        <text x="130" y="123">12 ÷ 2</text><text x="315" y="123">6</text>
+        <rect x="424" y="102" width="76" height="30" rx="8" fill="#E2E8F0"/><text x="462" y="123" fill="#334155" font-weight="900">0</text>
+
+        <line x1="0" y1="188" x2="540" y2="188" stroke="#E2E8F0"/>
+        <text x="130" y="171">6 ÷ 2</text><text x="315" y="171">3</text>
+        <rect x="424" y="150" width="76" height="30" rx="8" fill="#E2E8F0"/><text x="462" y="171" fill="#334155" font-weight="900">0</text>
+
+        <line x1="0" y1="236" x2="540" y2="236" stroke="#E2E8F0"/>
+        <text x="130" y="219">3 ÷ 2</text><text x="315" y="219">1</text>
+        <rect x="424" y="198" width="76" height="30" rx="8" fill="#10B981"/><text x="462" y="219" fill="#FFFFFF" font-weight="900">1</text>
+
+        <text x="130" y="267">1 ÷ 2</text><text x="315" y="267" fill="#94A3B8">0 (stop!)</text>
+        <rect x="424" y="246" width="76" height="30" rx="8" fill="#10B981"/><text x="462" y="267" fill="#FFFFFF" font-weight="900">1</text>
+      </g>
+    </g>
+
+    <!-- UP ARROW reading bottom-to-top -->
+    <line x1="604" y1="428" x2="604" y2="206" stroke="#10B981" stroke-width="5" stroke-linecap="round" marker-end="url(#arrUp)"/>
+    <text x="646" y="216" class="mono" font-size="13" font-weight="900" fill="#047857">LSB</text>
+    <text x="646" y="314" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#047857" transform="rotate(-90 656 314)">READ BOTTOM → TOP</text>
+    <text x="646" y="424" class="mono" font-size="13" font-weight="900" fill="#047857">MSB</text>
+
+    <!-- Final Answer Pill -->
+    <rect x="34" y="468" width="664" height="82" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="366" y="502" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#065F46">Bottom → Top remainders:  1  1  0  0  1</text>
+    <text x="366" y="534" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#047857">25₁₀  =  11001₂</text>
+  </g>
+
+  <!-- ==================== BOX 3: DECIMAL FRACTION -> BINARY (Bottom-Right) ==================== -->
+  <g transform="translate(816, 494)">
+    <rect width="732" height="580" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="6" rx="3" fill="#F59E0B"/>
+    <circle cx="46" cy="48" r="18" fill="#F59E0B"/><text x="46" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="78" y="55" class="sans" font-size="21" font-weight="800" fill="#0F172A">Fraction → Binary</text>
+    <text x="78" y="78" class="sans" font-size="14" font-weight="600" fill="#B45309">Repeatedly MULTIPLY by 2 — keep whole part</text>
+
+    <rect x="34" y="102" width="236" height="34" rx="17" fill="#FFFBEB"/>
+    <text x="152" y="124" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#92400E">Example: 0.46₁₀ → ?</text>
+
+    <!-- Multiply Table -->
+    <g transform="translate(34, 152)">
+      <rect width="540" height="288" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="540" height="44" rx="14" fill="#FFFBEB"/>
+      <rect y="30" width="540" height="14" fill="#FFFBEB"/>
+      <text x="130" y="29" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#92400E">Fraction × 2</text>
+      <text x="315" y="29" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#92400E">Product</text>
+      <text x="462" y="29" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#92400E">Whole Bit</text>
+
+      <g class="mono" font-size="18" font-weight="700" text-anchor="middle" fill="#1E293B">
+        <line x1="0" y1="92" x2="540" y2="92" stroke="#E2E8F0"/>
+        <text x="130" y="75">0.46 × 2</text><text x="315" y="75"><tspan fill="#B45309" font-weight="900">0</tspan>.92</text>
+        <rect x="424" y="54" width="76" height="30" rx="8" fill="#E2E8F0"/><text x="462" y="75" fill="#334155" font-weight="900">0</text>
+
+        <line x1="0" y1="140" x2="540" y2="140" stroke="#E2E8F0"/>
+        <text x="130" y="123">0.92 × 2</text><text x="315" y="123"><tspan fill="#B45309" font-weight="900">1</tspan>.84</text>
+        <rect x="424" y="102" width="76" height="30" rx="8" fill="#F59E0B"/><text x="462" y="123" fill="#FFFFFF" font-weight="900">1</text>
+
+        <line x1="0" y1="188" x2="540" y2="188" stroke="#E2E8F0"/>
+        <text x="130" y="171">0.84 × 2</text><text x="315" y="171"><tspan fill="#B45309" font-weight="900">1</tspan>.68</text>
+        <rect x="424" y="150" width="76" height="30" rx="8" fill="#F59E0B"/><text x="462" y="171" fill="#FFFFFF" font-weight="900">1</text>
+
+        <line x1="0" y1="236" x2="540" y2="236" stroke="#E2E8F0"/>
+        <text x="130" y="219">0.68 × 2</text><text x="315" y="219"><tspan fill="#B45309" font-weight="900">1</tspan>.36</text>
+        <rect x="424" y="198" width="76" height="30" rx="8" fill="#F59E0B"/><text x="462" y="219" fill="#FFFFFF" font-weight="900">1</text>
+
+        <text x="130" y="267">0.36 × 2</text><text x="315" y="267"><tspan fill="#B45309" font-weight="900">0</tspan>.72</text>
+        <rect x="424" y="246" width="76" height="30" rx="8" fill="#E2E8F0"/><text x="462" y="267" fill="#334155" font-weight="900">0</text>
+      </g>
+    </g>
+
+    <!-- DOWN ARROW reading top-to-bottom (FIXES BOOK BUG!) -->
+    <line x1="604" y1="202" x2="604" y2="424" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" marker-end="url(#arrDn)"/>
+    <text x="646" y="216" class="mono" font-size="13" font-weight="900" fill="#B45309">MSB</text>
+    <text x="646" y="314" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#B45309" transform="rotate(90 656 314)">READ TOP → BOTTOM</text>
+    <text x="646" y="424" class="mono" font-size="13" font-weight="900" fill="#B45309">LSB</text>
+
+    <!-- Final Answer Pill -->
+    <rect x="34" y="468" width="664" height="82" rx="16" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+    <text x="366" y="498" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#92400E">Top → Bottom bits:  0  1  1  1  0  …</text>
+    <text x="366" y="528" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#B45309">0.46₁₀  ≈  0.01110…₂</text>
+    <text x="366" y="544" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#78350F">Errata fixed: Textbook p. 83 1st-method arrow swaps MSB/LSB.</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1096" width="1496" height="66" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1135" class="sans caption">Whole numbers: divide by 2 and read bottom-to-top. Fractions: multiply by 2 (dropping the whole digit each time) and read top-to-bottom.</text>
+  <text x="1520" y="1135" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-6%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH3-07</text>
+  <rect x="1340" y="36" width="208" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1444" y="57" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.3  (p. 87)</text>
+
+  <text x="52" y="106" class="sans title">Binary Addition &amp; Subtraction Rules</text>
+  <text x="52" y="133" class="sans subtitle">Only 4 tiny rules each — whenever a column hits "2" (1 + 1), write 0 and carry 1 left!</text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ==================== LEFT HALF: ADDITION ==================== -->
+  <g transform="translate(52, 184)">
+    <rect width="732" height="594" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="7" rx="3.5" fill="#10B981"/>
+    <text x="34" y="48" class="sans" font-size="24" font-weight="800" fill="#047857">+  Binary Addition</text>
+
+    <!-- 4 Rules Box -->
+    <g transform="translate(34, 72)">
+      <rect width="664" height="196" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+      <text x="26" y="32" class="sans" font-size="14" font-weight="800" fill="#065F46">THE 4 RULES (+ 1+1+1 bonus!)</text>
+      <g class="mono" font-size="20" font-weight="800" fill="#0F172A">
+        <text x="42" y="76">0 + 0  =  0</text>
+        <text x="42" y="114">0 + 1  =  1</text>
+        <text x="42" y="152">1 + 0  =  1</text>
+        <rect x="278" y="50" width="356" height="44" rx="10" fill="#10B981"/>
+        <text x="456" y="79" text-anchor="middle" fill="#FFFFFF" font-size="18.5">1 + 1  =  0  (carry 1!)</text>
+        <rect x="278" y="108" width="356" height="44" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+        <text x="456" y="137" text-anchor="middle" fill="#047857" font-size="17.5">1 + 1 + 1 = 1 (carry 1!)</text>
+      </g>
+      <text x="332" y="180" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#065F46">Just like hitting 10 in decimal writes 0 and carries 1 left!</text>
+    </g>
+
+    <!-- Worked Example (Textbook p. 87: 357 + 201 = 558) -->
+    <g transform="translate(34, 294)">
+      <rect width="664" height="268" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="26" y="34" class="sans" font-size="14.5" font-weight="800" fill="#0F172A">Worked Example (Textbook p. 87)</text>
+      <text x="638" y="34" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#64748B">357₁₀ + 201₁₀ = 558₁₀</text>
+
+      <!-- Carry row (aligned 10 columns x: 130..490 step 40) -->
+      <g class="mono" font-size="14" font-weight="800" fill="#10B981" text-anchor="middle">
+        <text x="118" y="78" fill="#64748B" font-size="11.5" text-anchor="end">carry</text>
+        <text x="150" y="78">1</text>
+        <text x="190" y="78">1</text>
+        <text x="230" y="78">1</text>
+        <text x="470" y="78">1</text>
+      </g>
+
+      <!-- Numbers (right-aligned across 10 cols: 150,190,230,270,310,350,390,430,470,510) -->
+      <!-- Row 1: 101100101 (9 bits: cols 2..10) -->
+      <g class="mono" font-size="28" font-weight="900" fill="#0F172A" text-anchor="middle">
+        <text x="190" y="120">1</text><text x="230" y="120">0</text><text x="270" y="120">1</text>
+        <text x="310" y="120">1</text><text x="350" y="120">0</text><text x="390" y="120">0</text>
+        <text x="430" y="120">1</text><text x="470" y="120">0</text><text x="510" y="120">1</text>
+        <text x="614" y="120" font-size="14" font-weight="700" fill="#64748B">(357)</text>
+
+        <!-- Row 2: + 11001001 (8 bits: cols 3..10) -->
+        <text x="150" y="162" fill="#10B981">+</text>
+        <text x="230" y="162">1</text><text x="270" y="162">1</text><text x="310" y="162">0</text>
+        <text x="350" y="162">0</text><text x="390" y="162">1</text><text x="430" y="162">0</text>
+        <text x="470" y="162">0</text><text x="510" y="162">1</text>
+        <text x="614" y="162" font-size="14" font-weight="700" fill="#64748B">(201)</text>
+      </g>
+
+      <line x1="126" y1="180" x2="536" y2="180" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Sum: 1000101110 (10 bits: cols 1..10) -->
+      <rect x="126" y="190" width="410" height="46" rx="10" fill="#ECFDF5"/>
+      <g class="mono" font-size="28" font-weight="900" fill="#047857" text-anchor="middle">
+        <text x="150" y="222">1</text><text x="190" y="222">0</text><text x="230" y="222">0</text>
+        <text x="270" y="222">0</text><text x="310" y="222">1</text><text x="350" y="222">0</text>
+        <text x="390" y="222">1</text><text x="430" y="222">1</text><text x="470" y="222">1</text>
+        <text x="510" y="222">0</text>
+        <text x="614" y="222" font-size="14" font-weight="800" fill="#047857">(558 ✓)</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT HALF: SUBTRACTION ==================== -->
+  <g transform="translate(816, 184)">
+    <rect width="732" height="594" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="7" rx="3.5" fill="#EF4444"/>
+    <text x="34" y="48" class="sans" font-size="24" font-weight="800" fill="#B91C1C">−  Binary Subtraction</text>
+
+    <!-- 4 Rules Box -->
+    <g transform="translate(34, 72)">
+      <rect width="664" height="196" rx="16" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5"/>
+      <text x="26" y="32" class="sans" font-size="14" font-weight="800" fill="#991B1B">THE 4 RULES</text>
+      <g class="mono" font-size="20" font-weight="800" fill="#0F172A">
+        <text x="42" y="76">0 − 0  =  0</text>
+        <text x="42" y="114">1 − 0  =  1</text>
+        <text x="42" y="152">1 − 1  =  0</text>
+        <rect x="278" y="66" width="356" height="64" rx="12" fill="#EF4444"/>
+        <text x="456" y="95" text-anchor="middle" fill="#FFFFFF" font-size="19">0 − 1  =  1</text>
+        <text x="456" y="119" text-anchor="middle" fill="#FEE2E2" font-size="13.5">(borrow 1 = adds "2" from left!)</text>
+      </g>
+      <text x="332" y="180" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#991B1B">In binary, borrowing 1 from the next column gives you 10₂ (= 2)!</text>
+    </g>
+
+    <!-- Worked Example (Textbook p. 87: 357 - 201 = 156) -->
+    <g transform="translate(34, 294)">
+      <rect width="664" height="268" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="26" y="34" class="sans" font-size="14.5" font-weight="800" fill="#0F172A">Worked Example (Textbook p. 87)</text>
+      <text x="638" y="34" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#64748B">357₁₀ − 201₁₀ = 156₁₀</text>
+
+      <!-- Borrow row -->
+      <g class="mono" font-size="14" font-weight="800" fill="#EF4444" text-anchor="middle">
+        <text x="138" y="78" fill="#64748B" font-size="11.5" text-anchor="end">borrow</text>
+        <text x="190" y="78">1</text>
+        <text x="310" y="78">1</text>
+        <text x="350" y="78">1</text>
+      </g>
+
+      <!-- Numbers -->
+      <g class="mono" font-size="28" font-weight="900" fill="#0F172A" text-anchor="middle">
+        <text x="190" y="120">1</text><text x="230" y="120">0</text><text x="270" y="120">1</text>
+        <text x="310" y="120">1</text><text x="350" y="120">0</text><text x="390" y="120">0</text>
+        <text x="430" y="120">1</text><text x="470" y="120">0</text><text x="510" y="120">1</text>
+        <text x="614" y="120" font-size="14" font-weight="700" fill="#64748B">(357)</text>
+
+        <text x="150" y="162" fill="#EF4444">−</text>
+        <text x="230" y="162">1</text><text x="270" y="162">1</text><text x="310" y="162">0</text>
+        <text x="350" y="162">0</text><text x="390" y="162">1</text><text x="430" y="162">0</text>
+        <text x="470" y="162">0</text><text x="510" y="162">1</text>
+        <text x="614" y="162" font-size="14" font-weight="700" fill="#64748B">(201)</text>
+      </g>
+
+      <line x1="126" y1="180" x2="536" y2="180" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Difference: 10011100 (8 bits: cols 3..10) -->
+      <rect x="126" y="190" width="410" height="46" rx="10" fill="#FEF2F2"/>
+      <g class="mono" font-size="28" font-weight="900" fill="#B91C1C" text-anchor="middle">
+        <text x="230" y="222">1</text><text x="270" y="222">0</text><text x="310" y="222">0</text>
+        <text x="350" y="222">1</text><text x="390" y="222">1</text><text x="430" y="222">1</text>
+        <text x="470" y="222">0</text><text x="510" y="222">0</text>
+        <text x="614" y="222" font-size="14" font-weight="800" fill="#B91C1C">(156 ✓)</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">Binary math only uses 0 and 1: hit 2 when adding → write 0, carry 1. Need to subtract 1 from 0? Borrow 1 (which equals 2) from the left!</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Always verify by converting to decimal!</text>
+</svg>

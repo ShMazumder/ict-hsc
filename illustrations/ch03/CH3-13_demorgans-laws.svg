@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .th { font-size: 14.5px; font-weight: 800; fill: #334155; }
+      .b1 { font-size: 16px; font-weight: 800; fill: #047857; }
+      .b0 { font-size: 16px; font-weight: 800; fill: #B91C1C; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH3-13</text>
+  <rect x="1308" y="36" width="240" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1428" y="57" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.7.2 &amp; §3.7.4  (pp. 97–99)</text>
+
+  <text x="52" y="106" class="sans title">De Morgan's Two Laws (Visual &amp; Truth-Table Proof)</text>
+  <text x="52" y="133" class="sans subtitle">The #1 memory trick in digital logic: <tspan font-weight="800" fill="#B91C1C">"Break the bar, flip the sign ( · ↔ + )!"</tspan></text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- ==================== LAW 1: (x·y)' = x' + y' ==================== -->
+  <g transform="translate(52, 180)">
+    <rect width="1496" height="294" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="20" width="10" height="254" rx="5" fill="#2563EB"/>
+
+    <!-- Law badge & formula -->
+    <rect x="34" y="24" width="100" height="28" rx="14" fill="#EFF6FF"/>
+    <text x="84" y="43" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#1D4ED8">LAW 1</text>
+    <g class="mono" font-size="25" font-weight="900" fill="#0F172A" text-anchor="middle">
+      <line x1="150" y1="21" x2="230" y2="21" stroke="#2563EB" stroke-width="3.2"/>
+      <text x="190" y="47">x · y</text>
+      <text x="262" y="47">=</text>
+      <line x1="286" y1="24" x2="306" y2="24" stroke="#2563EB" stroke-width="3.2"/>
+      <text x="296" y="47">x</text>
+      <text x="330" y="47">+</text>
+      <line x1="354" y1="24" x2="374" y2="24" stroke="#2563EB" stroke-width="3.2"/>
+      <text x="364" y="47">y</text>
+    </g>
+    <text x="414" y="44" class="sans" font-size="14" font-weight="700" fill="#64748B">("NOT (x AND y)"  ≡  "(NOT x) OR (NOT y)")</text>
+
+    <!-- Gate Equivalence: NAND ≡ Bubbled-Input OR -->
+    <g transform="translate(64, 96)">
+      <!-- NAND gate -->
+      <line x1="20" y1="42" x2="86" y2="42" stroke="#0F172A" stroke-width="3.5"/>
+      <line x1="20" y1="86" x2="86" y2="86" stroke="#0F172A" stroke-width="3.5"/>
+      <path d="M86 20 L134 20 A44 44 0 0 1 134 108 L86 108 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="3.8"/>
+      <circle cx="190" cy="64" r="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.8"/>
+      <line x1="200" y1="64" x2="254" y2="64" stroke="#0F172A" stroke-width="3.5"/>
+      <text x="10" y="48" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">x</text>
+      <text x="10" y="92" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">y</text>
+      <text x="130" y="144" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#1D4ED8">NAND Gate</text>
+
+      <!-- ≡ sign -->
+      <text x="314" y="74" text-anchor="middle" class="sans" font-size="40" font-weight="900" fill="#10B981">≡</text>
+
+      <!-- Bubbled-input OR gate -->
+      <line x1="392" y1="42" x2="452" y2="42" stroke="#0F172A" stroke-width="3.5"/>
+      <line x1="392" y1="86" x2="452" y2="86" stroke="#0F172A" stroke-width="3.5"/>
+      <circle cx="462" cy="42" r="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="3.5"/>
+      <circle cx="462" cy="86" r="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="3.5"/>
+      <path d="M468 20 Q498 64 468 108 L508 108 Q550 108 580 64 Q550 20 508 20 Z" fill="#F0FDFA" stroke="#0D9488" stroke-width="3.8"/>
+      <line x1="580" y1="64" x2="634" y2="64" stroke="#0F172A" stroke-width="3.5"/>
+      <text x="380" y="48" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">x</text>
+      <text x="380" y="92" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">y</text>
+      <text x="520" y="144" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#0F766E">OR with Inverted Inputs</text>
+    </g>
+
+    <!-- Truth Table Proof -->
+    <g transform="translate(868, 56)">
+      <rect width="594" height="206" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="594" height="44" rx="14" fill="#F1F5F9"/>
+      <rect y="30" width="594" height="14" fill="#F1F5F9"/>
+      <rect x="256" y="44" width="168" height="160" fill="#ECFDF5" opacity="0.55"/>
+      <rect x="424" y="44" width="168" height="160" fill="#ECFDF5" opacity="0.55"/>
+      <line x1="0" y1="44" x2="594" y2="44" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="0" y1="84" x2="594" y2="84" stroke="#E2E8F0"/>
+      <line x1="0" y1="124" x2="594" y2="124" stroke="#E2E8F0"/>
+      <line x1="0" y1="164" x2="594" y2="164" stroke="#E2E8F0"/>
+      <line x1="128" y1="0" x2="128" y2="206" stroke="#CBD5E1"/>
+      <line x1="256" y1="0" x2="256" y2="206" stroke="#CBD5E1" stroke-width="2"/>
+      <line x1="424" y1="0" x2="424" y2="206" stroke="#10B981" stroke-width="2"/>
+
+      <g class="mono th" text-anchor="middle">
+        <text x="64" y="29">x</text>
+        <text x="192" y="29">y</text>
+        <text x="340" y="30" fill="#1D4ED8">x·y</text>
+        <line x1="324" y1="14" x2="356" y2="14" stroke="#1D4ED8" stroke-width="2.2"/>
+        <text x="509" y="30" fill="#0F766E">x + y</text>
+        <line x1="482" y1="15" x2="495" y2="15" stroke="#0F766E" stroke-width="2.2"/>
+        <line x1="523" y1="15" x2="536" y2="15" stroke="#0F766E" stroke-width="2.2"/>
+      </g>
+      <g class="mono" text-anchor="middle">
+        <text x="64" y="70" class="b0">0</text><text x="192" y="70" class="b0">0</text><text x="340" y="70" class="b1">1</text><text x="509" y="70" class="b1">1</text>
+        <text x="64" y="110" class="b0">0</text><text x="192" y="110" class="b1">1</text><text x="340" y="110" class="b1">1</text><text x="509" y="110" class="b1">1</text>
+        <text x="64" y="150" class="b1">1</text><text x="192" y="150" class="b0">0</text><text x="340" y="150" class="b1">1</text><text x="509" y="150" class="b1">1</text>
+        <text x="64" y="190" class="b1">1</text><text x="192" y="190" class="b1">1</text><text x="340" y="190" class="b0">0</text><text x="509" y="190" class="b0">0</text>
+      </g>
+      <text x="424" y="226" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#047857">Identical outputs (1, 1, 1, 0) ✓</text>
+    </g>
+  </g>
+
+  <!-- ==================== LAW 2: (x+y)' = x' · y' ==================== -->
+  <g transform="translate(52, 494)">
+    <rect width="1496" height="294" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="20" width="10" height="254" rx="5" fill="#7C3AED"/>
+
+    <rect x="34" y="24" width="100" height="28" rx="14" fill="#F5F3FF"/>
+    <text x="84" y="43" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#6D28D9">LAW 2</text>
+    <g class="mono" font-size="25" font-weight="900" fill="#0F172A" text-anchor="middle">
+      <line x1="150" y1="21" x2="230" y2="21" stroke="#7C3AED" stroke-width="3.2"/>
+      <text x="190" y="47">x + y</text>
+      <text x="262" y="47">=</text>
+      <line x1="286" y1="24" x2="306" y2="24" stroke="#7C3AED" stroke-width="3.2"/>
+      <text x="296" y="47">x</text>
+      <text x="330" y="47">·</text>
+      <line x1="354" y1="24" x2="374" y2="24" stroke="#7C3AED" stroke-width="3.2"/>
+      <text x="364" y="47">y</text>
+    </g>
+    <text x="414" y="44" class="sans" font-size="14" font-weight="700" fill="#64748B">("NOT (x OR y)"  ≡  "(NOT x) AND (NOT y)")</text>
+
+    <!-- Gate Equivalence: NOR ≡ Bubbled-Input AND -->
+    <g transform="translate(64, 96)">
+      <!-- NOR gate -->
+      <line x1="20" y1="42" x2="88" y2="42" stroke="#0F172A" stroke-width="3.5"/>
+      <line x1="20" y1="86" x2="88" y2="86" stroke="#0F172A" stroke-width="3.5"/>
+      <path d="M72 20 Q104 64 72 108 L112 108 Q154 108 184 64 Q154 20 112 20 Z" fill="#F5F3FF" stroke="#7C3AED" stroke-width="3.8"/>
+      <circle cx="195" cy="64" r="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3.8"/>
+      <line x1="205" y1="64" x2="254" y2="64" stroke="#0F172A" stroke-width="3.5"/>
+      <text x="10" y="48" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">x</text>
+      <text x="10" y="92" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">y</text>
+      <text x="130" y="144" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#6D28D9">NOR Gate</text>
+
+      <!-- ≡ sign -->
+      <text x="314" y="74" text-anchor="middle" class="sans" font-size="40" font-weight="900" fill="#10B981">≡</text>
+
+      <!-- Bubbled-input AND gate -->
+      <line x1="392" y1="42" x2="452" y2="42" stroke="#0F172A" stroke-width="3.5"/>
+      <line x1="392" y1="86" x2="452" y2="86" stroke="#0F172A" stroke-width="3.5"/>
+      <circle cx="462" cy="42" r="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3.5"/>
+      <circle cx="462" cy="86" r="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3.5"/>
+      <path d="M474 20 L522 20 A44 44 0 0 1 522 108 L474 108 Z" fill="#FFFBEB" stroke="#F59E0B" stroke-width="3.8"/>
+      <line x1="566" y1="64" x2="634" y2="64" stroke="#0F172A" stroke-width="3.5"/>
+      <text x="380" y="48" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">x</text>
+      <text x="380" y="92" text-anchor="end" class="mono" font-size="18" font-weight="800" fill="#0F172A">y</text>
+      <text x="520" y="144" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#B45309">AND with Inverted Inputs</text>
+    </g>
+
+    <!-- Truth Table Proof -->
+    <g transform="translate(868, 56)">
+      <rect width="594" height="206" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="594" height="44" rx="14" fill="#F1F5F9"/>
+      <rect y="30" width="594" height="14" fill="#F1F5F9"/>
+      <rect x="256" y="44" width="168" height="160" fill="#ECFDF5" opacity="0.55"/>
+      <rect x="424" y="44" width="168" height="160" fill="#ECFDF5" opacity="0.55"/>
+      <line x1="0" y1="44" x2="594" y2="44" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="0" y1="84" x2="594" y2="84" stroke="#E2E8F0"/>
+      <line x1="0" y1="124" x2="594" y2="124" stroke="#E2E8F0"/>
+      <line x1="0" y1="164" x2="594" y2="164" stroke="#E2E8F0"/>
+      <line x1="128" y1="0" x2="128" y2="206" stroke="#CBD5E1"/>
+      <line x1="256" y1="0" x2="256" y2="206" stroke="#CBD5E1" stroke-width="2"/>
+      <line x1="424" y1="0" x2="424" y2="206" stroke="#10B981" stroke-width="2"/>
+
+      <g class="mono th" text-anchor="middle">
+        <text x="64" y="29">x</text>
+        <text x="192" y="29">y</text>
+        <text x="340" y="30" fill="#6D28D9">x+y</text>
+        <line x1="322" y1="14" x2="358" y2="14" stroke="#6D28D9" stroke-width="2.2"/>
+        <text x="509" y="30" fill="#B45309">x · y</text>
+        <line x1="482" y1="15" x2="495" y2="15" stroke="#B45309" stroke-width="2.2"/>
+        <line x1="523" y1="15" x2="536" y2="15" stroke="#B45309" stroke-width="2.2"/>
+      </g>
+      <g class="mono" text-anchor="middle">
+        <text x="64" y="70" class="b0">0</text><text x="192" y="70" class="b0">0</text><text x="340" y="70" class="b1">1</text><text x="509" y="70" class="b1">1</text>
+        <text x="64" y="110" class="b0">0</text><text x="192" y="110" class="b1">1</text><text x="340" y="110" class="b0">0</text><text x="509" y="110" class="b0">0</text>
+        <text x="64" y="150" class="b1">1</text><text x="192" y="150" class="b0">0</text><text x="340" y="150" class="b0">0</text><text x="509" y="150" class="b0">0</text>
+        <text x="64" y="190" class="b1">1</text><text x="192" y="190" class="b1">1</text><text x="340" y="190" class="b0">0</text><text x="509" y="190" class="b0">0</text>
+      </g>
+      <text x="424" y="226" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#047857">Identical outputs (1, 0, 0, 0) ✓</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">Break the long bar and flip AND ↔ OR — this also works for 3, 4, or n variables (e.g. NOT(a·b·c) = (NOT a) + (NOT b) + (NOT c)).</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

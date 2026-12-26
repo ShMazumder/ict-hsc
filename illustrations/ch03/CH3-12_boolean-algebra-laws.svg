@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .law-t { font-size: 18px; font-weight: 800; fill: #0F172A; }
+      .law-eq { font-size: 20px; font-weight: 800; fill: #1E293B; }
+      .law-p { font-size: 13px; font-weight: 600; fill: #64748B; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH3-12</text>
+  <rect x="1308" y="40" width="240" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1428" y="62" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.7.1–3.7.2  (pp. 94–96)</text>
+
+  <text x="52" y="114" class="sans title">Boolean Algebra Laws &amp; Order of Operations</text>
+  <text x="52" y="143" class="sans subtitle">Only two values exist — <tspan font-weight="800" fill="#B91C1C">0</tspan> and <tspan font-weight="800" fill="#047857">1</tspan> — learn these rules once to shrink huge circuits down to a few gates!</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- TOP STRIP: ORDER OF OPERATIONS + 3 BASIC OPS -->
+  <g transform="translate(52, 192)">
+    <rect width="1496" height="112" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="32" y="42" class="sans" font-size="16" font-weight="800" fill="#0F172A">Order of Evaluation (Precedence):</text>
+
+    <!-- 4 Steps -->
+    <rect x="32" y="54" width="152" height="38" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="108" y="79" text-anchor="middle" class="mono" font-size="15.5" font-weight="900" fill="#0F172A">1. (  ) Brackets</text>
+
+    <text x="202" y="79" text-anchor="middle" class="sans" font-size="18" font-weight="900" fill="#94A3B8">→</text>
+
+    <rect x="220" y="54" width="146" height="38" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+    <text x="293" y="79" text-anchor="middle" class="mono" font-size="15.5" font-weight="900" fill="#6D28D9">2. NOT (x)</text>
+    <line x1="327" y1="62" x2="340" y2="62" stroke="#6D28D9" stroke-width="2.4" stroke-linecap="round"/>
+
+    <text x="384" y="79" text-anchor="middle" class="sans" font-size="18" font-weight="900" fill="#94A3B8">→</text>
+
+    <rect x="402" y="54" width="146" height="38" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="475" y="79" text-anchor="middle" class="mono" font-size="15.5" font-weight="900" fill="#1D4ED8">3. AND (·)</text>
+
+    <text x="566" y="79" text-anchor="middle" class="sans" font-size="18" font-weight="900" fill="#94A3B8">→</text>
+
+    <rect x="584" y="54" width="140" height="38" rx="10" fill="#F0FDFA" stroke="#5EEAD4"/>
+    <text x="654" y="79" text-anchor="middle" class="mono" font-size="15.5" font-weight="900" fill="#0F766E">4. OR (+)</text>
+
+    <line x1="758" y1="22" x2="758" y2="92" stroke="#E2E8F0" stroke-width="2"/>
+
+    <!-- Golden Warning -->
+    <text x="790" y="42" class="sans" font-size="16" font-weight="800" fill="#B45309">Key Boolean Twist (No "2" Exists!):</text>
+    <rect x="790" y="54" width="150" height="38" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+    <text x="865" y="79" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#047857">1 + 1 = 1</text>
+    <rect x="954" y="54" width="150" height="38" rx="10" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="1029" y="79" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#B45309">1 · 0 = 0</text>
+    <rect x="1118" y="54" width="160" height="38" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+    <text x="1198" y="79" text-anchor="middle" class="mono" font-size="16" font-weight="900" fill="#6D28D9">0 = 1,  1 = 0</text>
+    <line x1="1142" y1="63" x2="1153" y2="63" stroke="#6D28D9" stroke-width="2.4"/>
+    <line x1="1212" y1="63" x2="1223" y2="63" stroke="#6D28D9" stroke-width="2.4"/>
+    <rect x="1292" y="54" width="174" height="38" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <text x="1379" y="79" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#B91C1C">Values: ONLY 0 &amp; 1</text>
+  </g>
+
+  <!-- 2×5 LAW GRID (10 cards covering every law in Table 3.6 + Complement!) -->
+  <!-- Row 1 -->
+  <g transform="translate(52, 328)">
+    <!-- 1. Identity -->
+    <rect width="732" height="132" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="96" rx="4" fill="#2563EB"/>
+    <text x="30" y="42" class="sans law-t">1. Identity Law</text>
+    <text x="30" y="64" class="sans law-p">Adding 0 or multiplying by 1 leaves x unchanged.</text>
+    <rect x="30" y="78" width="290" height="38" rx="10" fill="#EFF6FF"/>
+    <text x="175" y="104" text-anchor="middle" class="mono law-eq" fill="#1D4ED8">x + 0 = x</text>
+    <rect x="342" y="78" width="290" height="38" rx="10" fill="#EFF6FF"/>
+    <text x="487" y="104" text-anchor="middle" class="mono law-eq" fill="#1D4ED8">x · 1 = x</text>
+  </g>
+  <g transform="translate(816, 328)">
+    <!-- 2. Domination (Null) -->
+    <rect width="732" height="132" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="96" rx="4" fill="#0D9488"/>
+    <text x="30" y="42" class="sans law-t">2. Domination (Null) Law</text>
+    <text x="30" y="64" class="sans law-p">OR with 1 always wins (1); AND with 0 always forces 0.</text>
+    <rect x="30" y="78" width="290" height="38" rx="10" fill="#F0FDFA"/>
+    <text x="175" y="104" text-anchor="middle" class="mono law-eq" fill="#0F766E">x + 1 = 1</text>
+    <rect x="342" y="78" width="290" height="38" rx="10" fill="#F0FDFA"/>
+    <text x="487" y="104" text-anchor="middle" class="mono law-eq" fill="#0F766E">x · 0 = 0</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(52, 480)">
+    <!-- 3. Idempotent (FIXES BOOK TYPO x·x=1!) -->
+    <rect width="732" height="132" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="96" rx="4" fill="#10B981"/>
+    <text x="30" y="42" class="sans law-t">3. Idempotent Law</text>
+    <text x="30" y="64" class="sans law-p">Combining a variable with itself gives itself back.</text>
+    <rect x="30" y="78" width="290" height="38" rx="10" fill="#ECFDF5"/>
+    <text x="175" y="104" text-anchor="middle" class="mono law-eq" fill="#047857">x + x = x</text>
+    <rect x="342" y="78" width="290" height="38" rx="10" fill="#ECFDF5"/>
+    <text x="487" y="104" text-anchor="middle" class="mono law-eq" fill="#047857">x · x = x</text>
+    <text x="646" y="102" class="sans" font-size="11" font-weight="700" fill="#B91C1C">≠ 1!</text>
+  </g>
+  <g transform="translate(816, 480)">
+    <!-- 4. Double Complement & Complement -->
+    <rect width="732" height="132" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="96" rx="4" fill="#7C3AED"/>
+    <text x="30" y="42" class="sans law-t">4. Complement &amp; Double Complement</text>
+    <text x="30" y="64" class="sans law-p">Flipping twice returns x; pairing x with NOT x locks 0 or 1.</text>
+    <rect x="30" y="78" width="186" height="38" rx="10" fill="#F5F3FF"/>
+    <text x="123" y="105" text-anchor="middle" class="mono law-eq" fill="#6D28D9">x = x</text>
+    <line x1="90" y1="87" x2="104" y2="87" stroke="#6D28D9" stroke-width="2.4"/>
+    <line x1="90" y1="82" x2="104" y2="82" stroke="#6D28D9" stroke-width="2.4"/>
+
+    <rect x="234" y="78" width="214" height="38" rx="10" fill="#F5F3FF"/>
+    <text x="341" y="105" text-anchor="middle" class="mono law-eq" fill="#6D28D9">x + x = 1</text>
+    <line x1="335" y1="86" x2="348" y2="86" stroke="#6D28D9" stroke-width="2.4"/>
+
+    <rect x="466" y="78" width="214" height="38" rx="10" fill="#F5F3FF"/>
+    <text x="573" y="105" text-anchor="middle" class="mono law-eq" fill="#6D28D9">x · x = 0</text>
+    <line x1="567" y1="86" x2="580" y2="86" stroke="#6D28D9" stroke-width="2.4"/>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(52, 632)">
+    <!-- 5. Commutative -->
+    <rect width="732" height="132" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="96" rx="4" fill="#F59E0B"/>
+    <text x="30" y="42" class="sans law-t">5. Commutative Law</text>
+    <text x="30" y="64" class="sans law-p">Order of inputs does not matter — swap freely!</text>
+    <rect x="30" y="78" width="320" height="38" rx="10" fill="#FFFBEB"/>
+    <text x="190" y="104" text-anchor="middle" class="mono law-eq" fill="#B45309">x + y = y + x</text>
+    <rect x="372" y="78" width="320" height="38" rx="10" fill="#FFFBEB"/>
+    <text x="532" y="104" text-anchor="middle" class="mono law-eq" fill="#B45309">x · y = y · x</text>
+  </g>
+  <g transform="translate(816, 632)">
+    <!-- 6. Associative -->
+    <rect width="732" height="132" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="96" rx="4" fill="#2563EB"/>
+    <text x="30" y="42" class="sans law-t">6. Associative Law</text>
+    <text x="30" y="64" class="sans law-p">Same operator repeated? Move parentheses freely.</text>
+    <rect x="30" y="78" width="330" height="38" rx="10" fill="#EFF6FF"/>
+    <text x="195" y="103" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#1D4ED8">x+(y+z) = (x+y)+z</text>
+    <rect x="376" y="78" width="330" height="38" rx="10" fill="#EFF6FF"/>
+    <text x="541" y="103" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#1D4ED8">x·(y·z) = (x·y)·z</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(52, 784)">
+    <!-- 7. Distributive -->
+    <rect width="732" height="136" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="100" rx="4" fill="#0D9488"/>
+    <text x="30" y="42" class="sans law-t">7. Distributive Law  (Both Forms!)</text>
+    <text x="30" y="64" class="sans law-p">2nd form is UNIQUE to Boolean algebra — super common in exams!</text>
+    <rect x="30" y="78" width="320" height="42" rx="10" fill="#F0FDFA"/>
+    <text x="190" y="105" text-anchor="middle" class="mono" font-size="16.5" font-weight="800" fill="#0F766E">x(y+z) = xy + xz</text>
+    <rect x="370" y="78" width="334" height="42" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+    <text x="537" y="105" text-anchor="middle" class="mono" font-size="16.5" font-weight="800" fill="#047857">x + yz = (x+y)(x+z)</text>
+  </g>
+  <g transform="translate(816, 784)">
+    <!-- 8. Absorption -->
+    <rect width="732" height="136" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="100" rx="4" fill="#10B981"/>
+    <text x="30" y="42" class="sans law-t">8. Absorption Law  (Shrink Magic!)</text>
+    <text x="30" y="64" class="sans law-p">The extra term vanishes completely: x + xy = x(1+y) = x·1 = x!</text>
+    <rect x="30" y="78" width="320" height="42" rx="10" fill="#ECFDF5"/>
+    <text x="190" y="105" text-anchor="middle" class="mono law-eq" fill="#047857">x + xy = x</text>
+    <rect x="370" y="78" width="334" height="42" rx="10" fill="#ECFDF5"/>
+    <text x="537" y="105" text-anchor="middle" class="mono law-eq" fill="#047857">x(x + y) = x</text>
+  </g>
+
+  <!-- Row 5: De Morgan Spotlight -->
+  <g transform="translate(52, 940)">
+    <rect width="1496" height="134" rx="18" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="2" filter="url(#sh)"/>
+    <text x="34" y="40" class="sans" font-size="20" font-weight="900" fill="#991B1B">9. De Morgan's Theorems  —  "Break the bar, flip the sign (· ↔ +)!"  (Full visual proof in CH3-13 →)</text>
+
+    <rect x="34" y="58" width="690" height="54" rx="12" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.8"/>
+    <g class="mono" font-size="24" font-weight="900" fill="#B91C1C" text-anchor="middle">
+      <line x1="266" y1="68" x2="344" y2="68" stroke="#B91C1C" stroke-width="3.2"/>
+      <text x="305" y="95">x · y</text>
+      <text x="379" y="95">=</text>
+      <line x1="416" y1="71" x2="436" y2="71" stroke="#B91C1C" stroke-width="3.2"/>
+      <text x="426" y="95">x</text>
+      <text x="459" y="95">+</text>
+      <line x1="482" y1="71" x2="502" y2="71" stroke="#B91C1C" stroke-width="3.2"/>
+      <text x="492" y="95">y</text>
+    </g>
+
+    <rect x="772" y="58" width="690" height="54" rx="12" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.8"/>
+    <g class="mono" font-size="24" font-weight="900" fill="#B91C1C" text-anchor="middle">
+      <line x1="1004" y1="68" x2="1082" y2="68" stroke="#B91C1C" stroke-width="3.2"/>
+      <text x="1043" y="95">x + y</text>
+      <text x="1117" y="95">=</text>
+      <line x1="1154" y1="71" x2="1174" y2="71" stroke="#B91C1C" stroke-width="3.2"/>
+      <text x="1164" y="95">x</text>
+      <text x="1197" y="95">·</text>
+      <line x1="1220" y1="71" x2="1240" y2="71" stroke="#B91C1C" stroke-width="3.2"/>
+      <text x="1230" y="95">y</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1096" width="1496" height="66" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1135" class="sans caption">Errata fixed: Restored missing overbars across pp. 94–101, corrected "9 and 1" → "0 and 1", and fixed Idempotent x·x = x (not 1).</text>
+  <text x="1520" y="1135" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Textbook Table 3.6 (Bug-Free Edition)</text>
+</svg>

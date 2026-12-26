@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13.2px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrOr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F97316"/>
+    </marker>
+    <marker id="arrGr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <!-- Brand Spectrum Bar -->
+  <rect x="0" y="0" width="1600" height="8" fill="#0F2A56"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH3-22</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 3  ·  NUMBER SYSTEMS &amp; DIGITAL DEVICES</text>
+  <rect x="1352" y="28" width="200" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1452" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§3.7.10  (p. 110)</text>
+
+  <text x="48" y="98" class="sans title">4-Bit Ripple-Carry Adder (4 Cascaded Full Adders)</text>
+  <text x="48" y="124" class="sans subtitle">Chain four Full Adders side-by-side and watch each carry ripple LEFT — live trace: <tspan class="mono" font-weight="800" fill="#0F2A56">1011₂ (11) + 0110₂ (6) = 10001₂ (17)</tspan></text>
+
+  <!-- MAIN STAGE CARD -->
+  <g transform="translate(48, 150)">
+    <rect width="1504" height="534" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- Legend pills at top -->
+    <rect x="30" y="20" width="248" height="30" rx="15" fill="#E0F2FE"/>
+    <text x="154" y="40" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0369A1">Live Example:  A = 1011₂ (11)</text>
+    <rect x="292" y="20" width="180" height="30" rx="15" fill="#CCFBF1"/>
+    <text x="382" y="40" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F766E">B = 0110₂ (6)</text>
+    <rect x="486" y="20" width="256" height="30" rx="15" fill="#FFEDD5"/>
+    <text x="614" y="40" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#C2410C">Orange arrows = Carry ripples LEFT</text>
+    <rect x="1126" y="20" width="348" height="30" rx="15" fill="#EDE9FE"/>
+    <text x="1300" y="40" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#6D28D9">Errata fixed: p. 110 says "3 full adders" → actually 4!</text>
+
+    <!-- 4 Full Adder Blocks (MSB left FA4 -> LSB right FA1) -->
+    <!-- Centers: FA4=340, FA3=630, FA2=920, FA1=1210 -->
+
+    <!-- Carry-IN = 0 entering FA1 from far right -->
+    <g transform="translate(1330, 265)">
+      <rect width="124" height="50" rx="12" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+      <text x="62" y="22" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#475569">Cᵢₙ₁ = 0</text>
+      <text x="62" y="39" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#64748B">(always 0)</text>
+      <line x1="0" y1="25" x2="-40" y2="25" stroke="#94A3B8" stroke-width="3.5" marker-end="url(#arrOr)"/>
+    </g>
+
+    <!-- ===== FA4 (MSB: Bit 3) ===== -->
+    <g transform="translate(260, 208)">
+      <!-- Inputs x3, y3 -->
+      <line x1="46" y1="-72" x2="46" y2="0" stroke="#0EA5E9" stroke-width="3.5"/>
+      <circle cx="46" cy="-86" r="23" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.5"/>
+      <text x="46" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0369A1">1</text>
+      <text x="46" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0284C7">A₃</text>
+
+      <line x1="114" y1="-72" x2="114" y2="0" stroke="#0D9488" stroke-width="3.5"/>
+      <circle cx="114" cy="-86" r="23" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="114" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0F766E">0</text>
+      <text x="114" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0D9488">B₃</text>
+
+      <!-- Block -->
+      <rect width="160" height="164" rx="18" fill="#0F2A56" stroke="#7C3AED" stroke-width="3.5"/>
+      <text x="80" y="50" text-anchor="middle" class="sans" font-size="28" font-weight="900" fill="#FFFFFF">FA₄</text>
+      <text x="80" y="74" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#93C5FD">MSB · Bit 3 (8s)</text>
+      <rect x="12" y="92" width="136" height="52" rx="10" fill="#1E3A8A"/>
+      <text x="80" y="114" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#DBEAFE">1 + 0 + c(1)</text>
+      <text x="80" y="133" text-anchor="middle" class="mono" font-size="11.5" font-weight="900" fill="#86EFAC">= 10₂ (S=0, C=1)</text>
+
+      <!-- Output S3 -->
+      <line x1="80" y1="164" x2="80" y2="202" stroke="#16A34A" stroke-width="3.5" marker-end="url(#arrGr)"/>
+      <rect x="44" y="208" width="72" height="52" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+      <text x="80" y="243" text-anchor="middle" class="mono" font-size="27" font-weight="900" fill="#15803D">0</text>
+      <text x="80" y="282" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#0F2A56">S₃ (8s)</text>
+    </g>
+
+    <!-- Final Carry-Out C_OUT4 (leftmost bit = 16s!) -->
+    <line x1="260" y1="290" x2="180" y2="290" stroke="#F97316" stroke-width="4" marker-end="url(#arrOr)"/>
+    <text x="220" y="275" text-anchor="middle" class="mono" font-size="12.5" font-weight="900" fill="#EA580C">Cₒᵤₜ₄ = 1</text>
+    <path d="M 176 290 L 146 290 L 146 410" fill="none" stroke="#F97316" stroke-width="4" marker-end="url(#arrOr)"/>
+    <rect x="106" y="416" width="80" height="52" rx="12" fill="#FFEDD5" stroke="#F97316" stroke-width="3"/>
+    <text x="146" y="451" text-anchor="middle" class="mono" font-size="27" font-weight="900" fill="#C2410C">1</text>
+    <text x="146" y="490" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#C2410C">Cₒᵤₜ (16s)</text>
+
+    <!-- ===== FA3 (Bit 2) ===== -->
+    <g transform="translate(550, 208)">
+      <line x1="46" y1="-72" x2="46" y2="0" stroke="#0EA5E9" stroke-width="3.5"/>
+      <circle cx="46" cy="-86" r="23" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.5"/>
+      <text x="46" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0369A1">0</text>
+      <text x="46" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0284C7">A₂</text>
+
+      <line x1="114" y1="-72" x2="114" y2="0" stroke="#0D9488" stroke-width="3.5"/>
+      <circle cx="114" cy="-86" r="23" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="114" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0F766E">1</text>
+      <text x="114" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0D9488">B₂</text>
+
+      <rect width="160" height="164" rx="18" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3.5"/>
+      <text x="80" y="50" text-anchor="middle" class="sans" font-size="28" font-weight="900" fill="#FFFFFF">FA₃</text>
+      <text x="80" y="74" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#93C5FD">Bit 2 (4s)</text>
+      <rect x="12" y="92" width="136" height="52" rx="10" fill="#1E3A8A"/>
+      <text x="80" y="114" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#DBEAFE">0 + 1 + c(1)</text>
+      <text x="80" y="133" text-anchor="middle" class="mono" font-size="11.5" font-weight="900" fill="#86EFAC">= 10₂ (S=0, C=1)</text>
+
+      <line x1="80" y1="164" x2="80" y2="202" stroke="#16A34A" stroke-width="3.5" marker-end="url(#arrGr)"/>
+      <rect x="44" y="208" width="72" height="52" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+      <text x="80" y="243" text-anchor="middle" class="mono" font-size="27" font-weight="900" fill="#15803D">0</text>
+      <text x="80" y="282" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#0F2A56">S₂ (4s)</text>
+    </g>
+    <!-- Carry FA3 -> FA4 -->
+    <line x1="550" y1="290" x2="426" y2="290" stroke="#F97316" stroke-width="4" marker-end="url(#arrOr)"/>
+    <rect x="454" y="258" width="68" height="24" rx="12" fill="#FFEDD5" stroke="#FDBA74"/>
+    <text x="488" y="274" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#C2410C">C = 1</text>
+
+    <!-- ===== FA2 (Bit 1) ===== -->
+    <g transform="translate(840, 208)">
+      <line x1="46" y1="-72" x2="46" y2="0" stroke="#0EA5E9" stroke-width="3.5"/>
+      <circle cx="46" cy="-86" r="23" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.5"/>
+      <text x="46" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0369A1">1</text>
+      <text x="46" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0284C7">A₁</text>
+
+      <line x1="114" y1="-72" x2="114" y2="0" stroke="#0D9488" stroke-width="3.5"/>
+      <circle cx="114" cy="-86" r="23" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="114" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0F766E">1</text>
+      <text x="114" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0D9488">B₁</text>
+
+      <rect width="160" height="164" rx="18" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3.5"/>
+      <text x="80" y="50" text-anchor="middle" class="sans" font-size="28" font-weight="900" fill="#FFFFFF">FA₂</text>
+      <text x="80" y="74" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#93C5FD">Bit 1 (2s)</text>
+      <rect x="12" y="92" width="136" height="52" rx="10" fill="#1E3A8A"/>
+      <text x="80" y="114" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#DBEAFE">1 + 1 + c(0)</text>
+      <text x="80" y="133" text-anchor="middle" class="mono" font-size="11.5" font-weight="900" fill="#86EFAC">= 10₂ (S=0, C=1)</text>
+
+      <line x1="80" y1="164" x2="80" y2="202" stroke="#16A34A" stroke-width="3.5" marker-end="url(#arrGr)"/>
+      <rect x="44" y="208" width="72" height="52" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+      <text x="80" y="243" text-anchor="middle" class="mono" font-size="27" font-weight="900" fill="#15803D">0</text>
+      <text x="80" y="282" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#0F2A56">S₁ (2s)</text>
+    </g>
+    <!-- Carry FA2 -> FA3 -->
+    <line x1="840" y1="290" x2="716" y2="290" stroke="#F97316" stroke-width="4" marker-end="url(#arrOr)"/>
+    <rect x="744" y="258" width="68" height="24" rx="12" fill="#FFEDD5" stroke="#FDBA74"/>
+    <text x="778" y="274" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#C2410C">C = 1</text>
+
+    <!-- ===== FA1 (LSB: Bit 0) ===== -->
+    <g transform="translate(1130, 208)">
+      <line x1="46" y1="-72" x2="46" y2="0" stroke="#0EA5E9" stroke-width="3.5"/>
+      <circle cx="46" cy="-86" r="23" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.5"/>
+      <text x="46" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0369A1">1</text>
+      <text x="46" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0284C7">A₀</text>
+
+      <line x1="114" y1="-72" x2="114" y2="0" stroke="#0D9488" stroke-width="3.5"/>
+      <circle cx="114" cy="-86" r="23" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="114" y="-79" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#0F766E">0</text>
+      <text x="114" y="-118" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#0D9488">B₀</text>
+
+      <rect width="160" height="164" rx="18" fill="#0F2A56" stroke="#16A34A" stroke-width="3.5"/>
+      <text x="80" y="50" text-anchor="middle" class="sans" font-size="28" font-weight="900" fill="#FFFFFF">FA₁</text>
+      <text x="80" y="74" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#93C5FD">LSB · Bit 0 (1s)</text>
+      <rect x="12" y="92" width="136" height="52" rx="10" fill="#1E3A8A"/>
+      <text x="80" y="114" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#DBEAFE">1 + 0 + c(0)</text>
+      <text x="80" y="133" text-anchor="middle" class="mono" font-size="11.5" font-weight="900" fill="#86EFAC">= 01₂ (S=1, C=0)</text>
+
+      <line x1="80" y1="164" x2="80" y2="202" stroke="#16A34A" stroke-width="3.5" marker-end="url(#arrGr)"/>
+      <rect x="44" y="208" width="72" height="52" rx="12" fill="#16A34A" stroke="#15803D" stroke-width="2.5"/>
+      <text x="80" y="243" text-anchor="middle" class="mono" font-size="27" font-weight="900" fill="#FFFFFF">1</text>
+      <text x="80" y="282" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#0F2A56">S₀ (1s)</text>
+    </g>
+    <!-- Carry FA1 -> FA2 -->
+    <line x1="1130" y1="290" x2="1006" y2="290" stroke="#94A3B8" stroke-width="3.5" marker-end="url(#arrOr)"/>
+    <rect x="1034" y="258" width="68" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="1068" y="274" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#475569">C = 0</text>
+
+    <!-- Check Pill on far right bottom -->
+    <rect x="1316" y="424" width="160" height="44" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+    <text x="1396" y="451" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#15803D">10001₂ = 17 ✓</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Each Full Adder adds one vertical bit column,</text>
+    <text x="20" y="90" class="sans ep-txt">then sends its <tspan class="mono" font-weight="700">Cₒᵤₜ</tspan> straight into the next</text>
+    <text x="20" y="112" class="sans ep-txt">block's <tspan class="mono" font-weight="700">Cᵢₙ</tspan> on the left. Together, 4 blocks add</text>
+    <text x="20" y="134" class="sans ep-txt">two 4-bit numbers and produce a 5-bit sum!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Like 4 students sitting in a row doing a math</text>
+    <text x="527" y="90" class="sans ep-txt">problem together: the student on the right adds</text>
+    <text x="527" y="112" class="sans ep-txt">first and whispers any "carry 1" to the left —</text>
+    <text x="527" y="134" class="sans ep-txt">like dominoes, one ripple at a time!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">n bits need n Full Adders (4 bits = 4 FAs).</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Adding two 4-bit numbers can overflow into a</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">5th bit — caught by the final carry <tspan class="mono" font-weight="700">Cₒᵤₜ₄</tspan>!</text>
+  </g>
+</svg>

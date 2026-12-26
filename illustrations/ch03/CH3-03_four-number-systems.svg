@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .th { font-size: 18px; font-weight: 800; fill: #0F172A; }
+      .tsub { font-size: 13px; font-weight: 700; }
+      .td { font-size: 18px; font-weight: 700; fill: #1E293B; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH3-03</text>
+  <rect x="1312" y="40" width="236" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1430" y="62" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.2.1  (pp. 80–82)</text>
+
+  <text x="52" y="114" class="sans title">The Four Number Systems Side-by-Side (0–16)</text>
+  <text x="52" y="143" class="sans subtitle">Every base counts the exact same quantity — it just wraps around to a second digit at 2, 8, 10, or 16.</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- MAIN TABLE (Left 68%) -->
+  <g transform="translate(52, 192)">
+    <rect width="1020" height="878" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- Table Header -->
+    <rect width="1020" height="74" rx="20" fill="#F1F5F9"/>
+    <rect y="54" width="1020" height="20" fill="#F1F5F9"/>
+    <line x1="0" y1="74" x2="1020" y2="74" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="230" y1="0" x2="230" y2="878" stroke="#E2E8F0" stroke-width="1.5"/>
+    <line x1="540" y1="0" x2="540" y2="878" stroke="#E2E8F0" stroke-width="1.5"/>
+    <line x1="780" y1="0" x2="780" y2="878" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <text x="115" y="34" text-anchor="middle" class="sans th">Decimal</text>
+    <text x="115" y="56" text-anchor="middle" class="mono tsub" fill="#2563EB">Base 10 · 0–9</text>
+
+    <text x="385" y="34" text-anchor="middle" class="sans th">Binary</text>
+    <text x="385" y="56" text-anchor="middle" class="mono tsub" fill="#047857">Base 2 · 0, 1 (8·4·2·1)</text>
+
+    <text x="660" y="34" text-anchor="middle" class="sans th">Octal</text>
+    <text x="660" y="56" text-anchor="middle" class="mono tsub" fill="#6D28D9">Base 8 · 0–7 (3 bits)</text>
+
+    <text x="900" y="34" text-anchor="middle" class="sans th">Hexadecimal</text>
+    <text x="900" y="56" text-anchor="middle" class="mono tsub" fill="#B45309">Base 16 · 0–9, A–F</text>
+
+    <!-- Highlight rows: 10..15 amber tint for A..F, row 16 blue tint for rollover! -->
+    <rect x="2" y="544" width="1016" height="282" fill="#FFFBEB" opacity="0.65"/>
+    <rect x="2" y="826" width="1016" height="50" rx="0" fill="#EFF6FF" opacity="0.9"/>
+
+    <!-- Horizontal lines + Rows 0..16 (each row 47px tall starting y=74) -->
+    <g class="mono td" text-anchor="middle">
+      <line x1="0" y1="121" x2="1020" y2="121" stroke="#E2E8F0"/>
+      <text x="115" y="104">0</text><text x="385" y="104" fill="#047857">0000</text><text x="660" y="104" fill="#6D28D9">0</text><text x="900" y="104" fill="#B45309">0</text>
+      <line x1="0" y1="168" x2="1020" y2="168" stroke="#E2E8F0"/>
+      <text x="115" y="151">1</text><text x="385" y="151" fill="#047857">0001</text><text x="660" y="151" fill="#6D28D9">1</text><text x="900" y="151" fill="#B45309">1</text>
+      <line x1="0" y1="215" x2="1020" y2="215" stroke="#E2E8F0"/>
+      <text x="115" y="198">2</text><text x="385" y="198" fill="#047857">0010</text><text x="660" y="198" fill="#6D28D9">2</text><text x="900" y="198" fill="#B45309">2</text>
+      <line x1="0" y1="262" x2="1020" y2="262" stroke="#E2E8F0"/>
+      <text x="115" y="245">3</text><text x="385" y="245" fill="#047857">0011</text><text x="660" y="245" fill="#6D28D9">3</text><text x="900" y="245" fill="#B45309">3</text>
+      <line x1="0" y1="309" x2="1020" y2="309" stroke="#E2E8F0"/>
+      <text x="115" y="292">4</text><text x="385" y="292" fill="#047857">0100</text><text x="660" y="292" fill="#6D28D9">4</text><text x="900" y="292" fill="#B45309">4</text>
+      <line x1="0" y1="356" x2="1020" y2="356" stroke="#E2E8F0"/>
+      <text x="115" y="339">5</text><text x="385" y="339" fill="#047857">0101</text><text x="660" y="339" fill="#6D28D9">5</text><text x="900" y="339" fill="#B45309">5</text>
+      <line x1="0" y1="403" x2="1020" y2="403" stroke="#E2E8F0"/>
+      <text x="115" y="386">6</text><text x="385" y="386" fill="#047857">0110</text><text x="660" y="386" fill="#6D28D9">6</text><text x="900" y="386" fill="#B45309">6</text>
+      <line x1="0" y1="450" x2="1020" y2="450" stroke="#E2E8F0"/>
+      <text x="115" y="433">7</text><text x="385" y="433" fill="#047857">0111</text><text x="660" y="433" fill="#6D28D9">7</text><text x="900" y="433" fill="#B45309">7</text>
+      <line x1="0" y1="497" x2="1020" y2="497" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="115" y="480">8</text><text x="385" y="480" fill="#047857">1000</text><text x="660" y="480" fill="#6D28D9" font-weight="900">10</text><text x="900" y="480" fill="#B45309">8</text>
+      <line x1="0" y1="544" x2="1020" y2="544" stroke="#E2E8F0"/>
+      <text x="115" y="527">9</text><text x="385" y="527" fill="#047857">1001</text><text x="660" y="527" fill="#6D28D9">11</text><text x="900" y="527" fill="#B45309">9</text>
+      <line x1="0" y1="591" x2="1020" y2="591" stroke="#FDE68A"/>
+      <text x="115" y="574" font-weight="900">10</text><text x="385" y="574" fill="#047857">1010</text><text x="660" y="574" fill="#6D28D9">12</text><text x="900" y="574" fill="#B45309" font-weight="900">A</text>
+      <line x1="0" y1="638" x2="1020" y2="638" stroke="#FDE68A"/>
+      <text x="115" y="621">11</text><text x="385" y="621" fill="#047857">1011</text><text x="660" y="621" fill="#6D28D9">13</text><text x="900" y="621" fill="#B45309" font-weight="900">B</text>
+      <line x1="0" y1="685" x2="1020" y2="685" stroke="#FDE68A"/>
+      <text x="115" y="668">12</text><text x="385" y="668" fill="#047857">1100</text><text x="660" y="668" fill="#6D28D9">14</text><text x="900" y="668" fill="#B45309" font-weight="900">C</text>
+      <line x1="0" y1="732" x2="1020" y2="732" stroke="#FDE68A"/>
+      <text x="115" y="715">13</text><text x="385" y="715" fill="#047857">1101</text><text x="660" y="715" fill="#6D28D9">15</text><text x="900" y="715" fill="#B45309" font-weight="900">D</text>
+      <line x1="0" y1="779" x2="1020" y2="779" stroke="#FDE68A"/>
+      <text x="115" y="762">14</text><text x="385" y="762" fill="#047857">1110</text><text x="660" y="762" fill="#6D28D9">16</text><text x="900" y="762" fill="#B45309" font-weight="900">E</text>
+      <line x1="0" y1="826" x2="1020" y2="826" stroke="#93C5FD" stroke-width="2"/>
+      <text x="115" y="809">15</text><text x="385" y="809" fill="#047857">1111</text><text x="660" y="809" fill="#6D28D9">17</text><text x="900" y="809" fill="#B45309" font-weight="900">F</text>
+      <text x="115" y="858" fill="#1D4ED8" font-weight="900">16</text><text x="385" y="858" fill="#1D4ED8" font-weight="900">10000</text><text x="660" y="858" fill="#1D4ED8" font-weight="900">20</text><text x="900" y="858" fill="#1D4ED8" font-weight="900">10</text>
+    </g>
+  </g>
+
+  <!-- RIGHT SIDEBAR: Memory Cards -->
+  <g transform="translate(1098, 192)">
+    <!-- Binary -->
+    <rect width="450" height="196" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="410" height="6" rx="3" fill="#10B981"/>
+    <text x="26" y="40" class="sans" font-size="19" font-weight="800" fill="#047857">Why Computers Love Binary</text>
+    <text x="26" y="70" class="sans" font-size="14" font-weight="500" fill="#334155">Transistors are tiny electrical switches with</text>
+    <text x="26" y="92" class="sans" font-size="14" font-weight="500" fill="#334155">just two reliable states: <tspan font-weight="800" fill="#B91C1C">OFF (0)</tspan> &amp; <tspan font-weight="800" fill="#047857">ON (1)</tspan>.</text>
+    <rect x="26" y="114" width="398" height="60" rx="12" fill="#ECFDF5"/>
+    <text x="225" y="140" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#065F46">Column weights:  8 · 4 · 2 · 1</text>
+    <text x="225" y="160" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#047857">Example: 1011₂ = 8 + 0 + 2 + 1 = 11</text>
+  </g>
+
+  <g transform="translate(1098, 412)">
+    <!-- Octal -->
+    <rect width="450" height="186" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="410" height="6" rx="3" fill="#7C3AED"/>
+    <text x="26" y="40" class="sans" font-size="19" font-weight="800" fill="#6D28D9">Octal (Base 8) — Shortcut of 3 Bits</text>
+    <text x="26" y="70" class="sans" font-size="14" font-weight="500" fill="#334155">No digit "8" or "9" exists! After <tspan font-weight="800">7</tspan>,</text>
+    <text x="26" y="92" class="sans" font-size="14" font-weight="500" fill="#334155">counting rolls over straight to <tspan font-weight="800">10₈</tspan>.</text>
+    <rect x="26" y="114" width="398" height="50" rx="12" fill="#F5F3FF"/>
+    <text x="225" y="145" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#5B21B6">2³ = 8  ⇒  1 octal digit = 3 bits</text>
+  </g>
+
+  <g transform="translate(1098, 622)">
+    <!-- Hex -->
+    <rect width="450" height="218" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="410" height="6" rx="3" fill="#F59E0B"/>
+    <text x="26" y="40" class="sans" font-size="19" font-weight="800" fill="#B45309">Hexadecimal — Compact 4 Bits</text>
+    <text x="26" y="70" class="sans" font-size="14" font-weight="500" fill="#334155">Uses letters <tspan font-weight="800">A–F</tspan> for 10–15 so long binary</text>
+    <text x="26" y="92" class="sans" font-size="14" font-weight="500" fill="#334155">stays short &amp; readable (colors, memory!).</text>
+    <rect x="26" y="114" width="398" height="82" rx="12" fill="#FFFBEB"/>
+    <text x="225" y="140" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#92400E">A=10  B=11  C=12  D=13  E=14  F=15</text>
+    <text x="225" y="164" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#B45309">2⁴ = 16  ⇒  1 hex digit = 4 bits</text>
+    <text x="225" y="183" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#78350F">Example: Web blue = #2563EB</text>
+  </g>
+
+  <g transform="translate(1098, 864)">
+    <!-- Rollover Tip -->
+    <rect width="450" height="206" rx="18" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="26" y="40" class="sans" font-size="18" font-weight="800" fill="#1D4ED8">Easy Rollover Rule</text>
+    <text x="26" y="70" class="sans" font-size="14" font-weight="500" fill="#1E293B">In ANY base <tspan font-weight="800">b</tspan>, when you run out of single</text>
+    <text x="26" y="92" class="sans" font-size="14" font-weight="500" fill="#1E293B">digits, you write <tspan font-weight="800" class="mono">"10"</tspan> (one group of <tspan font-weight="800">b</tspan>):</text>
+    <text x="38" y="124" class="mono" font-size="14.5" font-weight="700" fill="#047857">• Base 2:   1 → 10₂  (means 2)</text>
+    <text x="38" y="149" class="mono" font-size="14.5" font-weight="700" fill="#6D28D9">• Base 8:   7 → 10₈  (means 8)</text>
+    <text x="38" y="174" class="mono" font-size="14.5" font-weight="700" fill="#B45309">• Base 16:  F → 10₁₆ (means 16)</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1096" width="1496" height="66" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1135" class="sans caption">Memorize 0–15 in binary and A–F in hex — it turns almost every Chapter 3 conversion into an instant mental shortcut.</text>
+  <text x="1520" y="1135" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Combines Textbook Tables 3.1–3.3</text>
+</svg>

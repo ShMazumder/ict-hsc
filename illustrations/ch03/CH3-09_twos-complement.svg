@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH3-09</text>
+  <rect x="1312" y="40" width="236" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1430" y="62" text-anchor="middle" class="sans ref-txt">Ch 3 · §3.5  (pp. 88–90)</text>
+
+  <text x="52" y="114" class="sans title">2's Complement &amp; Subtraction by Addition</text>
+  <text x="52" y="143" class="sans subtitle">The brilliant "flip every bit, add 1" trick that lets CPUs subtract using nothing but an adder circuit!</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- TOP BANNER: 3 STEPS TO FIND -25 -->
+  <g transform="translate(52, 196)">
+    <rect width="1496" height="278" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="1456" height="6" rx="3" fill="#2563EB"/>
+    <text x="34" y="44" class="sans" font-size="21" font-weight="800" fill="#0F172A">How to Build a Negative Number (Example: +25 → −25 in 8 bits)</text>
+
+    <!-- Step 1: Original -->
+    <g transform="translate(40, 76)">
+      <rect width="400" height="156" rx="16" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+      <rect x="20" y="16" width="136" height="26" rx="13" fill="#2563EB"/>
+      <text x="88" y="34" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#FFFFFF">STEP 1: START (+25)</text>
+      <text x="200" y="94" text-anchor="middle" class="mono" font-size="34" font-weight="900" fill="#0F172A">00011001</text>
+      <text x="200" y="128" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#1E40AF">16 + 8 + 1 = +25₁₀</text>
+    </g>
+
+    <line x1="450" y1="154" x2="516" y2="154" stroke="#2563EB" stroke-width="4" marker-end="url(#arrB)"/>
+    <text x="483" y="138" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#7C3AED">flip 0↔1</text>
+
+    <!-- Step 2: 1's Complement -->
+    <g transform="translate(528, 76)">
+      <rect width="400" height="156" rx="16" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="2"/>
+      <rect x="20" y="16" width="176" height="26" rx="13" fill="#7C3AED"/>
+      <text x="108" y="34" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#FFFFFF">STEP 2: 1'S COMPLEMENT</text>
+      <text x="200" y="94" text-anchor="middle" class="mono" font-size="34" font-weight="900" fill="#5B21B6">11100110</text>
+      <text x="200" y="128" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#6D28D9">Every 0 becomes 1; every 1 becomes 0</text>
+    </g>
+
+    <line x1="938" y1="154" x2="1004" y2="154" stroke="#2563EB" stroke-width="4" marker-end="url(#arrB)"/>
+    <text x="971" y="138" text-anchor="middle" class="mono" font-size="14" font-weight="900" fill="#047857">+ 1</text>
+
+    <!-- Step 3: 2's Complement -->
+    <g transform="translate(1016, 76)">
+      <rect width="440" height="156" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2.5"/>
+      <rect x="20" y="16" width="210" height="26" rx="13" fill="#10B981"/>
+      <text x="125" y="34" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#FFFFFF">STEP 3: 2'S COMPLEMENT (−25)</text>
+      <text x="220" y="94" text-anchor="middle" class="mono" font-size="34" font-weight="900" fill="#047857">11100111</text>
+      <text x="220" y="128" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#065F46">Ready to add!  MSB = 1 means negative.</text>
+    </g>
+
+    <text x="748" y="260" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#475569">Bonus: 2's complement of 00000000 → 11111111 + 1 = (1)00000000 → discard extra carry → ONLY ONE ZERO!</text>
+  </g>
+
+  <!-- BOTTOM SPLIT: TWO WORKED SUBTRACTIONS -->
+  <!-- Left: 50 - 25 = +25 -->
+  <g transform="translate(52, 502)">
+    <rect width="732" height="572" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="7" rx="3.5" fill="#10B981"/>
+    <text x="34" y="48" class="sans" font-size="22" font-weight="800" fill="#047857">Case A: Positive Answer  (50 − 25)</text>
+    <text x="34" y="74" class="sans" font-size="14.5" font-weight="600" fill="#475569">Rewrite as:  <tspan class="mono" font-weight="800" fill="#0F172A">50 + (−25)</tspan>  using 2's complement of 25</text>
+
+    <g transform="translate(34, 106)">
+      <rect width="664" height="278" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+      <g class="mono" font-size="30" font-weight="900" fill="#0F172A">
+        <text x="64" y="76" fill="#64748B" font-size="16" font-weight="700">+50</text>
+        <text x="190" y="76">0 0 1 1 0 0 1 0</text>
+
+        <text x="64" y="130" fill="#10B981" font-size="16" font-weight="800">+(−25)</text>
+        <text x="190" y="130" fill="#047857">1 1 1 0 0 1 1 1</text>
+      </g>
+
+      <line x1="146" y1="154" x2="564" y2="154" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Extra carry bit highlighted & struck! -->
+      <rect x="140" y="170" width="44" height="50" rx="8" fill="#FEE2E2" stroke="#EF4444" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="162" y="206" text-anchor="middle" class="mono" font-size="30" font-weight="900" fill="#B91C1C">1</text>
+      <line x1="144" y1="216" x2="180" y2="174" stroke="#EF4444" stroke-width="3"/>
+
+      <rect x="190" y="170" width="376" height="50" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+      <text x="202" y="206" class="mono" font-size="30" font-weight="900" fill="#047857">0 0 0 1 1 0 0 1</text>
+
+      <text x="162" y="246" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#B91C1C">9th bit:</text>
+      <text x="162" y="262" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#B91C1C">discard!</text>
+      <text x="378" y="252" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#065F46">MSB = 0  →  Number is POSITIVE!</text>
+    </g>
+
+    <rect x="34" y="408" width="664" height="134" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="366" y="446" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" fill="#065F46">Read Result Directly:</text>
+    <text x="366" y="486" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#047857">00011001₂  =  +25₁₀  ✓</text>
+    <text x="366" y="518" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#047857">Rule: Overflow carry bit beyond 8 bits is simply dropped.</text>
+  </g>
+
+  <!-- Right: 25 - 50 = -25 -->
+  <g transform="translate(816, 502)">
+    <rect width="732" height="572" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="692" height="7" rx="3.5" fill="#7C3AED"/>
+    <text x="34" y="48" class="sans" font-size="22" font-weight="800" fill="#6D28D9">Case B: Negative Answer  (25 − 50)</text>
+    <text x="34" y="74" class="sans" font-size="14.5" font-weight="600" fill="#475569">Rewrite as:  <tspan class="mono" font-weight="800" fill="#0F172A">25 + (−50)</tspan>  where −50 = <tspan class="mono" font-weight="700">11001110</tspan></text>
+
+    <g transform="translate(34, 106)">
+      <rect width="664" height="278" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+      <g class="mono" font-size="30" font-weight="900" fill="#0F172A">
+        <text x="64" y="76" fill="#64748B" font-size="16" font-weight="700">+25</text>
+        <text x="190" y="76">0 0 0 1 1 0 0 1</text>
+
+        <text x="64" y="130" fill="#7C3AED" font-size="16" font-weight="800">+(−50)</text>
+        <text x="190" y="130" fill="#6D28D9">1 1 0 0 1 1 1 0</text>
+      </g>
+
+      <line x1="146" y1="154" x2="564" y2="154" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round"/>
+
+      <rect x="190" y="170" width="376" height="50" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+      <text x="202" y="206" class="mono" font-size="30" font-weight="900" fill="#5B21B6"><tspan fill="#B91C1C">1</tspan> 1 1 0 0 1 1 1</text>
+
+      <text x="378" y="252" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#5B21B6">No 9th carry &amp; MSB = 1 → Result is NEGATIVE!</text>
+    </g>
+
+    <rect x="34" y="408" width="664" height="134" rx="16" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+    <text x="366" y="440" text-anchor="middle" class="sans" font-size="14.5" font-weight="800" fill="#5B21B6">Take 2's complement to read magnitude:</text>
+    <text x="366" y="470" text-anchor="middle" class="mono" font-size="16.5" font-weight="700" fill="#475569">flip 11100111 → 00011000  + 1  =  00011001 (25)</text>
+    <text x="366" y="504" text-anchor="middle" class="mono" font-size="27" font-weight="900" fill="#6D28D9">Answer:  −25₁₀  ✓</text>
+    <text x="366" y="528" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#7C3AED">Errata fixed: Textbook p. 89 inserts a stray extra "1" in this sum.</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1096" width="1496" height="66" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1135" class="sans caption">To subtract B from A, add A + (2's complement of B) — discard any extra carry bit, and check the MSB to see if the answer is + or −.</text>
+  <text x="1520" y="1135" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

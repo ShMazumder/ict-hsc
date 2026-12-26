@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0EA5E9"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#0F2A56"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH3-24</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 3  ·  NUMBER SYSTEMS &amp; DIGITAL DEVICES</text>
+  <rect x="1360" y="28" width="192" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1456" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§3.7.11  (p. 113)</text>
+
+  <text x="48" y="98" class="sans title">4-Bit Registers: Parallel Load vs. Shift Register</text>
+  <text x="48" y="124" class="sans subtitle">Line up four DQ Flip-Flops to store a 4-bit word — load all 4 bits in 1 clock tick, or slide them in single-file!</text>
+
+  <!-- ==================== TOP: PARALLEL LOAD REGISTER (Fig. 3.24) ==================== -->
+  <g transform="translate(48, 150)">
+    <rect width="1504" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="220" rx="4" fill="#0EA5E9"/>
+    <text x="30" y="34" class="sans" font-size="19" font-weight="900" fill="#0369A1">1. Parallel Load Register  (Fig. 3.24)</text>
+    <rect x="1196" y="14" width="280" height="28" rx="14" fill="#E0F2FE"/>
+    <text x="1336" y="33" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0369A1">ALL 4 bits loaded in 1 clock tick!</text>
+
+    <!-- Common CLK line -->
+    <text x="64" y="210" text-anchor="end" class="mono" font-size="15" font-weight="900" fill="#F97316">CLK</text>
+    <line x1="74" y1="204" x2="1280" y2="204" stroke="#F97316" stroke-width="3.2"/>
+
+    <!-- 4 Flip-Flop Blocks: x = 230, 520, 810, 1100 -->
+    <g transform="translate(0, 100)">
+      <!-- Bit 3 -->
+      <line x1="300" y1="-34" x2="300" y2="0" stroke="#0EA5E9" stroke-width="3.2" marker-end="url(#arrB)"/>
+      <text x="300" y="-42" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#0284C7">A₃ (1)</text>
+      <rect x="230" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+      <text x="300" y="30" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#93C5FD">D</text>
+      <text x="300" y="54" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₃</text>
+      <text x="300" y="74" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#86EFAC">Q = 1</text>
+      <line x1="230" y1="68" x2="230" y2="104" stroke="#F97316" stroke-width="2.5" opacity="0"/>
+      <circle cx="256" cy="104" r="4.5" fill="#F97316"/><line x1="256" y1="104" x2="256" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="248,84 264,84 256,72" fill="#F97316"/>
+      <line x1="300" y1="84" x2="300" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="300" y="142" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#15803D">I₃ (1)</text>
+
+      <!-- Bit 2 -->
+      <line x1="590" y1="-34" x2="590" y2="0" stroke="#0EA5E9" stroke-width="3.2" marker-end="url(#arrB)"/>
+      <text x="590" y="-42" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#0284C7">A₂ (0)</text>
+      <rect x="520" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+      <text x="590" y="30" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#93C5FD">D</text>
+      <text x="590" y="54" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₂</text>
+      <text x="590" y="74" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#86EFAC">Q = 0</text>
+      <circle cx="546" cy="104" r="4.5" fill="#F97316"/><line x1="546" y1="104" x2="546" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="538,84 554,84 546,72" fill="#F97316"/>
+      <line x1="590" y1="84" x2="590" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="590" y="142" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#15803D">I₂ (0)</text>
+
+      <!-- Bit 1 -->
+      <line x1="880" y1="-34" x2="880" y2="0" stroke="#0EA5E9" stroke-width="3.2" marker-end="url(#arrB)"/>
+      <text x="880" y="-42" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#0284C7">A₁ (1)</text>
+      <rect x="810" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+      <text x="880" y="30" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#93C5FD">D</text>
+      <text x="880" y="54" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₁</text>
+      <text x="880" y="74" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#86EFAC">Q = 1</text>
+      <circle cx="836" cy="104" r="4.5" fill="#F97316"/><line x1="836" y1="104" x2="836" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="828,84 844,84 836,72" fill="#F97316"/>
+      <line x1="880" y1="84" x2="880" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="880" y="142" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#15803D">I₁ (1)</text>
+
+      <!-- Bit 0 -->
+      <line x1="1170" y1="-34" x2="1170" y2="0" stroke="#0EA5E9" stroke-width="3.2" marker-end="url(#arrB)"/>
+      <text x="1170" y="-42" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#0284C7">A₀ (0)</text>
+      <rect x="1100" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+      <text x="1170" y="30" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#93C5FD">D</text>
+      <text x="1170" y="54" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₀</text>
+      <text x="1170" y="74" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#86EFAC">Q = 0</text>
+      <circle cx="1126" cy="104" r="4.5" fill="#F97316"/><line x1="1126" y1="104" x2="1126" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="1118,84 1134,84 1126,72" fill="#F97316"/>
+      <line x1="1170" y1="84" x2="1170" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="1170" y="142" text-anchor="middle" class="mono" font-size="15" font-weight="900" fill="#15803D">I₀ (0)</text>
+    </g>
+
+    <rect x="1312" y="112" width="164" height="62" rx="12" fill="#E0F2FE" stroke="#0EA5E9"/>
+    <text x="1394" y="139" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0369A1">Stored at once:</text>
+    <text x="1394" y="161" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#0F2A56">1 0 1 0</text>
+  </g>
+
+  <!-- ==================== BOTTOM: SHIFT REGISTER (Fig. 3.25) ==================== -->
+  <g transform="translate(48, 426)">
+    <rect width="1504" height="258" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="222" rx="4" fill="#7C3AED"/>
+    <text x="30" y="38" class="sans" font-size="19" font-weight="900" fill="#6D28D9">2. Shift Register  —  Serial-In, Parallel-Out  (Fig. 3.25)</text>
+    <rect x="1170" y="18" width="306" height="28" rx="14" fill="#EDE9FE"/>
+    <text x="1323" y="37" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#5B21B6">1 bit slides RIGHT on every clock tick!</text>
+
+    <!-- Common CLK line -->
+    <text x="64" y="198" text-anchor="end" class="mono" font-size="15" font-weight="900" fill="#F97316">CLK</text>
+    <line x1="74" y1="192" x2="1280" y2="192" stroke="#F97316" stroke-width="3.2"/>
+
+    <g transform="translate(0, 88)">
+      <!-- SERIAL INPUT arrow entering FF3 left -->
+      <rect x="28" y="14" width="136" height="54" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+      <text x="96" y="37" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#5B21B6">SERIAL INPUT</text>
+      <text x="96" y="55" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#6D28D9">1 → 0 → 1 → 0</text>
+      <line x1="164" y1="42" x2="224" y2="42" stroke="#7C3AED" stroke-width="3.8" marker-end="url(#arrP)"/>
+
+      <!-- FF3 -->
+      <rect x="230" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+      <text x="252" y="47" class="mono" font-size="14" font-weight="800" fill="#C4B5FD">D</text>
+      <text x="300" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₃</text>
+      <text x="348" y="47" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+      <circle cx="256" cy="104" r="4.5" fill="#F97316"/><line x1="256" y1="104" x2="256" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="248,84 264,84 256,72" fill="#F97316"/>
+      <line x1="300" y1="84" x2="300" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="300" y="142" text-anchor="middle" class="mono" font-size="14.5" font-weight="900" fill="#15803D">Q₃</text>
+
+      <!-- Shift Arrow 3 -> 2 -->
+      <line x1="370" y1="42" x2="514" y2="42" stroke="#7C3AED" stroke-width="4" marker-end="url(#arrP)"/>
+      <rect x="406" y="12" width="76" height="22" rx="11" fill="#EDE9FE"/>
+      <text x="444" y="27" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#6D28D9">shift →</text>
+
+      <!-- FF2 -->
+      <rect x="520" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+      <text x="542" y="47" class="mono" font-size="14" font-weight="800" fill="#C4B5FD">D</text>
+      <text x="590" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₂</text>
+      <text x="638" y="47" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+      <circle cx="546" cy="104" r="4.5" fill="#F97316"/><line x1="546" y1="104" x2="546" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="538,84 554,84 546,72" fill="#F97316"/>
+      <line x1="590" y1="84" x2="590" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="590" y="142" text-anchor="middle" class="mono" font-size="14.5" font-weight="900" fill="#15803D">Q₂</text>
+
+      <!-- Shift Arrow 2 -> 1 -->
+      <line x1="660" y1="42" x2="804" y2="42" stroke="#7C3AED" stroke-width="4" marker-end="url(#arrP)"/>
+      <rect x="696" y="12" width="76" height="22" rx="11" fill="#EDE9FE"/>
+      <text x="734" y="27" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#6D28D9">shift →</text>
+
+      <!-- FF1 -->
+      <rect x="810" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+      <text x="832" y="47" class="mono" font-size="14" font-weight="800" fill="#C4B5FD">D</text>
+      <text x="880" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₁</text>
+      <text x="928" y="47" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+      <circle cx="836" cy="104" r="4.5" fill="#F97316"/><line x1="836" y1="104" x2="836" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="828,84 844,84 836,72" fill="#F97316"/>
+      <line x1="880" y1="84" x2="880" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="880" y="142" text-anchor="middle" class="mono" font-size="14.5" font-weight="900" fill="#15803D">Q₁</text>
+
+      <!-- Shift Arrow 1 -> 0 -->
+      <line x1="950" y1="42" x2="1094" y2="42" stroke="#7C3AED" stroke-width="4" marker-end="url(#arrP)"/>
+      <rect x="986" y="12" width="76" height="22" rx="11" fill="#EDE9FE"/>
+      <text x="1024" y="27" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#6D28D9">shift →</text>
+
+      <!-- FF0 -->
+      <rect x="1100" y="0" width="140" height="84" rx="14" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+      <text x="1122" y="47" class="mono" font-size="14" font-weight="800" fill="#C4B5FD">D</text>
+      <text x="1170" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">FF₀</text>
+      <text x="1218" y="47" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#86EFAC">Q</text>
+      <circle cx="1126" cy="104" r="4.5" fill="#F97316"/><line x1="1126" y1="104" x2="1126" y2="84" stroke="#F97316" stroke-width="2.8"/>
+      <polygon points="1118,84 1134,84 1126,72" fill="#F97316"/>
+      <line x1="1170" y1="84" x2="1170" y2="122" stroke="#16A34A" stroke-width="3.2" marker-end="url(#arrG)"/>
+      <text x="1170" y="142" text-anchor="middle" class="mono" font-size="14.5" font-weight="900" fill="#15803D">Q₀</text>
+    </g>
+
+    <rect x="1312" y="102" width="164" height="62" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+    <text x="1394" y="129" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#5B21B6">4 ticks to load:</text>
+    <text x="1394" y="151" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#6D28D9">USB / Serial data!</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">All 4 flip-flops share one <tspan class="mono" font-weight="700">CLK</tspan> wire so they</text>
+    <text x="20" y="90" class="sans ep-txt">update together in step. <tspan font-weight="700">Parallel</tspan> feeds 4 separate</text>
+    <text x="20" y="112" class="sans ep-txt">inputs at once; <tspan font-weight="700">Shift</tspan> links each Q into the next</text>
+    <text x="20" y="134" class="sans ep-txt">D so bits march one slot right per pulse.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt"><tspan font-weight="700">Parallel Load:</tspan> 4 friends stepping through 4 doors</text>
+    <text x="527" y="90" class="sans ep-txt">side-by-side at the same time (fast!).</text>
+    <text x="527" y="114" class="sans ep-txt"><tspan font-weight="700">Shift Register:</tspan> 4 friends walking single-file down</text>
+    <text x="527" y="134" class="sans ep-txt">a narrow hallway — 1 step per whistle!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Registers are the CPU's tiny scratchpad.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Parallel = fastest loading (1 tick).</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Shift = converts serial ↔ parallel streams!</text>
+  </g>
+</svg>
