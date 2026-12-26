@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2E6B24"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-20</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.5 (pp. 189–193)</text>
+
+  <g filter="url(#softSh)"><rect x="300" y="20" width="1000" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#FFFFFF">How Functions Work in C</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Package a job into a reusable machine: feed inputs in, get an answer back!</text>
+
+  <!-- ==================== 3 THINGS TO KNOW STRIP (TOP) ==================== -->
+  <g transform="translate(150, 174)" filter="url(#softSh)">
+    <rect x="0" y="0" width="400" height="62" rx="31" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <text x="200" y="39" text-anchor="middle" class="sans" font-size="19.5" font-weight="900" fill="#2E1065">1. Function Purpose (Name)</text>
+
+    <rect x="450" y="0" width="400" height="62" rx="31" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <text x="650" y="39" text-anchor="middle" class="sans" font-size="19.5" font-weight="900" fill="#06437A">2. Parameter Types (Inputs)</text>
+
+    <rect x="900" y="0" width="400" height="62" rx="31" fill="#DFF0C9" stroke="#6EA845" stroke-width="3"/>
+    <text x="1100" y="39" text-anchor="middle" class="sans" font-size="19.5" font-weight="900" fill="#1E4A16">3. Return Type (or void)</text>
+  </g>
+
+  <!-- ==================== HERO MACHINE DIAGRAM ==================== -->
+  <g transform="translate(56, 272)" filter="url(#softSh)">
+    <!-- INPUT ARGUMENT -->
+    <rect x="0" y="76" width="276" height="128" rx="24" fill="#D8EEFD" stroke="#1565C0" stroke-width="4"/>
+    <text x="138" y="114" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#1E40AF">ARGUMENT IN</text>
+    <text x="138" y="158" text-anchor="middle" class="mono" font-size="25" font-weight="900" fill="#06437A">celsius = 30.0</text>
+    <text x="138" y="186" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#475569">passed from main()</text>
+
+    <!-- Arrow In -->
+    <line x1="282" y1="140" x2="352" y2="140" stroke="#1565C0" stroke-width="8" marker-end="url(#arrB)"/>
+
+    <!-- CENTER FUNCTION MACHINE -->
+    <rect x="366" y="0" width="756" height="278" rx="32" fill="#0F172A" stroke="#06437A" stroke-width="5"/>
+    <rect x="496" y="-22" width="496" height="44" rx="22" fill="#1565C0"/>
+    <text x="744" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">⚙  Reusable Function Box</text>
+
+    <text x="744" y="84" text-anchor="middle" class="mono" font-size="23" font-weight="900"><tspan fill="#86EFAC">float</tspan> <tspan fill="#FDE047">celsius_to_fahrenheit</tspan><tspan fill="#F8FAFC">(</tspan><tspan fill="#7DD3FC">float c</tspan><tspan fill="#F8FAFC">) {</tspan></text>
+
+    <rect x="434" y="114" width="620" height="72" rx="16" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <text x="744" y="158" text-anchor="middle" class="mono" font-size="26" font-weight="900"><tspan fill="#C4B5FD">return</tspan> <tspan fill="#FDBA74">1.8 * c + 32</tspan><tspan fill="#F8FAFC">;</tspan></text>
+
+    <text x="744" y="226" text-anchor="middle" class="mono" font-size="23" font-weight="900" fill="#F8FAFC">}</text>
+    <text x="744" y="258" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#94A3B8">✓ Fixed spelling celsius_to_fahrenheit &amp; removed stray &amp;fahrenheit!</text>
+
+    <!-- Arrow Out -->
+    <line x1="1128" y1="140" x2="1198" y2="140" stroke="#2E6B24" stroke-width="8" marker-end="url(#arrG)"/>
+
+    <!-- OUTPUT RETURN VALUE -->
+    <rect x="1212" y="76" width="276" height="128" rx="24" fill="#DFF0C9" stroke="#2E6B24" stroke-width="4"/>
+    <text x="1350" y="114" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#2E6B24">RETURN VALUE</text>
+    <text x="1350" y="158" text-anchor="middle" class="mono" font-size="38" font-weight="900" fill="#1E4A16">86.0 °F</text>
+    <text x="1350" y="186" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2E6B24">caught back in main()</text>
+  </g>
+
+  <!-- ==================== STANDARD LIBRARY BOXES ==================== -->
+  <g transform="translate(56, 588)" filter="url(#softSh)">
+    <rect width="1488" height="112" rx="26" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="3"/>
+    <text x="172" y="48" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#06437A">Built-In Library</text>
+    <text x="172" y="74" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#06437A">Toolboxes:</text>
+
+    <rect x="330" y="20" width="350" height="72" rx="18" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+    <text x="505" y="51" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#1565C0">&lt;stdio.h&gt;</text>
+    <text x="505" y="77" text-anchor="middle" class="mono" font-size="16.5" font-weight="700" fill="#475569">printf() · scanf()</text>
+
+    <rect x="712" y="20" width="350" height="72" rx="18" fill="#FFFFFF" stroke="#8470BF" stroke-width="2.5"/>
+    <text x="887" y="51" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#5B21B6">&lt;math.h&gt;</text>
+    <text x="887" y="77" text-anchor="middle" class="mono" font-size="16.5" font-weight="700" fill="#475569">sqrt() · pow()</text>
+
+    <rect x="1094" y="20" width="362" height="72" rx="18" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/>
+    <text x="1275" y="51" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#2E6B24">&lt;string.h&gt;</text>
+    <text x="1275" y="77" text-anchor="middle" class="mono" font-size="16.5" font-weight="700" fill="#475569">strlen() · strcmp()</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Write Functions?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Write a task once inside a function, declare its prototype above</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">main(), and call it anywhere with different input arguments!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Inputs go in · answer returns out!</text>
+  </g>
+</svg>

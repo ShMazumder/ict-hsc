@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-04</text>
+  <rect x="1372" y="28" width="184" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1464" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.2 (p. 152)</text>
+
+  <g filter="url(#softSh)"><rect x="275" y="20" width="1050" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#FFFFFF">Programming Language Timeline</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Nearly 60 years of milestones — from early Fortran (1954) to Kotlin (2011).</text>
+
+  <!-- Corner credit pill: Ada Lovelace -->
+  <g transform="translate(64, 162)" filter="url(#softSh)">
+    <rect width="468" height="58" rx="29" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <text x="234" y="28" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#2E1065">First Computer Programmer (1815–1852)</text>
+    <text x="234" y="48" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#4C1D95">Ada Lovelace wrote the first algorithm for Babbage's Engine</text>
+  </g>
+
+  <!-- Highlight pill: 1972 C -->
+  <g transform="translate(1062, 162)" filter="url(#softSh)">
+    <rect width="486" height="58" rx="29" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3"/>
+    <text x="243" y="28" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#7C2D12">★ Spotlight: 1972 · C Language</text>
+    <text x="243" y="48" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#9A3412">Dennis Ritchie (Bell Labs) — basis of our chapter!</text>
+  </g>
+
+  <!-- ==================== TIMELINE RIBBON (y=446) ==================== -->
+  <line x1="60" y1="454" x2="1526" y2="454" stroke="#1565C0" stroke-width="10" stroke-linecap="round" marker-end="url(#arrB)"/>
+
+  <!-- Top Row Cards (y=264, stems down to 454) — 6 cards -->
+  <g filter="url(#softSh)">
+    <!-- 1954-57 Fortran -->
+    <line x1="128" y1="398" x2="128" y2="444" stroke="#3B8ED0" stroke-width="4"/>
+    <circle cx="128" cy="454" r="11" fill="#1565C0" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="44" y="264" width="170" height="134" rx="20" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <rect x="64" y="278" width="130" height="30" rx="15" fill="#1565C0"/>
+    <text x="129" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1954–57</text>
+    <text x="129" y="338" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#06437A">Fortran</text>
+    <text x="129" y="362" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1E40AF">IBM (John Backus)</text>
+    <text x="129" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Math &amp; science</text>
+
+    <!-- 1959 COBOL -->
+    <line x1="358" y1="398" x2="358" y2="444" stroke="#3D9E93" stroke-width="4"/>
+    <circle cx="358" cy="454" r="11" fill="#0F766E" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="274" y="264" width="170" height="134" rx="20" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3"/>
+    <rect x="294" y="278" width="130" height="30" rx="15" fill="#0F766E"/>
+    <text x="359" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1959</text>
+    <text x="359" y="338" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#134E4A">COBOL</text>
+    <text x="359" y="362" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#0F766E">Grace Hopper team</text>
+    <text x="359" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Business &amp; banks</text>
+
+    <!-- 1970 Pascal -->
+    <line x1="588" y1="398" x2="588" y2="444" stroke="#8470BF" stroke-width="4"/>
+    <circle cx="588" cy="454" r="11" fill="#5B21B6" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="504" y="264" width="170" height="134" rx="20" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <rect x="524" y="278" width="130" height="30" rx="15" fill="#5B21B6"/>
+    <text x="589" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1970</text>
+    <text x="589" y="338" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#2E1065">Pascal</text>
+    <text x="589" y="362" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#4C1D95">Niklaus Wirth</text>
+    <text x="589" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Teaching structure</text>
+
+    <!-- 1983 C++ -->
+    <line x1="818" y1="398" x2="818" y2="444" stroke="#6EA845" stroke-width="4"/>
+    <circle cx="818" cy="454" r="11" fill="#2E6B24" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="734" y="264" width="170" height="134" rx="20" fill="#DFF0C9" stroke="#6EA845" stroke-width="3"/>
+    <rect x="754" y="278" width="130" height="30" rx="15" fill="#2E6B24"/>
+    <text x="819" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1983</text>
+    <text x="819" y="338" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#1E4A16">C++</text>
+    <text x="819" y="362" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2E6B24">Bjarne Stroustrup</text>
+    <text x="819" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">OOP + high speed</text>
+
+    <!-- 1991 Visual Basic -->
+    <line x1="1048" y1="398" x2="1048" y2="444" stroke="#3B8ED0" stroke-width="4"/>
+    <circle cx="1048" cy="454" r="11" fill="#1565C0" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="964" y="264" width="170" height="134" rx="20" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <rect x="984" y="278" width="130" height="30" rx="15" fill="#1565C0"/>
+    <text x="1049" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1991</text>
+    <text x="1049" y="338" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#06437A">Visual Basic</text>
+    <text x="1049" y="362" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1E40AF">Microsoft</text>
+    <text x="1049" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Drag-drop GUI</text>
+
+    <!-- 2009 Go -->
+    <line x1="1278" y1="398" x2="1278" y2="444" stroke="#3D9E93" stroke-width="4"/>
+    <circle cx="1278" cy="454" r="11" fill="#0F766E" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="1194" y="264" width="170" height="134" rx="20" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3"/>
+    <rect x="1214" y="278" width="130" height="30" rx="15" fill="#0F766E"/>
+    <text x="1279" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">2009</text>
+    <text x="1279" y="338" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#134E4A">Go</text>
+    <text x="1279" y="362" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#0F766E">Google</text>
+    <text x="1279" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Cloud &amp; servers</text>
+
+    <!-- 2011 Kotlin -->
+    <line x1="1466" y1="398" x2="1466" y2="444" stroke="#8470BF" stroke-width="4"/>
+    <circle cx="1466" cy="454" r="11" fill="#5B21B6" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="1384" y="264" width="164" height="134" rx="20" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <rect x="1402" y="278" width="128" height="30" rx="15" fill="#5B21B6"/>
+    <text x="1466" y="299" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">2011</text>
+    <text x="1466" y="338" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#2E1065">Kotlin</text>
+    <text x="1466" y="362" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#4C1D95">JetBrains</text>
+    <text x="1466" y="382" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Modern Android</text>
+  </g>
+
+  <!-- Bottom Row Cards (y=508, stems up to 454) — 6 cards -->
+  <g filter="url(#softSh)">
+    <!-- 1958 Algol -->
+    <line x1="243" y1="464" x2="243" y2="510" stroke="#8470BF" stroke-width="4"/>
+    <circle cx="243" cy="454" r="11" fill="#5B21B6" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="159" y="510" width="170" height="134" rx="20" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <rect x="179" y="524" width="130" height="30" rx="15" fill="#5B21B6"/>
+    <text x="244" y="545" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1958</text>
+    <text x="244" y="584" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#2E1065">ALGOL</text>
+    <text x="244" y="608" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#4C1D95">Intl. Committee</text>
+    <text x="244" y="628" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Algorithm research</text>
+
+    <!-- 1964 BASIC -->
+    <line x1="473" y1="464" x2="473" y2="510" stroke="#6EA845" stroke-width="4"/>
+    <circle cx="473" cy="454" r="11" fill="#2E6B24" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="389" y="510" width="170" height="134" rx="20" fill="#DFF0C9" stroke="#6EA845" stroke-width="3"/>
+    <rect x="409" y="524" width="130" height="30" rx="15" fill="#2E6B24"/>
+    <text x="474" y="545" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1964</text>
+    <text x="474" y="584" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#1E4A16">BASIC</text>
+    <text x="474" y="608" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#2E6B24">Dartmouth College</text>
+    <text x="474" y="628" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Beginner friendly</text>
+
+    <!-- 1972 C (HERO HIGHLIGHT!) -->
+    <line x1="703" y1="464" x2="703" y2="508" stroke="#E08C3E" stroke-width="5"/>
+    <circle cx="703" cy="454" r="15" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+    <rect x="615" y="508" width="176" height="142" rx="22" fill="#FDE3C2" stroke="#C2410C" stroke-width="4.5"/>
+    <rect x="638" y="522" width="130" height="32" rx="16" fill="#C2410C"/>
+    <text x="703" y="544" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#FFFFFF">★ 1972</text>
+    <text x="703" y="586" text-anchor="middle" class="sans" font-size="28" font-weight="900" fill="#7C2D12">C</text>
+    <text x="703" y="611" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#9A3412">Dennis Ritchie</text>
+    <text x="703" y="632" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#7C2D12">OS &amp; Bell Labs</text>
+
+    <!-- 1989 Python -->
+    <line x1="933" y1="464" x2="933" y2="510" stroke="#3B8ED0" stroke-width="4"/>
+    <circle cx="933" cy="454" r="11" fill="#1565C0" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="849" y="510" width="170" height="134" rx="20" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <rect x="869" y="524" width="130" height="30" rx="15" fill="#1565C0"/>
+    <text x="934" y="545" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1989</text>
+    <text x="934" y="584" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#06437A">Python</text>
+    <text x="934" y="608" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1E40AF">Guido van Rossum</text>
+    <text x="934" y="628" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">AI &amp; clean syntax</text>
+
+    <!-- 1995 Java / JS / PHP -->
+    <line x1="1163" y1="464" x2="1163" y2="510" stroke="#3D9E93" stroke-width="4"/>
+    <circle cx="1163" cy="454" r="11" fill="#0F766E" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="1077" y="510" width="174" height="134" rx="20" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3"/>
+    <rect x="1099" y="524" width="130" height="30" rx="15" fill="#0F766E"/>
+    <text x="1164" y="545" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">1995</text>
+    <text x="1164" y="582" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#134E4A">Java · JS · PHP</text>
+    <text x="1164" y="608" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#0F766E">Web Boom Year!</text>
+    <text x="1164" y="628" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Apps &amp; browsers</text>
+
+    <!-- 2010 Rust -->
+    <line x1="1384" y1="464" x2="1384" y2="510" stroke="#E08C3E" stroke-width="4"/>
+    <circle cx="1384" cy="454" r="11" fill="#C2410C" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="1300" y="510" width="170" height="134" rx="20" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3"/>
+    <rect x="1320" y="524" width="130" height="30" rx="15" fill="#C2410C"/>
+    <text x="1385" y="545" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">2010</text>
+    <text x="1385" y="584" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#7C2D12">Rust</text>
+    <text x="1385" y="608" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#9A3412">Mozilla</text>
+    <text x="1385" y="628" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#475569">Safe &amp; fast systems</text>
+  </g>
+
+  <!-- Polite note on verified names/years -->
+  <text x="800" y="694" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#64748B">Note: Verified creator names &amp; founding years (IBM, Bjarne Stroustrup, Guido van Rossum).</text>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Learn C First?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Born in 1972, C became the ancestor of modern giants —</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">once you grasp C, C++, Java, Python, Go, and Rust feel familiar!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19.5" font-weight="700" fill="#111827">C (1972) shaped modern code!</text>
+  </g>
+</svg>

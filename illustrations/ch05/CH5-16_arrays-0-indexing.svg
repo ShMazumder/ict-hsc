@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-16</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.5 (pp. 181–183)</text>
+
+  <g filter="url(#softSh)"><rect x="285" y="20" width="1030" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#FFFFFF">1D Arrays &amp; 0-Based Indexing</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Pack same-type values into side-by-side memory lockers starting at [0]!</text>
+
+  <!-- ==================== CODE DECLARATION PILL ==================== -->
+  <g transform="translate(300, 174)" filter="url(#softSh)">
+    <rect width="1000" height="78" rx="22" fill="#0F172A" stroke="#1565C0" stroke-width="3.5"/>
+    <text x="500" y="49" text-anchor="middle" class="mono" font-size="30" font-weight="900"><tspan fill="#7DD3FC">int</tspan> <tspan fill="#FDE047">marks</tspan><tspan fill="#F8FAFC">[</tspan><tspan fill="#86EFAC">5</tspan><tspan fill="#F8FAFC">] = { </tspan><tspan fill="#FDBA74">87, 82, 76, 85, 88</tspan><tspan fill="#F8FAFC"> };</tspan></text>
+  </g>
+
+  <!-- ==================== 5 MEMORY LOCKERS ROW ==================== -->
+  <g transform="translate(150, 294)" filter="url(#softSh)">
+    <!-- Bracket top label -->
+    <text x="650" y="-12" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#06437A">5 Contiguous Memory Lockers (size = 5 · 20 bytes total)</text>
+
+    <!-- Locker 0 -->
+    <g transform="translate(0, 6)">
+      <rect width="244" height="162" rx="22" fill="#D8EEFD" stroke="#1565C0" stroke-width="4"/>
+      <rect x="26" y="18" width="192" height="92" rx="14" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="122" y="79" text-anchor="middle" class="mono" font-size="48" font-weight="900" fill="#06437A">87</text>
+      <rect x="44" y="122" width="156" height="32" rx="14" fill="#1565C0"/>
+      <text x="122" y="144" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#FFFFFF">marks[0]</text>
+    </g>
+
+    <!-- Locker 1 -->
+    <g transform="translate(264, 6)">
+      <rect width="244" height="162" rx="22" fill="#D1EFEA" stroke="#0F766E" stroke-width="4"/>
+      <rect x="26" y="18" width="192" height="92" rx="14" fill="#FFFFFF" stroke="#3D9E93" stroke-width="2.5"/>
+      <text x="122" y="79" text-anchor="middle" class="mono" font-size="48" font-weight="900" fill="#134E4A">82</text>
+      <rect x="44" y="122" width="156" height="32" rx="14" fill="#0F766E"/>
+      <text x="122" y="144" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#FFFFFF">marks[1]</text>
+    </g>
+
+    <!-- Locker 2 -->
+    <g transform="translate(528, 6)">
+      <rect width="244" height="162" rx="22" fill="#E3DDF6" stroke="#5B21B6" stroke-width="4"/>
+      <rect x="26" y="18" width="192" height="92" rx="14" fill="#FFFFFF" stroke="#8470BF" stroke-width="2.5"/>
+      <text x="122" y="79" text-anchor="middle" class="mono" font-size="48" font-weight="900" fill="#2E1065">76</text>
+      <rect x="44" y="122" width="156" height="32" rx="14" fill="#5B21B6"/>
+      <text x="122" y="144" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#FFFFFF">marks[2]</text>
+    </g>
+
+    <!-- Locker 3 -->
+    <g transform="translate(792, 6)">
+      <rect width="244" height="162" rx="22" fill="#FDE3C2" stroke="#C2410C" stroke-width="4"/>
+      <rect x="26" y="18" width="192" height="92" rx="14" fill="#FFFFFF" stroke="#E08C3E" stroke-width="2.5"/>
+      <text x="122" y="79" text-anchor="middle" class="mono" font-size="48" font-weight="900" fill="#7C2D12">85</text>
+      <rect x="44" y="122" width="156" height="32" rx="14" fill="#C2410C"/>
+      <text x="122" y="144" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#FFFFFF">marks[3]</text>
+    </g>
+
+    <!-- Locker 4 -->
+    <g transform="translate(1056, 6)">
+      <rect width="244" height="162" rx="22" fill="#DFF0C9" stroke="#2E6B24" stroke-width="4"/>
+      <rect x="26" y="18" width="192" height="92" rx="14" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/>
+      <text x="122" y="79" text-anchor="middle" class="mono" font-size="48" font-weight="900" fill="#1E4A16">88</text>
+      <rect x="44" y="122" width="156" height="32" rx="14" fill="#2E6B24"/>
+      <text x="122" y="144" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#FFFFFF">marks[4]</text>
+    </g>
+
+    <!-- Index Rule Badges -->
+    <rect x="0" y="184" width="244" height="38" rx="19" fill="#EAF5FE" stroke="#1565C0" stroke-width="2"/>
+    <text x="122" y="209" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#06437A">▲ First index = 0!</text>
+
+    <rect x="1010" y="184" width="290" height="38" rx="19" fill="#F0FDF4" stroke="#2E6B24" stroke-width="2"/>
+    <text x="1155" y="209" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#1E4A16">▲ Last index = size − 1 (4)!</text>
+  </g>
+
+  <!-- ==================== LOWER STRIP: GARBAGE WARNING + SHORTHAND ==================== -->
+  <g transform="translate(64, 548)" filter="url(#softSh)">
+    <!-- Garbage value warning -->
+    <rect width="846" height="150" rx="26" fill="#FEF2F2" stroke="#DC2626" stroke-width="4"/>
+    <rect x="28" y="-18" width="380" height="38" rx="19" fill="#DC2626"/>
+    <text x="218" y="7" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#FFFFFF">⚠  Watch Out for Garbage Values!</text>
+    <text x="36" y="64" class="mono" font-size="22" font-weight="900" fill="#991B1B">✗  int sum;</text>
+    <text x="256" y="64" class="sans" font-size="18.5" font-weight="700" fill="#7F1D1D">holds random leftover garbage (e.g. 32764)!</text>
+    <line x1="36" y1="84" x2="810" y2="84" stroke="#FCA5A5" stroke-width="2"/>
+    <text x="36" y="120" class="mono" font-size="22" font-weight="900" fill="#1E4A16">✓  int sum = 0;</text>
+    <text x="284" y="120" class="sans" font-size="18.5" font-weight="800" fill="#2E6B24">always initialize before adding array items!</text>
+
+    <!-- Shorthand operators -->
+    <g transform="translate(882, 0)">
+      <rect width="590" height="150" rx="26" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+      <rect x="28" y="-18" width="300" height="38" rx="19" fill="#5B21B6"/>
+      <text x="178" y="7" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#FFFFFF">Handy C Shorthands</text>
+      <text x="36" y="64" class="mono" font-size="21" font-weight="900" fill="#2E1065">sum += x;   <tspan class="sans" font-size="17" font-weight="700" fill="#4C1D95">means  sum = sum + x;</tspan></text>
+      <line x1="36" y1="84" x2="554" y2="84" stroke="#C4B5FD" stroke-width="2"/>
+      <text x="36" y="120" class="mono" font-size="21" font-weight="900" fill="#2E1065">i++;        <tspan class="sans" font-size="17" font-weight="700" fill="#4C1D95">means  i = i + 1;</tspan></text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="332" height="40" rx="20" fill="#06437A"/>
+    <text x="194" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Start Counting at 0?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">The index is the number of steps away from the first locker —</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">so locker [0] is 0 steps away, and marks[5] is OUT of bounds!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Indices run 0 to size − 1!</text>
+  </g>
+</svg>

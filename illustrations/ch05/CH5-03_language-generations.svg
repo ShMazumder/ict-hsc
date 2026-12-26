@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2E6B24"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#06437A"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-03</text>
+  <rect x="1322" y="28" width="234" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1439" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.2.1–5 (pp. 152–155)</text>
+
+  <g filter="url(#softSh)"><rect x="285" y="20" width="990" height="74" rx="37" fill="#06437A"/></g>
+  <text x="780" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">Generations of Programming Languages</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Climb from raw 0s and 1s up to English-like commands — one step at a time.</text>
+
+  <!-- ==================== 5 ASCENDING STAIR-STEP CARDS ==================== -->
+  <g filter="url(#softSh)">
+    <!-- Step 5 (Top Right): 4GL -->
+    <g transform="translate(838, 174)">
+      <rect width="580" height="92" rx="22" fill="#DFF0C9" stroke="#6EA845" stroke-width="3.5"/>
+      <rect x="16" y="18" width="176" height="56" rx="16" fill="#2E6B24"/>
+      <text x="104" y="44" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">4GL · Very High</text>
+      <text x="104" y="64" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#DCFCE7">English-like</text>
+      <rect x="210" y="18" width="350" height="36" rx="10" fill="#FFFFFF" stroke="#6EA845" stroke-width="2"/>
+      <text x="385" y="42" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#1E4A16">SELECT name FROM student;</text>
+      <text x="385" y="76" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#2E6B24">SQL · State WHAT you want, not how!</text>
+    </g>
+
+    <!-- Step 4: 3GL High-Level -->
+    <g transform="translate(658, 280)">
+      <rect width="628" height="92" rx="22" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+      <rect x="16" y="18" width="176" height="56" rx="16" fill="#1565C0"/>
+      <text x="104" y="44" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">3GL · High-Level</text>
+      <text x="104" y="64" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#DBEAFE">Easy to read</text>
+      <rect x="210" y="18" width="398" height="36" rx="10" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2"/>
+      <text x="409" y="42" text-anchor="middle" class="mono" font-size="17" font-weight="800" fill="#06437A">printf("Hello World!");</text>
+      <text x="409" y="76" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#1E40AF">C++, Java, Python, Fortran · Needs compiler/interpreter</text>
+    </g>
+
+    <!-- Step 3: Mid-Level (C) -->
+    <g transform="translate(476, 386)">
+      <rect width="668" height="92" rx="22" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3.5"/>
+      <rect x="16" y="18" width="176" height="56" rx="16" fill="#0F766E"/>
+      <text x="104" y="44" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">Mid-Level</text>
+      <text x="104" y="64" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#CCFBF1">Best of both</text>
+      <rect x="210" y="18" width="438" height="36" rx="10" fill="#FFFFFF" stroke="#3D9E93" stroke-width="2"/>
+      <text x="429" y="42" text-anchor="middle" class="mono" font-size="17" font-weight="800" fill="#134E4A">int x = 5;  // C bridges both!</text>
+      <text x="429" y="76" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#0F766E">C Language · Hardware power + readable code</text>
+    </g>
+
+    <!-- Step 2: 2GL Assembly -->
+    <g transform="translate(294, 492)">
+      <rect width="708" height="92" rx="22" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+      <rect x="16" y="18" width="176" height="56" rx="16" fill="#5B21B6"/>
+      <text x="104" y="44" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">2GL · Assembly</text>
+      <text x="104" y="64" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#EDE9FE">Short words</text>
+      <rect x="210" y="18" width="478" height="36" rx="10" fill="#FFFFFF" stroke="#8470BF" stroke-width="2"/>
+      <text x="449" y="42" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#2E1065">MOV AL, 61h   ; load letter 'a'</text>
+      <text x="449" y="76" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#4C1D95">Uses mnemonics · Needs an Assembler translator</text>
+    </g>
+
+    <!-- Step 1 (Bottom Left): 1GL Machine -->
+    <g transform="translate(112, 598)">
+      <rect width="748" height="92" rx="22" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3.5"/>
+      <rect x="16" y="18" width="176" height="56" rx="16" fill="#C2410C"/>
+      <text x="104" y="44" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">1GL · Machine</text>
+      <text x="104" y="64" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FFEDD5">Raw binary</text>
+      <rect x="210" y="18" width="518" height="36" rx="10" fill="#FFFFFF" stroke="#E08C3E" stroke-width="2"/>
+      <text x="469" y="42" text-anchor="middle" class="mono" font-size="19" font-weight="900" fill="#7C2D12">10110000 01100001</text>
+      <text x="469" y="76" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#9A3412">Hard for humans · Instant for CPU (no translator needed!)</text>
+    </g>
+  </g>
+
+  <!-- Vertical Side Legend: Right side -->
+  <g transform="translate(1446, 178)">
+    <line x1="56" y1="210" x2="56" y2="24" stroke="#2E6B24" stroke-width="6" stroke-linecap="round" marker-end="url(#arrG)"/>
+    <text x="56" y="246" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#2E6B24">Easier for</text>
+    <text x="56" y="266" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#2E6B24">Humans</text>
+
+    <line x1="56" y1="296" x2="56" y2="444" stroke="#06437A" stroke-width="6" stroke-linecap="round" marker-end="url(#arrN)"/>
+    <text x="56" y="476" text-anchor="middle" class="sans" font-size="15" font-weight="900" fill="#06437A">Closer to</text>
+    <text x="56" y="496" text-anchor="middle" class="sans" font-size="15" font-weight="900" fill="#06437A">Hardware</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">How Did Languages Evolve?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">CPUs only ever understand 0s and 1s, so each generation adds</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">a smarter translator to let humans write clearer instructions.</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Higher level = easier for humans!</text>
+  </g>
+</svg>

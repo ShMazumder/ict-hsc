@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#5B21B6"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#C2410C"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-05</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.3 (pp. 155–156)</text>
+
+  <g filter="url(#softSh)"><rect x="275" y="20" width="1050" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#FFFFFF">Translator Programs Compared</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">How human-readable code turns into 0s and 1s the CPU can actually run.</text>
+
+  <!-- ==================== 3 HORIZONTAL ROWS ==================== -->
+  <!-- ROW 1: ASSEMBLER -->
+  <g transform="translate(64, 178)" filter="url(#softSh)">
+    <rect width="1472" height="150" rx="26" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+    <rect x="24" y="34" width="204" height="82" rx="20" fill="#5B21B6"/>
+    <text x="126" y="70" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#FFFFFF">Assembler</text>
+    <text x="126" y="98" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#EDE9FE">For 2GL Assembly</text>
+
+    <rect x="268" y="36" width="256" height="78" rx="18" fill="#FFFFFF" stroke="#8470BF" stroke-width="3"/>
+    <text x="396" y="68" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#2E1065">Assembly Code</text>
+    <text x="396" y="96" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#5B21B6">MOV AL, 61h</text>
+
+    <line x1="532" y1="75" x2="582" y2="75" stroke="#5B21B6" stroke-width="5" marker-end="url(#arrP)"/>
+
+    <rect x="592" y="28" width="286" height="94" rx="20" fill="#5B21B6"/>
+    <text x="735" y="68" text-anchor="middle" class="sans" font-size="21" font-weight="900" fill="#FFFFFF">⚙ Assembler</text>
+    <text x="735" y="98" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#EDE9FE">Mnemonics → Binary</text>
+
+    <line x1="886" y1="75" x2="936" y2="75" stroke="#5B21B6" stroke-width="5" marker-end="url(#arrP)"/>
+
+    <rect x="946" y="36" width="268" height="78" rx="18" fill="#FFFFFF" stroke="#8470BF" stroke-width="3"/>
+    <text x="1080" y="68" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#2E1065">Machine Code</text>
+    <text x="1080" y="96" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#475569">10110000 01100001</text>
+
+    <text x="1344" y="68" text-anchor="middle" class="sans" font-size="18" font-weight="900" fill="#2E1065">Fast &amp; tiny</text>
+    <text x="1344" y="94" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#4C1D95">1-to-1 translation</text>
+  </g>
+
+  <!-- ROW 2: COMPILER -->
+  <g transform="translate(64, 358)" filter="url(#softSh)">
+    <rect width="1472" height="156" rx="26" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+    <rect x="24" y="36" width="204" height="84" rx="20" fill="#1565C0"/>
+    <text x="126" y="72" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#FFFFFF">Compiler</text>
+    <text x="126" y="100" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#DBEAFE">C, C++, Java, Go</text>
+
+    <rect x="268" y="30" width="256" height="96" rx="18" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="3"/>
+    <text x="396" y="62" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#06437A">Whole Program</text>
+    <text x="396" y="88" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#1565C0">hello.c (all lines)</text>
+    <text x="396" y="110" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#475569">Translated together</text>
+
+    <line x1="532" y1="78" x2="582" y2="78" stroke="#1565C0" stroke-width="5" marker-end="url(#arrB)"/>
+
+    <rect x="592" y="26" width="286" height="104" rx="20" fill="#1565C0"/>
+    <text x="735" y="66" text-anchor="middle" class="sans" font-size="21" font-weight="900" fill="#FFFFFF">⚙ Compiler</text>
+    <text x="735" y="94" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#DBEAFE">Checks ALL lines at once</text>
+    <text x="735" y="116" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#FEF08A">Lists all errors together!</text>
+
+    <line x1="886" y1="78" x2="936" y2="78" stroke="#1565C0" stroke-width="5" marker-end="url(#arrB)"/>
+
+    <rect x="946" y="30" width="268" height="96" rx="18" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="3"/>
+    <text x="1080" y="64" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#06437A">Executable File</text>
+    <text x="1080" y="92" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#2E6B24">hello.exe → Run!</text>
+    <text x="1080" y="114" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#475569">No need to recompile</text>
+
+    <text x="1344" y="68" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#06437A">⚡ Very Fast</text>
+    <text x="1344" y="96" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#1E40AF">Harder to debug</text>
+  </g>
+
+  <!-- ROW 3: INTERPRETER -->
+  <g transform="translate(64, 544)" filter="url(#softSh)">
+    <rect width="1472" height="156" rx="26" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3.5"/>
+    <rect x="24" y="36" width="204" height="84" rx="20" fill="#C2410C"/>
+    <text x="126" y="72" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#FFFFFF">Interpreter</text>
+    <text x="126" y="100" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#FFEDD5">Python, JS, Ruby</text>
+
+    <!-- Line 1 box -->
+    <rect x="268" y="30" width="268" height="96" rx="18" fill="#FFFFFF" stroke="#E08C3E" stroke-width="3"/>
+    <rect x="288" y="42" width="110" height="28" rx="10" fill="#FDE3C2"/>
+    <text x="343" y="61" text-anchor="middle" class="mono" font-size="14.5" font-weight="800" fill="#7C2D12">Line 1</text>
+    <text x="402" y="88" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#7C2D12">Translate → Run!</text>
+    <text x="402" y="112" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2E6B24">✓ Moves to next line</text>
+
+    <line x1="544" y1="78" x2="588" y2="78" stroke="#C2410C" stroke-width="5" marker-end="url(#arrO)"/>
+
+    <!-- Line 2 box -->
+    <rect x="598" y="30" width="268" height="96" rx="18" fill="#FFFFFF" stroke="#E08C3E" stroke-width="3"/>
+    <rect x="618" y="42" width="110" height="28" rx="10" fill="#FDE3C2"/>
+    <text x="673" y="61" text-anchor="middle" class="mono" font-size="14.5" font-weight="800" fill="#7C2D12">Line 2</text>
+    <text x="732" y="88" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#7C2D12">Translate → Run!</text>
+    <text x="732" y="112" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#2E6B24">✓ No .exe created</text>
+
+    <line x1="874" y1="78" x2="918" y2="78" stroke="#C2410C" stroke-width="5" marker-end="url(#arrO)"/>
+
+    <!-- Error stops box -->
+    <rect x="928" y="30" width="286" height="96" rx="18" fill="#FEF2F2" stroke="#DC2626" stroke-width="3"/>
+    <rect x="948" y="42" width="120" height="28" rx="10" fill="#DC2626"/>
+    <text x="1008" y="61" text-anchor="middle" class="mono" font-size="14.5" font-weight="800" fill="#FFFFFF">Line 3 ✗</text>
+    <text x="1071" y="90" text-anchor="middle" class="sans" font-size="18" font-weight="900" fill="#991B1B">Stops at 1st error!</text>
+    <text x="1071" y="112" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#991B1B">Easy to spot &amp; fix</text>
+
+    <text x="1344" y="68" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#7C2D12">✓ Easy Debug</text>
+    <text x="1344" y="96" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#9A3412">Runs a bit slower</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="380" height="40" rx="20" fill="#06437A"/>
+    <text x="218" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Book Analogy: Translating!</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">A compiler translates the whole book before you read it;</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">an interpreter translates one sentence out loud at a time.</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="18.5" font-weight="700" fill="#111827">Compiler: all at once · Interpreter: 1 by 1!</text>
+  </g>
+</svg>

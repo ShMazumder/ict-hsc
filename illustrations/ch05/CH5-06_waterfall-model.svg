@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-06</text>
+  <rect x="1322" y="28" width="234" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1439" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.4 &amp; §5.6 (pp. 156, 159)</text>
+
+  <g filter="url(#softSh)"><rect x="270" y="20" width="1020" height="74" rx="37" fill="#06437A"/></g>
+  <text x="780" y="70" text-anchor="middle" class="sans" font-size="34" font-weight="800" fill="#FFFFFF">Program Development &amp; Waterfall Model</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Good software follows 5 clear steps — planning and testing matter as much as coding!</text>
+
+  <!-- ==================== 5 CASCADING WATERFALL STEPS ==================== -->
+  <g filter="url(#softSh)">
+    <!-- Step 1 -->
+    <g transform="translate(56, 174)">
+      <rect width="420" height="94" rx="22" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+      <circle cx="48" cy="47" r="28" fill="#1565C0"/>
+      <text x="48" y="56" text-anchor="middle" class="sans" font-size="26" font-weight="900" fill="#FFFFFF">1</text>
+      <text x="90" y="42" class="sans" font-size="22" font-weight="900" fill="#06437A">Requirement Analysis</text>
+      <text x="90" y="70" class="sans" font-size="16" font-weight="700" fill="#1E40AF">Understand the problem &amp; inputs</text>
+      <rect x="434" y="24" width="174" height="44" rx="22" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="521" y="52" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#06437A">⏱ 20–40% of time</text>
+    </g>
+    <!-- Water drop arrow 1 -> 2 -->
+    <path d="M266,272 L266,304 L306,304" fill="none" stroke="#1565C0" stroke-width="5" stroke-linejoin="round" marker-end="url(#arrB)"/>
+
+    <!-- Step 2 -->
+    <g transform="translate(316, 276)">
+      <rect width="420" height="94" rx="22" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+      <circle cx="48" cy="47" r="28" fill="#5B21B6"/>
+      <text x="48" y="56" text-anchor="middle" class="sans" font-size="26" font-weight="900" fill="#FFFFFF">2</text>
+      <text x="90" y="42" class="sans" font-size="22" font-weight="900" fill="#2E1065">Designing</text>
+      <text x="90" y="70" class="sans" font-size="16" font-weight="700" fill="#4C1D95">Plan algorithm &amp; draw flowchart</text>
+    </g>
+    <path d="M526,374 L526,406 L566,406" fill="none" stroke="#1565C0" stroke-width="5" stroke-linejoin="round" marker-end="url(#arrB)"/>
+
+    <!-- Step 3 -->
+    <g transform="translate(576, 378)">
+      <rect width="420" height="94" rx="22" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3.5"/>
+      <circle cx="48" cy="47" r="28" fill="#0F766E"/>
+      <text x="48" y="56" text-anchor="middle" class="sans" font-size="26" font-weight="900" fill="#FFFFFF">3</text>
+      <text x="90" y="42" class="sans" font-size="22" font-weight="900" fill="#134E4A">Coding</text>
+      <text x="90" y="70" class="sans" font-size="16" font-weight="700" fill="#0F766E">Write clean C instructions</text>
+      <rect x="434" y="24" width="174" height="44" rx="22" fill="#D1EFEA" stroke="#3D9E93" stroke-width="2.5"/>
+      <text x="521" y="52" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#134E4A">⏱ 30–40% of time</text>
+    </g>
+    <path d="M786,476 L786,508 L826,508" fill="none" stroke="#1565C0" stroke-width="5" stroke-linejoin="round" marker-end="url(#arrB)"/>
+
+    <!-- Step 4 -->
+    <g transform="translate(836, 480)">
+      <rect width="420" height="94" rx="22" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3.5"/>
+      <circle cx="48" cy="47" r="28" fill="#C2410C"/>
+      <text x="48" y="56" text-anchor="middle" class="sans" font-size="26" font-weight="900" fill="#FFFFFF">4</text>
+      <text x="90" y="42" class="sans" font-size="22" font-weight="900" fill="#7C2D12">Testing &amp; Debugging</text>
+      <text x="90" y="70" class="sans" font-size="16" font-weight="700" fill="#9A3412">Fix syntax &amp; logic/algorithm bugs</text>
+    </g>
+    <path d="M1046,578 L1046,610 L1086,610" fill="none" stroke="#1565C0" stroke-width="5" stroke-linejoin="round" marker-end="url(#arrB)"/>
+
+    <!-- Step 5 -->
+    <g transform="translate(1096, 582)">
+      <rect width="448" height="94" rx="22" fill="#DFF0C9" stroke="#6EA845" stroke-width="3.5"/>
+      <circle cx="48" cy="47" r="28" fill="#2E6B24"/>
+      <text x="48" y="56" text-anchor="middle" class="sans" font-size="26" font-weight="900" fill="#FFFFFF">5</text>
+      <text x="90" y="42" class="sans" font-size="21" font-weight="900" fill="#1E4A16">Deployment &amp; Maintenance</text>
+      <text x="90" y="70" class="sans" font-size="16" font-weight="700" fill="#2E6B24">Release, user manual, updates &amp; docs</text>
+    </g>
+  </g>
+
+  <!-- Helpful side summary box (bottom-left empty area) -->
+  <g transform="translate(64, 480)" filter="url(#softSh)">
+    <rect width="444" height="196" rx="24" fill="#FFFDF5" stroke="#93C5FD" stroke-width="3"/>
+    <rect x="24" y="18" width="234" height="36" rx="18" fill="#06437A"/>
+    <text x="141" y="42" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#FFFFFF">2 Common Bug Types</text>
+    <text x="28" y="90" class="sans" font-size="19" font-weight="900" fill="#DC2626">• Syntax Error</text>
+    <text x="44" y="116" class="sans" font-size="16.5" font-weight="700" fill="#475569">Typing typo (missing ; or typo in printf)</text>
+    <text x="28" y="150" class="sans" font-size="19" font-weight="900" fill="#D97706">• Logical Error</text>
+    <text x="44" y="176" class="sans" font-size="16.5" font-weight="700" fill="#475569">Runs fine, but wrong formula or answer!</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Call It a "Waterfall"?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Each phase flows downward into the next like water over steps —</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">you finish planning and designing before jumping into code.</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Plan first, code second, test always!</text>
+  </g>
+</svg>

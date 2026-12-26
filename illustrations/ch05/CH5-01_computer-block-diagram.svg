@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2A8C82"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- Subtle corner pills -->
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-01</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.1 (pp. 150–151)</text>
+
+  <!-- Centered header -->
+  <g filter="url(#softSh)"><rect x="275" y="20" width="1050" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#FFFFFF">Computer Block Diagram &amp; Memory</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">How Input, CPU, and Output work together — and why RAM forgets on power off.</text>
+
+  <!-- ==================== LEFT 60%: COMPUTER BLOCK DIAGRAM ==================== -->
+  <g transform="translate(56, 174)" filter="url(#softSh)">
+    <rect width="904" height="524" rx="28" fill="#F8FBFF" stroke="#3B8ED0" stroke-width="3.5"/>
+    <rect x="292" y="-22" width="320" height="44" rx="22" fill="#1565C0"/>
+    <text x="452" y="7" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Inside a Computer</text>
+
+    <!-- Input Unit -->
+    <g transform="translate(36, 186)">
+      <rect width="174" height="168" rx="24" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+      <!-- Keyboard mini icon -->
+      <rect x="34" y="28" width="106" height="52" rx="10" fill="#FFFFFF" stroke="#06437A" stroke-width="3"/>
+      <g fill="#3B8ED0">
+        <rect x="44" y="38" width="12" height="10" rx="2"/><rect x="61" y="38" width="12" height="10" rx="2"/><rect x="78" y="38" width="12" height="10" rx="2"/><rect x="95" y="38" width="12" height="10" rx="2"/><rect x="112" y="38" width="18" height="10" rx="2"/>
+        <rect x="44" y="54" width="16" height="10" rx="2"/><rect x="65" y="54" width="44" height="10" rx="2"/><rect x="114" y="54" width="16" height="10" rx="2"/>
+      </g>
+      <text x="87" y="114" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#06437A">Input Unit</text>
+      <text x="87" y="140" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#1E40AF">Keyboard, Mouse</text>
+    </g>
+
+    <!-- Arrow Input -> CPU -->
+    <line x1="214" y1="270" x2="256" y2="270" stroke="#1565C0" stroke-width="6" marker-end="url(#arrBlue)"/>
+
+    <!-- CPU Container -->
+    <g transform="translate(264, 52)">
+      <rect width="376" height="434" rx="26" fill="#EAF5FE" stroke="#06437A" stroke-width="4" stroke-dasharray="12 6"/>
+      <rect x="88" y="16" width="200" height="38" rx="19" fill="#06437A"/>
+      <text x="188" y="42" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#FFFFFF">CPU (The Brain)</text>
+
+      <!-- Control Unit -->
+      <rect x="34" y="74" width="308" height="96" rx="20" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+      <text x="188" y="114" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#2E1065">Control Unit (CU)</text>
+      <text x="188" y="144" text-anchor="middle" class="sans" font-size="16.5" font-weight="700" fill="#4C1D95">Directs traffic &amp; instructions</text>
+
+      <!-- CU <-> ALU arrow -->
+      <line x1="188" y1="173" x2="188" y2="195" stroke="#2A8C82" stroke-width="4" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+
+      <!-- ALU -->
+      <rect x="34" y="200" width="308" height="96" rx="20" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3.5"/>
+      <text x="188" y="240" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#7C2D12">ALU (Math &amp; Logic)</text>
+      <text x="188" y="270" text-anchor="middle" class="sans" font-size="16.5" font-weight="700" fill="#9A3412">+, −, ×, ÷ and comparisons</text>
+
+      <!-- ALU <-> Memory arrow -->
+      <line x1="188" y1="299" x2="188" y2="321" stroke="#2A8C82" stroke-width="4" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+
+      <!-- Memory Unit -->
+      <rect x="34" y="326" width="308" height="88" rx="20" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3.5"/>
+      <text x="188" y="364" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#134E4A">Memory Unit</text>
+      <text x="188" y="392" text-anchor="middle" class="sans" font-size="16.5" font-weight="700" fill="#0F766E">Registers, Cache &amp; RAM</text>
+    </g>
+
+    <!-- Arrow CPU -> Output -->
+    <line x1="644" y1="270" x2="686" y2="270" stroke="#1565C0" stroke-width="6" marker-end="url(#arrBlue)"/>
+
+    <!-- Output Unit -->
+    <g transform="translate(694, 186)">
+      <rect width="174" height="168" rx="24" fill="#DFF0C9" stroke="#6EA845" stroke-width="3.5"/>
+      <!-- Monitor mini icon -->
+      <rect x="36" y="24" width="102" height="58" rx="8" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3"/>
+      <rect x="44" y="32" width="86" height="42" rx="4" fill="#DCFCE7"/>
+      <rect x="76" y="82" width="22" height="10" fill="#2E6B24"/>
+      <rect x="62" y="90" width="50" height="5" rx="2.5" fill="#2E6B24"/>
+      <text x="87" y="122" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#1E4A16">Output Unit</text>
+      <text x="87" y="147" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#2E6B24">Monitor, Printer</text>
+    </g>
+
+    <!-- Data flow pill -->
+    <text x="452" y="508" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#06437A">Data flows in → processed step by step → results come out</text>
+  </g>
+
+  <!-- ==================== RIGHT 40%: POWER-OFF TEST ==================== -->
+  <g transform="translate(996, 174)" filter="url(#softSh)">
+    <rect width="548" height="524" rx="28" fill="#FFFDF5" stroke="#E08C3E" stroke-width="3.5"/>
+    <rect x="114" y="-22" width="320" height="44" rx="22" fill="#D97706"/>
+    <text x="274" y="7" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">⚡ The Power-OFF Test</text>
+
+    <!-- Volatile: RAM -->
+    <g transform="translate(34, 52)">
+      <rect width="480" height="196" rx="22" fill="#FEF2F2" stroke="#DC2626" stroke-width="3.5"/>
+      <rect x="22" y="18" width="248" height="36" rx="18" fill="#DC2626"/>
+      <text x="146" y="42" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#FFFFFF">Volatile · RAM</text>
+
+      <!-- RAM stick graphic fading blank -->
+      <rect x="26" y="74" width="176" height="62" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+      <rect x="40" y="88" width="30" height="30" rx="4" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.5"/>
+      <rect x="78" y="88" width="30" height="30" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <rect x="116" y="88" width="30" height="30" rx="4" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <rect x="154" y="88" width="30" height="30" rx="4" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="114" y="166" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#991B1B">Data wiped!</text>
+
+      <text x="226" y="102" class="sans" font-size="20" font-weight="900" fill="#7F1D1D">Super fast, temporary</text>
+      <text x="226" y="132" class="sans" font-size="17.5" font-weight="700" fill="#991B1B">Unplug → everything</text>
+      <text x="226" y="156" class="sans" font-size="17.5" font-weight="700" fill="#991B1B">in RAM disappears!</text>
+    </g>
+
+    <!-- Non-Volatile: HDD/SSD/USB/DVD -->
+    <g transform="translate(34, 276)">
+      <rect width="480" height="204" rx="22" fill="#F0FDF4" stroke="#6EA845" stroke-width="3.5"/>
+      <rect x="22" y="18" width="300" height="36" rx="18" fill="#2E6B24"/>
+      <text x="172" y="42" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#FFFFFF">Non-Volatile · Storage</text>
+
+      <!-- Disk & USB icon -->
+      <rect x="26" y="76" width="176" height="68" rx="12" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3"/>
+      <circle cx="72" cy="110" r="22" fill="#DFF0C9" stroke="#2E6B24" stroke-width="2.5"/>
+      <circle cx="72" cy="110" r="6" fill="#2E6B24"/>
+      <rect x="116" y="92" width="66" height="36" rx="6" fill="#D8EEFD" stroke="#06437A" stroke-width="2.5"/>
+      <rect x="166" y="100" width="10" height="20" rx="2" fill="#06437A"/>
+      <text x="114" y="174" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#2E6B24">✓ Files stay safe!</text>
+
+      <text x="226" y="104" class="sans" font-size="20" font-weight="900" fill="#14532D">HDD · SSD · USB · DVD</text>
+      <text x="226" y="134" class="sans" font-size="17.5" font-weight="700" fill="#166534">Power off → your code</text>
+      <text x="226" y="158" class="sans" font-size="17.5" font-weight="700" fill="#166534">&amp; photos stay saved!</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">How Does a Computer Think?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">You feed data in, the CPU's Control Unit coordinates the ALU</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">and RAM to compute an answer, and Output displays it to you.</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19.5" font-weight="700" fill="#111827">RAM forgets — always save to disk!</text>
+  </g>
+</svg>

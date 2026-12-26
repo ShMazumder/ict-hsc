@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2E6B24"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH5-14</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 5 · §5.5 (pp. 175–180)</text>
+
+  <g filter="url(#softSh)"><rect x="285" y="20" width="1030" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#FFFFFF">The Three C Loops Compared</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Repeat code cleanly from 1 to 100 — check first vs run once first!</text>
+
+  <!-- ==================== 3 LOOP COLUMNS ==================== -->
+  <!-- 1. while -->
+  <g transform="translate(56, 180)" filter="url(#softSh)">
+    <rect width="470" height="516" rx="26" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="3.5"/>
+    <rect x="125" y="-22" width="220" height="44" rx="22" fill="#1565C0"/>
+    <text x="235" y="7" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">1. while</text>
+    <text x="235" y="44" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#1E40AF">Check FIRST · Runs 0 or more times</text>
+
+    <!-- Flowchart -->
+    <polygon points="235,66 346,108 235,150 124,108" fill="#FDE3C2" stroke="#C2410C" stroke-width="3"/>
+    <text x="235" y="114" text-anchor="middle" class="mono" font-size="16.5" font-weight="900" fill="#7C2D12">n &lt;= 100?</text>
+
+    <line x1="235" y1="150" x2="235" y2="184" stroke="#2E6B24" stroke-width="3.5" marker-end="url(#arrG)"/>
+    <text x="262" y="172" class="sans" font-size="14" font-weight="900" fill="#2E6B24">Yes</text>
+
+    <rect x="115" y="192" width="240" height="58" rx="14" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3"/>
+    <text x="235" y="218" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#1E4A16">printf("%d ", n);</text>
+    <text x="235" y="239" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#1E4A16">n++;</text>
+
+    <!-- Loop back arrow -->
+    <path d="M115,221 L66,221 L66,108 L116,108" fill="none" stroke="#1565C0" stroke-width="3.5" marker-end="url(#arrB)"/>
+    <!-- Exit arrow -->
+    <path d="M346,108 L402,108 L402,268" fill="none" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arrR)"/>
+    <text x="372" y="99" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#DC2626">No</text>
+    <rect x="358" y="274" width="84" height="30" rx="15" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+    <text x="400" y="294" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#991B1B">Exit</text>
+
+    <!-- Valid C Code Card -->
+    <rect x="26" y="328" width="418" height="162" rx="18" fill="#0F172A"/>
+    <g class="mono" font-size="16.5" font-weight="800">
+      <text x="48" y="366" fill="#7DD3FC">int <tspan fill="#F8FAFC">n = 1;</tspan></text>
+      <text x="48" y="396" fill="#C4B5FD">while <tspan fill="#F8FAFC">(n &lt;= 100) {</tspan></text>
+      <text x="74" y="426" fill="#86EFAC">printf<tspan fill="#F8FAFC">("%d\n", n);</tspan></text>
+      <text x="74" y="456" fill="#FDE047">n++;</text>
+      <text x="48" y="480" fill="#F8FAFC">}</text>
+    </g>
+  </g>
+
+  <!-- 2. do-while -->
+  <g transform="translate(565, 180)" filter="url(#softSh)">
+    <rect width="470" height="516" rx="26" fill="#F0FDF4" stroke="#6EA845" stroke-width="3.5"/>
+    <rect x="115" y="-22" width="240" height="44" rx="22" fill="#2E6B24"/>
+    <text x="235" y="7" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">2. do-while</text>
+    <text x="235" y="44" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#2E6B24">Run FIRST · Always runs ≥ 1 time!</text>
+
+    <!-- Flowchart: body FIRST -->
+    <rect x="115" y="66" width="240" height="58" rx="14" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3"/>
+    <text x="235" y="92" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#1E4A16">printf("%d ", n);</text>
+    <text x="235" y="113" text-anchor="middle" class="mono" font-size="15.5" font-weight="800" fill="#1E4A16">n++;</text>
+
+    <line x1="235" y1="124" x2="235" y2="156" stroke="#1565C0" stroke-width="3.5" marker-end="url(#arrB)"/>
+
+    <polygon points="235,164 346,206 235,248 124,206" fill="#FDE3C2" stroke="#C2410C" stroke-width="3"/>
+    <text x="235" y="212" text-anchor="middle" class="mono" font-size="16.5" font-weight="900" fill="#7C2D12">n &lt;= 100?</text>
+
+    <!-- Loop back if Yes -->
+    <path d="M124,206 L66,206 L66,95 L107,95" fill="none" stroke="#2E6B24" stroke-width="3.5" marker-end="url(#arrG)"/>
+    <text x="92" y="196" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#2E6B24">Yes</text>
+
+    <!-- Exit if No -->
+    <line x1="235" y1="248" x2="235" y2="270" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arrR)"/>
+    <text x="260" y="264" class="sans" font-size="14" font-weight="900" fill="#DC2626">No</text>
+    <rect x="193" y="276" width="84" height="30" rx="15" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+    <text x="235" y="296" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#991B1B">Exit</text>
+
+    <!-- Valid C Code Card -->
+    <rect x="26" y="328" width="418" height="162" rx="18" fill="#0F172A"/>
+    <g class="mono" font-size="16.5" font-weight="800">
+      <text x="48" y="366" fill="#7DD3FC">int <tspan fill="#F8FAFC">n = 1;</tspan></text>
+      <text x="48" y="396" fill="#C4B5FD">do <tspan fill="#F8FAFC">{</tspan></text>
+      <text x="74" y="426" fill="#86EFAC">printf<tspan fill="#F8FAFC">("%d\n", n);</tspan></text>
+      <text x="74" y="456" fill="#FDE047">n++;</text>
+      <text x="48" y="482" fill="#C4B5FD">} while <tspan fill="#F8FAFC">(n &lt;= 100);</tspan></text>
+    </g>
+  </g>
+
+  <!-- 3. for -->
+  <g transform="translate(1074, 180)" filter="url(#softSh)">
+    <rect width="470" height="516" rx="26" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+    <rect x="125" y="-22" width="220" height="44" rx="22" fill="#5B21B6"/>
+    <text x="235" y="7" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">3. for</text>
+    <text x="235" y="44" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#4C1D95">All 3 loop parts in ONE header!</text>
+
+    <!-- Annotated for header boxes -->
+    <g transform="translate(28, 72)" text-anchor="middle">
+      <rect x="0" y="0" width="128" height="74" rx="16" fill="#D8EEFD" stroke="#1565C0" stroke-width="2.5"/>
+      <text x="64" y="29" class="sans" font-size="13.5" font-weight="900" fill="#1565C0">1. START</text>
+      <text x="64" y="56" class="mono" font-size="19" font-weight="900" fill="#06437A">n = 1</text>
+
+      <rect x="142" y="0" width="134" height="74" rx="16" fill="#FDE3C2" stroke="#C2410C" stroke-width="2.5"/>
+      <text x="209" y="29" class="sans" font-size="13.5" font-weight="900" fill="#C2410C">2. CHECK</text>
+      <text x="209" y="56" class="mono" font-size="18.5" font-weight="900" fill="#7C2D12">n &lt;= 100</text>
+
+      <rect x="290" y="0" width="124" height="74" rx="16" fill="#DFF0C9" stroke="#2E6B24" stroke-width="2.5"/>
+      <text x="352" y="29" class="sans" font-size="13.5" font-weight="900" fill="#2E6B24">3. STEP</text>
+      <text x="352" y="56" class="mono" font-size="19" font-weight="900" fill="#1E4A16">n++</text>
+    </g>
+
+    <!-- Execution order pill -->
+    <rect x="38" y="176" width="394" height="58" rx="18" fill="#FFFFFF" stroke="#8470BF" stroke-width="2.5"/>
+    <text x="235" y="201" text-anchor="middle" class="sans" font-size="14.5" font-weight="900" fill="#5B21B6">ORDER: Start → Check → Body → Step → Check…</text>
+    <text x="235" y="222" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#475569">Use semicolons ( ; ), never commas!</text>
+
+    <rect x="66" y="254" width="338" height="44" rx="14" fill="#FFFFFF" stroke="#2E6B24" stroke-width="2.5"/>
+    <text x="235" y="282" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#2E6B24">★ Best when you know the count!</text>
+
+    <!-- Valid C Code Card -->
+    <rect x="26" y="328" width="418" height="162" rx="18" fill="#0F172A"/>
+    <g class="mono" font-size="16" font-weight="800">
+      <text x="46" y="370" fill="#C4B5FD">for <tspan fill="#F8FAFC">(</tspan><tspan fill="#7DD3FC">int n=1</tspan><tspan fill="#F8FAFC">; </tspan><tspan fill="#FCA5A5">n&lt;=100</tspan><tspan fill="#F8FAFC">; </tspan><tspan fill="#FDE047">n++</tspan><tspan fill="#F8FAFC">) {</tspan></text>
+      <text x="72" y="410" fill="#86EFAC">printf<tspan fill="#F8FAFC">("%d\n", n);</tspan></text>
+      <text x="46" y="450" fill="#F8FAFC">}</text>
+      <text x="46" y="478" class="sans" font-size="13.5" font-weight="700" fill="#94A3B8">✓ Fixed n&lt;=100 &amp; &lt;stdio.h&gt; syntax</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="332" height="40" rx="20" fill="#06437A"/>
+    <text x="194" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Which Loop Should I Pick?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">All three loops repeat the same work — for packs start,</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">check, and step neatly; do-while checks AFTER running once.</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">do-while always runs at least ONCE!</text>
+  </g>
+</svg>
