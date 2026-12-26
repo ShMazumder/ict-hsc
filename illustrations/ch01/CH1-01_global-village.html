@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-01 — The Global Village Concept</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge {
+    background: #2563EB; color: #FFFFFF;
+    font-family: "SF Mono", "JetBrains Mono", Menlo, monospace;
+    font-size: 14px; font-weight: 800; letter-spacing: 0.5px;
+    padding: 6px 16px; border-radius: 999px;
+  }
+  .ref {
+    background: #E2E8F0; color: #475569;
+    font-size: 13.5px; font-weight: 600;
+    padding: 6px 16px; border-radius: 999px;
+  }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 16px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 18px; }
+
+  .main {
+    display: grid;
+    grid-template-columns: 1fr 370px;
+    gap: 22px;
+    flex: 1;
+    min-height: 0;
+  }
+  .stage {
+    position: relative;
+    background: #F5F9FC;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .stage img {
+    width: 785px; height: auto;
+    display: block;
+    margin-top: 12px;
+  }
+  .hub-pill {
+    position: absolute;
+    background: #FFFFFF;
+    border: 1.5px solid #BFDBFE;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 14px;
+    font-weight: 800;
+    color: #0F172A;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .d-blue { background: #2563EB; }
+  .d-teal { background: #0D9488; }
+  .d-green { background: #10B981; }
+  .d-amber { background: #F59E0B; }
+  .d-violet { background: #7C3AED; }
+
+  /* Positioned cleanly outside all 5 hub circles inside 1104×547 stage */
+  .p-home { left: 26px; bottom: 132px; }
+  .p-school { left: 102px; top: 132px; }
+  .p-health { left: 50%; top: 14px; transform: translateX(-50%); }
+  .p-office { right: 112px; top: 132px; }
+  .p-market { right: 20px; bottom: 132px; }
+
+  .credit {
+    position: absolute;
+    left: 20px; bottom: 16px;
+    background: rgba(255,255,255,0.92);
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #475569;
+  }
+  .credit strong { color: #0F172A; }
+
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .card {
+    background: #FFFFFF;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 18px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+  }
+  .card.why { border-top: 5px solid #2563EB; }
+  .card.risk { border-top: 5px solid #EF4444; flex: 1; display: flex; flex-direction: column; }
+  .card h2 { font-size: 16px; font-weight: 800; color: #0F172A; margin-bottom: 10px; }
+  .card.risk h2 { color: #B91C1C; margin-bottom: 12px; }
+  .card p { font-size: 14px; line-height: 1.48; color: #334155; font-weight: 500; }
+  .risk-list { list-style: none; display: flex; flex-direction: column; gap: 11px; flex: 1; justify-content: center; }
+  .risk-list li {
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 13.8px;
+    font-weight: 700;
+    color: #7F1D1D;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .x-dot {
+    width: 20px; height: 20px; border-radius: 6px;
+    background: #EF4444; color: #FFFFFF;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 900; flex-shrink: 0;
+  }
+
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .pillar {
+    background: #FFFFFF;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .p-num {
+    width: 28px; height: 28px; border-radius: 8px;
+    color: #FFFFFF; font-size: 13.5px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .p-lbl strong { display: block; font-size: 14.5px; font-weight: 800; color: #0F172A; }
+  .p-lbl span { display: block; font-size: 12px; font-weight: 500; color: #64748B; }
+
+  .footer {
+    margin-top: 14px;
+    background: #EFF6FF;
+    border: 1.5px solid #BFDBFE;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #1E293B;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer small { font-size: 12.5px; color: #64748B; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="badge">CH1-01</div>
+      <div class="ref">Ch 1 · §1.1  (pp. 2–3)</div>
+    </div>
+    <h1>The Global Village Concept</h1>
+    <div class="subtitle">How fast digital communication turns the entire planet into one close, connected neighborhood.</div>
+    <div class="divider"></div>
+
+    <div class="main">
+      <div class="stage">
+        <img src="_tmp_gv_crop.png" alt="Global Village globe with 5 connected hubs">
+        <div class="hub-pill p-home"><span class="dot d-amber"></span>Home &amp; Family</div>
+        <div class="hub-pill p-school"><span class="dot d-blue"></span>Education</div>
+        <div class="hub-pill p-health"><span class="dot d-green"></span>Healthcare</div>
+        <div class="hub-pill p-office"><span class="dot d-violet"></span>Office &amp; Work</div>
+        <div class="hub-pill p-market"><span class="dot d-teal"></span>Business &amp; Trade</div>
+        <div class="credit">Coined by <strong>Herbert Marshall McLuhan</strong> (Canadian philosopher, 1960s)</div>
+      </div>
+
+      <div class="side">
+        <div class="card why">
+          <h2>Why "Village"?</h2>
+          <p>In a small village, distance disappears — neighbors talk instantly, share news, learn together, and help one another. ICT does the exact same thing across continents.</p>
+        </div>
+        <div class="card risk">
+          <h2>Watch Out: Key Downsides</h2>
+          <ul class="risk-list">
+            <li><span class="x-dot">!</span>Fake news &amp; misinformation</li>
+            <li><span class="x-dot">!</span>Invasion of personal privacy</li>
+            <li><span class="x-dot">!</span>Cyber attacks &amp; online crime</li>
+            <li><span class="x-dot">!</span>Technological inequality</li>
+            <li><span class="x-dot">!</span>A few tech giants hold most data</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="p-num" style="background:#2563EB">1</div>
+        <div class="p-lbl"><strong>Hardware</strong><span>Phones, PCs, routers, servers</span></div>
+      </div>
+      <div class="pillar">
+        <div class="p-num" style="background:#7C3AED">2</div>
+        <div class="p-lbl"><strong>Software</strong><span>Apps, browsers, operating systems</span></div>
+      </div>
+      <div class="pillar">
+        <div class="p-num" style="background:#0D9488">3</div>
+        <div class="p-lbl"><strong>Network</strong><span>Internet, fiber, mobile &amp; satellites</span></div>
+      </div>
+      <div class="pillar">
+        <div class="p-num" style="background:#10B981">4</div>
+        <div class="p-lbl"><strong>Trusted Data</strong><span>Accurate info &amp; skilled users</span></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>Just like neighbors in a village, ICT lets people worldwide share ideas, learn, and help each other instantly.</span>
+      <small>4 Core Building Blocks ↑</small>
+    </div>
+  </div>
+</body>
+</html>

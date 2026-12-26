@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0EA5E9"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH1-21</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 1  ·  ICT: WORLD &amp; BANGLADESH PERSPECTIVE</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§1.3.9  (pp. 26–27)</text>
+
+  <text x="48" y="98" class="sans title">Cell → DNA &amp; Recombinant DNA (rDNA) Engineering</text>
+  <text x="48" y="124" class="sans subtitle">Where life's instruction code lives — and how scientists cut-and-paste useful genes to make medicines and stronger crops!</text>
+
+  <!-- ==================== TOP STRIP: SCALE ZOOM ==================== -->
+  <g transform="translate(48, 150)">
+    <rect width="1504" height="162" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="28" y="34" class="sans" font-size="17" font-weight="900" fill="#0F2A56">1. Zooming Into Living Cells: Where DNA &amp; Genes Live</text>
+    <rect x="1152" y="14" width="324" height="28" rx="14" fill="#EDE9FE"/>
+    <text x="1314" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#5B21B6">Human genome ≈ 20,000–30,000 genes!</text>
+
+    <g transform="translate(52, 48)">
+      <!-- Cell -->
+      <ellipse cx="100" cy="48" rx="68" ry="38" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="3"/>
+      <circle cx="108" cy="46" r="18" fill="#C4B5FD" stroke="#7C3AED" stroke-width="2"/>
+      <text x="100" y="102" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#0369A1">Living Cell</text>
+
+      <line x1="184" y1="48" x2="296" y2="48" stroke="#0EA5E9" stroke-width="3" marker-end="url(#arrS)"/>
+
+      <!-- Nucleus -->
+      <circle cx="384" cy="48" r="38" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/>
+      <circle cx="384" cy="48" r="14" fill="#7C3AED" opacity="0.5"/>
+      <text x="384" y="102" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#6D28D9">Nucleus</text>
+
+      <line x1="440" y1="48" x2="564" y2="48" stroke="#7C3AED" stroke-width="3" marker-end="url(#arrP)"/>
+
+      <!-- Chromosome (X shape) -->
+      <g transform="translate(650, 48)">
+        <path d="M-24,-30 C-10,-8 10,8 24,30" fill="none" stroke="#0D9488" stroke-width="14" stroke-linecap="round"/>
+        <path d="M24,-30 C10,-8 -10,8 -24,30" fill="none" stroke="#14B8A6" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="6" fill="#FFFFFF"/>
+      </g>
+      <text x="650" y="102" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#0F766E">Chromosome</text>
+
+      <line x1="708" y1="48" x2="836" y2="48" stroke="#0D9488" stroke-width="3" marker-end="url(#arrG)"/>
+
+      <!-- DNA Double Helix -->
+      <g transform="translate(970, 48)">
+        <path d="M-104,-20 C-74,20 -44,-20 -14,20 C16,-20 46,20 76,-20 C96,0 104,12 110,16" fill="none" stroke="#0EA5E9" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M-104,20 C-74,-20 -44,20 -14,-20 C16,20 46,-20 76,20 C96,0 104,-12 110,-16" fill="none" stroke="#F97316" stroke-width="5.5" stroke-linecap="round"/>
+        <g stroke="#0F2A56" stroke-width="2.5">
+          <line x1="-80" y1="-10" x2="-80" y2="10"/><line x1="-46" y1="-12" x2="-46" y2="12"/>
+          <line x1="-14" y1="-16" x2="-14" y2="16"/><line x1="20" y1="-12" x2="20" y2="12"/>
+          <line x1="54" y1="-12" x2="54" y2="12"/><line x1="86" y1="-8" x2="86" y2="8"/>
+        </g>
+      </g>
+      <text x="974" y="102" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#C2410C">DNA Double Helix</text>
+
+      <!-- Segment = Gene callout -->
+      <rect x="1156" y="14" width="246" height="68" rx="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+      <text x="1279" y="41" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#15803D">1 Gene = 1 DNA Segment</text>
+      <text x="1279" y="61" text-anchor="middle" class="sans" font-size="12" fill="#166534">Codes for one trait (e.g., eye color</text>
+      <text x="1279" y="75" text-anchor="middle" class="sans" font-size="12" fill="#166534">or insulin protein!)</text>
+    </g>
+  </g>
+
+  <!-- ==================== MAIN STRIP: rDNA 3-STEP SPLICING ==================== -->
+  <g transform="translate(48, 330)">
+    <rect width="1504" height="278" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="28" y="36" class="sans" font-size="18" font-weight="900" fill="#0F2A56">2. Recombinant DNA (rDNA) — "Cut, Paste &amp; Grow" Process</text>
+
+    <!-- Step 1: CUT -->
+    <g transform="translate(36, 58)">
+      <rect width="420" height="194" rx="16" fill="#FFF7ED" stroke="#F97316" stroke-width="2.2"/>
+      <rect x="18" y="14" width="108" height="26" rx="13" fill="#F97316"/>
+      <text x="72" y="32" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#FFFFFF">STEP 1: CUT</text>
+      <!-- DNA strand with orange target gene cut -->
+      <line x1="42" y1="88" x2="152" y2="88" stroke="#64748B" stroke-width="9" stroke-linecap="round"/>
+      <rect x="160" y="76" width="100" height="24" rx="8" fill="#F97316"/>
+      <text x="210" y="92" text-anchor="middle" class="sans" font-size="11.5" font-weight="900" fill="#FFFFFF">Target Gene</text>
+      <line x1="268" y1="88" x2="378" y2="88" stroke="#64748B" stroke-width="9" stroke-linecap="round"/>
+      <!-- Dashed cut marks -->
+      <line x1="156" y1="58" x2="156" y2="118" stroke="#EF4444" stroke-width="2.2" stroke-dasharray="4 3"/>
+      <line x1="264" y1="58" x2="264" y2="118" stroke="#EF4444" stroke-width="2.2" stroke-dasharray="4 3"/>
+      <text x="210" y="144" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#C2410C">Extract useful gene</text>
+      <text x="210" y="164" text-anchor="middle" class="sans" font-size="12" fill="#334155">e.g., human insulin gene or</text>
+      <text x="210" y="180" text-anchor="middle" class="sans" font-size="12" fill="#334155">drought-tolerance crop gene</text>
+    </g>
+
+    <line x1="464" y1="155" x2="532" y2="155" stroke="#7C3AED" stroke-width="4" marker-end="url(#arrP)"/>
+
+    <!-- Step 2: PASTE -->
+    <g transform="translate(542, 58)">
+      <rect width="420" height="194" rx="16" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.2"/>
+      <rect x="18" y="14" width="118" height="26" rx="13" fill="#7C3AED"/>
+      <text x="77" y="32" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#FFFFFF">STEP 2: PASTE</text>
+      <!-- Circular Plasmid Ring + Orange Gene spliced in! -->
+      <circle cx="210" cy="88" r="36" fill="none" stroke="#7C3AED" stroke-width="11"/>
+      <path d="M210,52 A36,36 0 0,1 246,88" fill="none" stroke="#F97316" stroke-width="13" stroke-linecap="round"/>
+      <text x="210" y="92" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#5B21B6">rDNA</text>
+      <rect x="272" y="72" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#C4B5FD"/>
+      <text x="336" y="92" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#6D28D9">Host DNA Plasmid</text>
+      <text x="210" y="148" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#6D28D9">Insert into host carrier</text>
+      <text x="210" y="168" text-anchor="middle" class="sans" font-size="12" fill="#334155">Inserted into E. coli bacteria, yeast,</text>
+      <text x="210" y="183" text-anchor="middle" class="sans" font-size="12" fill="#334155">or plant cells using enzymes</text>
+    </g>
+
+    <line x1="970" y1="155" x2="1038" y2="155" stroke="#16A34A" stroke-width="4" marker-end="url(#arrG)"/>
+
+    <!-- Step 3: GROW GMO -->
+    <g transform="translate(1048, 58)">
+      <rect width="420" height="194" rx="16" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.2"/>
+      <rect x="18" y="14" width="144" height="26" rx="13" fill="#16A34A"/>
+      <text x="90" y="32" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#FFFFFF">STEP 3: GROW GMO</text>
+      <!-- Two output pills side by side -->
+      <rect x="22" y="58" width="180" height="72" rx="12" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.8"/>
+      <text x="112" y="84" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0369A1">Medicines</text>
+      <text x="112" y="104" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">Insulin, vaccines,</text>
+      <text x="112" y="119" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">growth hormones</text>
+
+      <rect x="218" y="58" width="180" height="72" rx="12" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.8"/>
+      <text x="308" y="84" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#15803D">Stronger Crops</text>
+      <text x="308" y="104" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">BRRI purple / Ufshi</text>
+      <text x="308" y="119" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">rice, disease-resistant</text>
+
+      <text x="210" y="156" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#15803D">Genetically Modified Organism (GMO)</text>
+      <text x="210" y="176" text-anchor="middle" class="sans" font-size="12" fill="#334155">Multiplies rapidly to produce the desired trait!</text>
+    </g>
+  </g>
+
+  <!-- ==================== BANGLADESH CREDIT + SAFETY WARNING STRIP ==================== -->
+  <g transform="translate(48, 624)">
+    <rect width="920" height="62" rx="14" fill="#0F2A56" filter="url(#sh)"/>
+    <rect x="18" y="14" width="174" height="34" rx="10" fill="#16A34A"/>
+    <text x="105" y="36" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#FFFFFF">BANGLADESH PRIDE</text>
+    <text x="212" y="37" class="sans" font-size="14" font-weight="800" fill="#FFFFFF">Dr. Maqsudul Alam <tspan font-weight="500" fill="#BAE6FD">— decoded the jute genome (also papaya &amp; rubber tree fungus)!</tspan></text>
+
+    <rect x="942" y="0" width="562" height="62" rx="14" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="2" filter="url(#sh)"/>
+    <text x="968" y="28" class="sans" font-size="13" font-weight="900" fill="#B91C1C">SAFETY &amp; ETHICS RISKS:</text>
+    <text x="968" y="46" class="sans" font-size="12" font-weight="600" fill="#7F1D1D">Loss of biodiversity · Super-pests · Bio-weapons misuse · Allergies</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">DNA sits inside every cell's nucleus as a double</text>
+    <text x="20" y="90" class="sans ep-txt">helix. Scientists use enzyme "scissors" to cut one</text>
+    <text x="20" y="112" class="sans ep-txt">useful gene and paste it into a host organism's DNA</text>
+    <text x="20" y="134" class="sans ep-txt">so the host starts producing that helpful trait.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">People with diabetes rely on <tspan font-weight="700">synthetic insulin</tspan></text>
+    <text x="527" y="90" class="sans ep-txt">brewed by genetically modified <tspan font-weight="700">E. coli bacteria</tspan>.</text>
+    <text x="527" y="112" class="sans ep-txt">In agriculture, Bangladesh develops higher-yield</text>
+    <text x="527" y="134" class="sans ep-txt">and flood/salt-tolerant rice varieties (like BRRI).</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Cell → Nucleus → Chromosome → DNA → Gene.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">rDNA = Cut gene → Paste in host → Grow GMO.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Huge promise for health &amp; food — needs strict safety!</text>
+  </g>
+</svg>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-02 — Telecommunication vs. Information Communication</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 18px; }
+
+  .stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    background: #F3F8FB;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .stage img { width: 1340px; height: auto; display: block; margin-top: 44px; }
+  .vdiv {
+    position: absolute; left: 50%; top: 24px; bottom: 24px;
+    width: 0; border-left: 2px dashed #CBD5E1;
+  }
+  .vs {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 999px;
+    width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; color: #475569;
+    box-shadow: 0 3px 8px rgba(15,23,42,0.06);
+  }
+  .col-title {
+    position: absolute; top: 14px;
+    background: #FFFFFF; border-radius: 14px; padding: 8px 18px;
+    box-shadow: 0 3px 10px rgba(15,23,42,0.06);
+    border: 1.5px solid #CBD5E1;
+    text-align: center;
+  }
+  .col-title.left { left: 25%; transform: translateX(-50%); border-top: 4px solid #F59E0B; }
+  .col-title.right { left: 75%; transform: translateX(-50%); border-top: 4px solid #2563EB; }
+  .col-title h2 { font-size: 19px; font-weight: 800; color: #0F172A; }
+  .col-title p { font-size: 13px; font-weight: 600; color: #64748B; margin-top: 2px; }
+
+  .pill-row {
+    position: absolute; bottom: 24px; display: flex; gap: 10px;
+    transform: translateX(-50%);
+  }
+  .pill-row.left { left: 25%; }
+  .pill-row.right { left: 75%; }
+  .pill {
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 999px;
+    padding: 6px 14px; font-size: 13px; font-weight: 700; color: #334155;
+    box-shadow: 0 2px 6px rgba(15,23,42,0.05);
+    white-space: nowrap;
+  }
+  .pill.sec { background: #ECFDF5; border-color: #6EE7B7; color: #047857; }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; }
+  .info {
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px;
+    padding: 12px 18px; font-size: 14px; color: #334155; font-weight: 500;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .info strong { color: #0F172A; font-weight: 800; }
+  .bar { width: 6px; height: 34px; border-radius: 3px; flex-shrink: 0; }
+
+  .footer {
+    margin-top: 14px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .warn { background: #FEF2F2; border: 1px solid #FECACA; color: #B91C1C; font-size: 12.5px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-02</div><div class="ref">Ch 1 · §1.1.1  (pp. 3–4)</div></div>
+  <h1>Telecommunication vs. Information Communication</h1>
+  <div class="subtitle">From wired phones to wireless waves — and onward to secure, internet-powered digital sharing.</div>
+  <div class="divider"></div>
+
+  <div class="stage">
+    <img src="CH1-02_base.jpg" alt="Telecommunication vs Information Communication">
+    <div class="vdiv"></div>
+    <div class="vs">VS</div>
+
+    <div class="col-title left">
+      <h2>1. Telecommunication</h2>
+      <p>Sending voice, audio &amp; broadcast signals over distance</p>
+    </div>
+    <div class="col-title right">
+      <h2>2. Information Communication</h2>
+      <p>Exchanging digital data via Internet protocols &amp; security</p>
+    </div>
+
+    <div class="pill-row left">
+      <span class="pill">Wired Phone → Mobile</span>
+      <span class="pill">Radio</span>
+      <span class="pill">TV</span>
+      <span class="pill">Walkie-Talkie</span>
+    </div>
+    <div class="pill-row right">
+      <span class="pill sec">🔒 Protocols &amp; Security</span>
+      <span class="pill">Email</span>
+      <span class="pill">Social Media</span>
+      <span class="pill">Video Calls</span>
+      <span class="pill">Websites</span>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="info"><div class="bar" style="background:#F59E0B"></div><div><strong>Key shift:</strong> Modern communication trades hours of physical travel for instant messages — in writing, audio, or video.</div></div>
+    <div class="info"><div class="bar" style="background:#2563EB"></div><div><strong>Why it matters:</strong> Saves time and money while keeping organizations and families connected across the globe.</div></div>
+  </div>
+
+  <div class="footer">
+    <span>Telecom evolved from wired phones to wireless waves; information communication adds the Internet to exchange rich data safely.</span>
+    <span class="warn">Flip side: internet &amp; social media addiction</span>
+  </div>
+</div>
+</body>
+</html>

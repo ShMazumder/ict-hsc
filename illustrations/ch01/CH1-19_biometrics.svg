@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH1-19</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 1  ·  ICT: WORLD &amp; BANGLADESH PERSPECTIVE</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§1.3.7  (pp. 24–25)</text>
+
+  <text x="48" y="98" class="sans title">Biometrics: Physiological vs. Behavioral</text>
+  <text x="48" y="124" class="sans subtitle">Proving "who you are" using 8 unique biological traits — what your body IS versus how you ACT!</text>
+
+  <!-- ==================== LEFT: PHYSIOLOGICAL (5) ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="738" height="456" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#0EA5E9"/>
+    <text x="28" y="40" class="sans" font-size="20" font-weight="900" fill="#0369A1">1. Physiological Biometrics  (Body Traits — 5)</text>
+    <text x="28" y="61" class="sans" font-size="13" font-weight="600" fill="#64748B">Physical features you are born with — hard to copy or forget</text>
+
+    <g transform="translate(28, 82)">
+      <!-- Row 1: Fingerprint -->
+      <rect x="0" y="0" width="330" height="104" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+      <circle cx="48" cy="52" r="28" fill="#0EA5E9"/>
+      <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round">
+        <path d="M36,56 C36,42 60,42 60,56"/><path d="M40,60 C40,46 56,46 56,60"/>
+        <path d="M44,62 C44,51 52,51 52,62"/><path d="M33,48 C35,34 61,34 63,48"/>
+      </g>
+      <text x="92" y="42" class="sans" font-size="16" font-weight="900" fill="#0F2A56">Fingerprint</text>
+      <text x="92" y="62" class="sans" font-size="12" fill="#334155">Unique ridge loops &amp; whorls.</text>
+      <text x="92" y="80" class="sans" font-size="11.5" font-weight="700" fill="#0284C7">Fast · Low cost · Very common</text>
+
+      <!-- Row 1: Hand Geometry -->
+      <rect x="352" y="0" width="330" height="104" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.8"/>
+      <circle cx="400" cy="52" r="28" fill="#0D9488"/>
+      <path d="M390,64 L390,46 C390,43 394,43 394,46 L394,40 C394,37 398,37 398,40 L398,38 C398,35 402,35 402,38 L402,41 C402,38 406,38 406,41 L406,50 L410,48 C413,47 414,50 412,53 L406,64 Z"
+            fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+      <text x="444" y="42" class="sans" font-size="16" font-weight="900" fill="#0F2A56">Hand Geometry</text>
+      <text x="444" y="62" class="sans" font-size="12" fill="#334155">Finger length, width &amp; palm</text>
+      <text x="444" y="80" class="sans" font-size="11.5" font-weight="700" fill="#0F766E">3D shape used at entry gates</text>
+
+      <!-- Row 2: Iris Scan -->
+      <rect x="0" y="122" width="330" height="104" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
+      <circle cx="48" cy="174" r="28" fill="#7C3AED"/>
+      <path d="M27,174 Q48,154 69,174 Q48,194 27,174 Z" fill="#FFFFFF"/>
+      <circle cx="48" cy="174" r="9" fill="#7C3AED"/>
+      <circle cx="48" cy="174" r="4" fill="#0F2A56"/>
+      <text x="92" y="164" class="sans" font-size="16" font-weight="900" fill="#0F2A56">Iris Scan</text>
+      <text x="92" y="184" class="sans" font-size="12" fill="#334155">Tiny colored patterns around</text>
+      <text x="92" y="202" class="sans" font-size="11.5" font-weight="700" fill="#6D28D9">pupil · Very high accuracy</text>
+
+      <!-- Row 2: Face Recognition -->
+      <rect x="352" y="122" width="330" height="104" rx="14" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.8"/>
+      <circle cx="400" cy="174" r="28" fill="#16A34A"/>
+      <circle cx="400" cy="169" r="9" fill="#FFFFFF"/>
+      <path d="M385,189 C385,181 415,181 415,189" fill="#FFFFFF"/>
+      <path d="M383,160 L383,155 L388,155 M417,160 L417,155 L412,155 M383,188 L383,193 L388,193 M417,188 L417,193 L412,193" fill="none" stroke="#DCFCE7" stroke-width="2"/>
+      <text x="444" y="164" class="sans" font-size="16" font-weight="900" fill="#0F2A56">Face Recognition</text>
+      <text x="444" y="184" class="sans" font-size="12" fill="#334155">Eye spacing, jawline &amp; nose</text>
+      <text x="444" y="202" class="sans" font-size="11.5" font-weight="700" fill="#15803D">Contactless · Phone unlock</text>
+
+      <!-- Row 3: DNA (wide highlight!) -->
+      <rect x="0" y="244" width="682" height="104" rx="14" fill="#0F2A56" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="52" cy="296" r="30" fill="#0EA5E9"/>
+      <path d="M38,278 C66,288 38,304 66,314 M66,278 C38,288 66,304 38,314" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+      <line x1="45" y1="286" x2="59" y2="286" stroke="#BAE6FD" stroke-width="2"/>
+      <line x1="45" y1="306" x2="59" y2="306" stroke="#BAE6FD" stroke-width="2"/>
+      <text x="102" y="286" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">DNA Identification</text>
+      <text x="102" y="308" class="sans" font-size="12.5" fill="#BAE6FD">Reads unique genetic code from blood, hair, or saliva samples.</text>
+      <rect x="498" y="274" width="162" height="44" rx="10" fill="#F97316"/>
+      <text x="579" y="294" text-anchor="middle" class="sans" font-size="11.5" font-weight="900" fill="#FFFFFF">MOST ACCURATE</text>
+      <text x="579" y="309" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFEDD5">Slow &amp; expensive</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT: BEHAVIORAL (3) ==================== -->
+  <g transform="translate(814, 152)">
+    <rect width="738" height="456" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#F97316"/>
+    <text x="28" y="40" class="sans" font-size="20" font-weight="900" fill="#C2410C">2. Behavioral Biometrics  (Actions &amp; Habits — 3)</text>
+    <text x="28" y="61" class="sans" font-size="13" font-weight="600" fill="#64748B">Unique patterns in how you move, type, write, or speak</text>
+
+    <g transform="translate(28, 82)">
+      <!-- 1. Keystroke Timing -->
+      <rect x="0" y="0" width="682" height="104" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
+      <circle cx="52" cy="52" r="28" fill="#F97316"/>
+      <rect x="33" y="42" width="38" height="20" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <line x1="39" y1="48" x2="43" y2="48" stroke="#FFFFFF" stroke-width="2.4"/>
+      <line x1="47" y1="48" x2="51" y2="48" stroke="#FFFFFF" stroke-width="2.4"/>
+      <line x1="55" y1="48" x2="65" y2="48" stroke="#FFFFFF" stroke-width="2.4"/>
+      <line x1="42" y1="56" x2="62" y2="56" stroke="#FFFFFF" stroke-width="2.4"/>
+      <text x="100" y="42" class="sans" font-size="17" font-weight="900" fill="#0F2A56">Keystroke Dynamics (Typing Pattern)</text>
+      <text x="100" y="64" class="sans" font-size="12.5" fill="#334155">Measures your unique typing speed, rhythm, and pause times between keys.</text>
+      <text x="100" y="83" class="sans" font-size="11.5" font-weight="700" fill="#C2410C">Works silently while typing a password!</text>
+
+      <!-- 2. Signature -->
+      <rect x="0" y="122" width="682" height="104" rx="14" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.8"/>
+      <circle cx="52" cy="174" r="28" fill="#7C3AED"/>
+      <path d="M35,180 Q44,158 50,178 Q56,164 62,175 L69,173" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+      <line x1="34" y1="186" x2="68" y2="186" stroke="#DDD6FE" stroke-width="1.8"/>
+      <text x="100" y="164" class="sans" font-size="17" font-weight="900" fill="#0F2A56">Signature Verification</text>
+      <text x="100" y="186" class="sans" font-size="12.5" fill="#334155">Checks not just shape, but pen speed, pressure, stroke order &amp; angle.</text>
+      <text x="100" y="205" class="sans" font-size="11.5" font-weight="700" fill="#6D28D9">Used on bank checks &amp; digital signing pads</text>
+
+      <!-- 3. Voice -->
+      <rect x="0" y="244" width="682" height="104" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.8"/>
+      <circle cx="52" cy="296" r="28" fill="#0D9488"/>
+      <g stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round">
+        <line x1="36" y1="296" x2="36" y2="296"/><line x1="43" y1="286" x2="43" y2="306"/>
+        <line x1="52" y1="278" x2="52" y2="314"/><line x1="61" y1="286" x2="61" y2="306"/>
+        <line x1="68" y1="294" x2="68" y2="298"/>
+      </g>
+      <text x="100" y="286" class="sans" font-size="17" font-weight="900" fill="#0F2A56">Voice Recognition</text>
+      <text x="100" y="308" class="sans" font-size="12.5" fill="#334155">Matches pitch, tone, cadence &amp; pronunciation via microphone.</text>
+      <text x="100" y="327" class="sans" font-size="11.5" font-weight="700" fill="#0F766E">Note: A cold or background noise can affect accuracy!</text>
+    </g>
+  </g>
+
+  <!-- ==================== COMMON USES STRIP ==================== -->
+  <g transform="translate(48, 624)">
+    <rect width="1504" height="62" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="28" y="37" class="sans" font-size="13.5" font-weight="900" fill="#0F2A56">WHERE BIOMETRICS IS USED:</text>
+    <g transform="translate(274, 15)" class="sans" font-size="13" font-weight="800">
+      <rect x="0" y="0" width="164" height="32" rx="16" fill="#E0F2FE"/><text x="82" y="21" text-anchor="middle" fill="#0369A1">NID &amp; SIM Reg.</text>
+      <rect x="180" y="0" width="164" height="32" rx="16" fill="#CCFBF1"/><text x="262" y="21" text-anchor="middle" fill="#0F766E">E-Passports</text>
+      <rect x="360" y="0" width="176" height="32" rx="16" fill="#DCFCE7"/><text x="448" y="21" text-anchor="middle" fill="#15803D">Banking &amp; ATMs</text>
+      <rect x="552" y="0" width="194" height="32" rx="16" fill="#FFEDD5"/><text x="649" y="21" text-anchor="middle" fill="#C2410C">Office Attendance</text>
+      <rect x="762" y="0" width="214" height="32" rx="16" fill="#EDE9FE"/><text x="869" y="21" text-anchor="middle" fill="#6D28D9">Crime Investigation</text>
+      <rect x="992" y="0" width="206" height="32" rx="16" fill="#FEE2E2"/><text x="1095" y="21" text-anchor="middle" fill="#B91C1C">Phone Unlock / ID</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">A scanner captures a unique trait and saves its</text>
+    <text x="20" y="90" class="sans ep-txt"><tspan font-weight="700">digital template</tspan> in a database. Later, when you</text>
+    <text x="20" y="112" class="sans ep-txt">scan again, the system compares the new sample</text>
+    <text x="20" y="134" class="sans ep-txt">to grant or deny access in under a second.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">In Bangladesh, your <tspan font-weight="700">National ID (NID)</tspan>, mobile</text>
+    <text x="527" y="90" class="sans ep-txt">SIM registration, and e-passport use <tspan font-weight="700">fingerprint</tspan></text>
+    <text x="527" y="112" class="sans ep-txt">and <tspan font-weight="700">iris scans</tspan> — while smartphones unlock</text>
+    <text x="527" y="134" class="sans ep-txt">using face recognition or thumbprints.</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Body = Physiological (5)  |  Habit = Behavioral (3).</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Unlike passwords, you can't forget your fingerprint.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Always protect biometric data — you can't reset it!</text>
+  </g>
+</svg>

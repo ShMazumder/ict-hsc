@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .ct { font-size: 19px; font-weight: 800; fill: #0F172A; }
+      .cp { font-size: 13.5px; font-weight: 500; fill: #475569; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-6%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH1-20</text>
+  <rect x="1340" y="36" width="208" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1444" y="57" text-anchor="middle" class="sans ref-txt">Ch 1 · §1.3.8  (p. 25)</text>
+
+  <text x="52" y="106" class="sans title">Bioinformatics: Biology Meets Computer Science</text>
+  <text x="52" y="133" class="sans subtitle">Four disciplines team up to store, search &amp; decode billions of DNA and protein letters.</text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 4 Interlocking Pillar Lines into Center Hub (800, 385) -->
+  <line x1="485" y1="295" x2="690" y2="375" stroke="#10B981" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <line x1="1115" y1="295" x2="910" y2="375" stroke="#2563EB" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <line x1="485" y1="485" x2="690" y2="415" stroke="#7C3AED" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <line x1="1115" y1="485" x2="910" y2="415" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 6"/>
+
+  <!-- Center Hub -->
+  <g transform="translate(800, 392)">
+    <circle r="110" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+    <circle r="92" fill="#0F172A" filter="url(#sh)"/>
+    <!-- Stylized DNA double helix icon -->
+    <path d="M-26 -42 Q0 -26 26 -42 M-26 -22 Q0 -6 26 -22 M-26 -2 Q0 14 26 -2" fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-26 -42 Q22 -14 -26 14" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+    <path d="M26 -42 Q-22 -14 26 14" fill="none" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+    <text y="38" text-anchor="middle" class="sans" font-size="18" font-weight="900" fill="#FFFFFF">Bioinformatics</text>
+    <text y="56" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#93C5FD">A · T · G · C</text>
+  </g>
+
+  <!-- Pillar 1: Molecular Biology & Medicine -->
+  <g transform="translate(76, 198)">
+    <rect width="460" height="162" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="420" height="6" rx="3" fill="#10B981"/>
+    <circle cx="46" cy="48" r="22" fill="#ECFDF5"/>
+    <text x="46" y="55" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#047857">1</text>
+    <text x="82" y="46" class="sans ct">Molecular Biology &amp; Medicine</text>
+    <text x="82" y="66" class="sans" font-size="12.5" font-weight="700" fill="#047857">The raw biological data source</text>
+    <text x="28" y="102" class="sans cp">Provides real DNA &amp; amino acid sequences from</text>
+    <text x="28" y="122" class="sans cp">cells, diseases, genes &amp; patients for analysis.</text>
+    <rect x="28" y="132" width="160" height="20" rx="10" fill="#ECFDF5"/>
+    <text x="108" y="146" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#065F46">ATGGCTAGTC...</text>
+  </g>
+
+  <!-- Pillar 2: Databases -->
+  <g transform="translate(1064, 198)">
+    <rect width="460" height="162" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="420" height="6" rx="3" fill="#2563EB"/>
+    <circle cx="46" cy="48" r="22" fill="#EFF6FF"/>
+    <text x="46" y="55" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#1D4ED8">2</text>
+    <text x="82" y="46" class="sans ct">Databases</text>
+    <text x="82" y="66" class="sans" font-size="12.5" font-weight="700" fill="#1D4ED8">Storage &amp; fast retrieval</text>
+    <text x="28" y="102" class="sans cp">Stores massive genome &amp; protein libraries safely</text>
+    <text x="28" y="122" class="sans cp">so scientists worldwide can look up genes fast.</text>
+    <rect x="28" y="132" width="214" height="20" rx="10" fill="#EFF6FF"/>
+    <text x="135" y="146" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#1E40AF">Billions of letters indexed</text>
+  </g>
+
+  <!-- Pillar 3: Programs & Algorithms -->
+  <g transform="translate(76, 412)">
+    <rect width="460" height="162" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="420" height="6" rx="3" fill="#7C3AED"/>
+    <circle cx="46" cy="48" r="22" fill="#F5F3FF"/>
+    <text x="46" y="55" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#6D28D9">3</text>
+    <text x="82" y="46" class="sans ct">Programming &amp; Algorithms</text>
+    <text x="82" y="66" class="sans" font-size="12.5" font-weight="700" fill="#6D28D9">Automated pattern search</text>
+    <text x="28" y="102" class="sans cp">Runs clever code to compare genomes, spot</text>
+    <text x="28" y="122" class="sans cp">mutations &amp; predict 3D protein shapes.</text>
+    <rect x="28" y="132" width="224" height="20" rx="10" fill="#F5F3FF"/>
+    <text x="140" y="146" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5B21B6">compare(dna_a, dna_b)</text>
+  </g>
+
+  <!-- Pillar 4: Math & Statistics -->
+  <g transform="translate(1064, 412)">
+    <rect width="460" height="162" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="420" height="6" rx="3" fill="#F59E0B"/>
+    <circle cx="46" cy="48" r="22" fill="#FFFBEB"/>
+    <text x="46" y="55" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#B45309">4</text>
+    <text x="82" y="46" class="sans ct">Math &amp; Statistics</text>
+    <text x="82" y="66" class="sans" font-size="12.5" font-weight="700" fill="#B45309">Probability &amp; verification</text>
+    <text x="28" y="102" class="sans cp">Tests whether a DNA match is real or just</text>
+    <text x="28" y="122" class="sans cp">random chance — keeping conclusions accurate.</text>
+    <rect x="28" y="132" width="196" height="20" rx="10" fill="#FFFBEB"/>
+    <text x="126" y="146" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#92400E">Confidence &amp; odds check</text>
+  </g>
+
+  <!-- Speed Leap Bar (Human Genome Sequencing) -->
+  <g transform="translate(52, 608)">
+    <rect width="1496" height="100" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="32" y="34" class="sans" font-size="15.5" font-weight="800" fill="#0F172A">The Computing Speed Leap — Sequencing One Human Genome</text>
+
+    <!-- Old bar -->
+    <rect x="32" y="50" width="840" height="30" rx="15" fill="#FEE2E2" stroke="#FCA5A5"/>
+    <rect x="32" y="50" width="840" height="30" rx="15" fill="#EF4444" opacity="0.85"/>
+    <text x="52" y="71" class="sans" font-size="14" font-weight="800" fill="#FFFFFF">First Human Genome Project:  13 YEARS</text>
+
+    <!-- Arrow -->
+    <text x="910" y="71" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#2563EB">→</text>
+
+    <!-- New bar -->
+    <rect x="944" y="50" width="136" height="30" rx="15" fill="#10B981"/>
+    <text x="1012" y="71" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#FFFFFF">NOW: HOURS!</text>
+
+    <text x="1110" y="69" class="sans" font-size="13.5" font-weight="600" fill="#475569">Openly published online for</text>
+    <text x="1110" y="86" class="sans" font-size="13.5" font-weight="600" fill="#475569">researchers everywhere.</text>
+  </g>
+
+  <!-- Uses chips -->
+  <g transform="translate(52, 728)">
+    <rect width="1496" height="54" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="24" y="32" class="sans" font-size="14" font-weight="800" fill="#0F172A">Real-World Uses:</text>
+    <rect x="168" y="14" width="150" height="26" rx="13" fill="#F0FDFA"/><text x="243" y="32" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#0F766E">Cancer research</text>
+    <rect x="330" y="14" width="182" height="26" rx="13" fill="#EFF6FF"/><text x="421" y="32" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#1D4ED8">Personalized medicine</text>
+    <rect x="524" y="14" width="156" height="26" rx="13" fill="#F5F3FF"/><text x="602" y="32" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#6D28D9">Protein structure</text>
+    <rect x="692" y="14" width="136" height="26" rx="13" fill="#ECFDF5"/><text x="760" y="32" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#047857">Gene therapy</text>
+    <rect x="840" y="14" width="170" height="26" rx="13" fill="#FFFBEB"/><text x="925" y="32" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#B45309">Evolution studies</text>
+    <rect x="1022" y="14" width="214" height="26" rx="13" fill="#F1F5F9"/><text x="1129" y="32" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#334155">Climate &amp; clean energy</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">Bioinformatics blends biology, databases, code, and statistics to analyze billions of DNA letters in hours instead of years.</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

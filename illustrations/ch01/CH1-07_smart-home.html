@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-07 — Inside a Smart Home (Home Automation)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 16px; }
+
+  .stage {
+    position: relative; flex: 1; min-height: 0;
+    background: #F5F9FC; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.05);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage img { width: 1080px; height: auto; display: block; margin-top: 4px; }
+
+  .pin {
+    position: absolute; background: #FFFFFF; border: 1.5px solid #CBD5E1;
+    border-radius: 12px; padding: 8px 14px;
+    box-shadow: 0 4px 12px rgba(15,23,42,0.08);
+    max-width: 252px;
+  }
+  .pin strong { display: block; font-size: 14px; font-weight: 800; color: #0F172A; }
+  .pin span { display: block; font-size: 12px; font-weight: 500; color: #64748B; margin-top: 1px; }
+  .p-cam  { left: 28px; top: 150px; border-left: 5px solid #7C3AED; }
+  .p-ac   { left: 28px; top: 44px; border-left: 5px solid #0D9488; }
+  .p-blnd { left: 28px; bottom: 168px; border-left: 5px solid #2563EB; }
+  .p-lgt  { right: 28px; top: 44px; border-left: 5px solid #F59E0B; }
+  .p-kit  { right: 28px; top: 150px; border-left: 5px solid #10B981; }
+  .p-gar  { right: 28px; bottom: 168px; border-left: 5px solid #2563EB; }
+
+  .p-hub {
+    left: 50%; bottom: 18px; transform: translateX(90px);
+    background: #EFF6FF; border: 1.5px solid #2563EB;
+    padding: 8px 16px; border-radius: 999px;
+    font-size: 13.5px; font-weight: 800; color: #1E40AF;
+  }
+
+  .aid-badge {
+    position: absolute; left: 28px; bottom: 20px;
+    background: #ECFDF5; border: 1.5px solid #6EE7B7; border-radius: 12px;
+    padding: 8px 14px; font-size: 12.5px; font-weight: 700; color: #065F46;
+    max-width: 340px;
+  }
+
+  .footer {
+    margin-top: 14px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .warn { background: #FEF2F2; border: 1px solid #FECACA; color: #B91C1C; font-size: 12.5px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-07</div><div class="ref">Ch 1 · §1.1.7  (pp. 8–9)</div></div>
+  <h1>Inside a Smart Home (Home Automation)</h1>
+  <div class="subtitle">Lights, climate, appliances, and security all linked to one smartphone or simple voice command.</div>
+  <div class="divider"></div>
+
+  <div class="stage">
+    <img src="CH1-07_base.jpg" alt="Isometric cutaway of a Smart Home">
+
+    <div class="pin p-ac"><strong>AC, Fan &amp; Smart TV</strong><span>Remote temperature &amp; entertainment</span></div>
+    <div class="pin p-cam"><strong>Camera &amp; Motion Sensor</strong><span>Alerts linked to law enforcement</span></div>
+    <div class="pin p-blnd"><strong>Smart Blinds &amp; Doors</strong><span>Open/close automatically or by voice</span></div>
+
+    <div class="pin p-lgt"><strong>Smart Lights</strong><span>Schedule or dim from your phone</span></div>
+    <div class="pin p-kit"><strong>Fridge, Oven &amp; Washer</strong><span>Automated kitchen &amp; utility chores</span></div>
+    <div class="pin p-gar"><strong>Auto Garage Door</strong><span>Control access from anywhere</span></div>
+
+    <div class="aid-badge">✓ Voice commands make daily life much easier for elderly &amp; physically disabled residents.</div>
+    <div class="pin p-hub">One-Stop Hub: Smartphone &amp; Voice Control</div>
+  </div>
+
+  <div class="footer">
+    <span>Home automation connects everyday appliances and safety sensors into one comfortable, easy-to-manage system.</span>
+    <span class="warn">Risks: privacy invasion • mismanagement</span>
+  </div>
+</div>
+</body>
+</html>

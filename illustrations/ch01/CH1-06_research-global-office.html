@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-06 — ICT in Research &amp; The 24-Hour Global Office</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 18px; }
+
+  .stage {
+    position: relative; flex: 1; min-height: 0;
+    background: #F5F9FC; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.05);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage img { width: 1420px; height: auto; display: block; margin-top: 12px; }
+  .vdiv { position: absolute; left: 50%; top: 24px; bottom: 24px; border-left: 2px dashed #CBD5E1; }
+
+  .hdr {
+    position: absolute; top: 18px; transform: translateX(-50%);
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px;
+    padding: 8px 20px; text-align: center; box-shadow: 0 3px 10px rgba(15,23,42,0.06);
+  }
+  .hdr.l { left: 25%; border-top: 4px solid #0D9488; }
+  .hdr.r { left: 75%; border-top: 4px solid #2563EB; }
+  .hdr h2 { font-size: 18px; font-weight: 800; }
+  .hdr p { font-size: 12.5px; font-weight: 600; color: #64748B; }
+
+  .pill-row { position: absolute; bottom: 20px; transform: translateX(-50%); display: flex; gap: 8px; }
+  .pill-row.l { left: 25%; }
+  .pill-row.r { left: 75%; }
+  .pill {
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 999px;
+    padding: 5px 12px; font-size: 12.5px; font-weight: 700; color: #334155;
+    box-shadow: 0 2px 6px rgba(15,23,42,0.05); white-space: nowrap;
+  }
+  .pill.b { background: #EFF6FF; border-color: #93C5FD; color: #1E40AF; }
+  .relay-tag {
+    position: absolute; left: 75%; top: 132px; transform: translateX(-50%);
+    background: #EFF6FF; border: 1.5px solid #93C5FD; border-radius: 999px;
+    padding: 4px 12px; font-size: 12px; font-weight: 800; color: #1D4ED8; white-space: nowrap;
+  }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; }
+  .info {
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px;
+    padding: 12px 18px; font-size: 13.8px; color: #334155; font-weight: 500;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .bar { width: 6px; height: 34px; border-radius: 3px; flex-shrink: 0; }
+  .footer {
+    margin-top: 14px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .warn { background: #FEF2F2; border: 1px solid #FECACA; color: #B91C1C; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-06</div><div class="ref">Ch 1 · §1.1.5–1.1.6  (pp. 7–8)</div></div>
+  <h1>ICT in Research &amp; The 24-Hour Global Office</h1>
+  <div class="subtitle">Digital tools let scientists collaborate across borders — and teams 12 time zones apart keep work moving nonstop.</div>
+  <div class="divider"></div>
+
+  <div class="stage">
+    <img src="CH1-06_base.jpg" alt="Researcher and 24-hour global office relay">
+    <div class="vdiv"></div>
+
+    <div class="hdr l">
+      <h2>ICT in Research (§1.1.5)</h2>
+      <p>Fast analysis, open journals &amp; global peer review</p>
+    </div>
+    <div class="hdr r">
+      <h2>The 24-Hour Global Office (§1.1.6)</h2>
+      <p>12-hour difference with North America = 2 nonstop shifts</p>
+    </div>
+
+    <div class="relay-tag">Cloud relay: Google Drive • Dropbox • Office 365</div>
+
+    <div class="pill-row l">
+      <span class="pill">Big Data &amp; Simulations</span>
+      <span class="pill">e-Journals &amp; Patents</span>
+      <span class="pill">Blogs &amp; Seminars</span>
+    </div>
+    <div class="pill-row r">
+      <span class="pill b">Bangladesh (Day Shift)</span>
+      <span class="pill b">North America (Next Shift)</span>
+      <span class="pill">Paperless Offices</span>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="info"><div class="bar" style="background:#0D9488"></div><div><strong>Why open research wins:</strong> Sharing findings on e-journals and blogs lets scientists worldwide check data and speed up discoveries.</div></div>
+    <div class="info"><div class="bar" style="background:#2563EB"></div><div><strong>Paperless workplace:</strong> Digital files &amp; video meetings replace filing cabinets — letting teams collaborate from home anywhere.</div></div>
+  </div>
+
+  <div class="footer">
+    <span>Digital teamwork turns time zones into an advantage and gives every university access to world-class research.</span>
+    <span class="warn">Risks: job loss (low-skill) • national data security</span>
+  </div>
+</div>
+</body>
+</html>

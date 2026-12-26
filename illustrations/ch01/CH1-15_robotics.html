@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-15 — Anatomy &amp; Applications of Robotics</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F7FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F2A56;
+  }
+  .topbar-accent {
+    position: absolute; top: 0; left: 0; right: 0; height: 8px;
+    background: linear-gradient(90deg, #0EA5E9 0 34%, #0D9488 34% 54%, #16A34A 54% 69%, #F97316 69% 85%, #7C3AED 85% 100%);
+  }
+  .wrap { padding: 28px 48px 24px; display: flex; flex-direction: column; height: 100%; }
+  .header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .left-meta { display: flex; align-items: center; gap: 14px; }
+  .badge {
+    background: #0F2A56; color: #FFFFFF;
+    font-family: "SF Mono", Menlo, monospace; font-size: 13.5px; font-weight: 800;
+    padding: 5px 14px; border-radius: 8px;
+  }
+  .ch-lbl { font-size: 13.5px; font-weight: 700; color: #0D9488; letter-spacing: 0.4px; }
+  .ref {
+    background: #E0F2FE; border: 1px solid #7DD3FC; color: #0369A1;
+    font-size: 13px; font-weight: 700; padding: 5px 14px; border-radius: 999px;
+  }
+  h1 { font-size: 34px; font-weight: 900; letter-spacing: -0.5px; color: #0F2A56; line-height: 1.12; }
+  .subtitle { font-size: 16px; font-weight: 600; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+
+  .stage {
+    position: relative; flex: 1; min-height: 0;
+    background: #F7FAFC; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 3px 12px rgba(15,42,86,0.06);
+  }
+  .stage img {
+    position: absolute; left: -12px; top: -18px;
+    width: 1000px; height: auto; display: block;
+  }
+
+  /* 3 core requirement pins on left */
+  .pin {
+    position: absolute; background: #FFFFFF; border: 1.5px solid #CBD5E1;
+    border-radius: 12px; padding: 8px 14px;
+    box-shadow: 0 3px 10px rgba(15,42,86,0.08);
+    max-width: 248px;
+  }
+  .pin strong { display: block; font-size: 13.5px; font-weight: 800; color: #0F2A56; }
+  .pin span { display: block; font-size: 11.8px; font-weight: 500; color: #475569; margin-top: 1px; }
+  .p-brain { left: 468px; top: 36px; border-left: 5px solid #7C3AED; }
+  .p-power { left: 468px; top: 150px; border-left: 5px solid #F97316; }
+  .p-body  { left: 468px; top: 266px; border-left: 5px solid #0EA5E9; }
+  .p-prec  { left: 468px; top: 382px; border-left: 5px solid #16A34A; }
+
+  /* Right panel: 7 applications */
+  .apps {
+    position: absolute; right: 26px; top: 22px; bottom: 22px; width: 730px;
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 18px;
+    padding: 18px 22px; box-shadow: 0 3px 12px rgba(15,42,86,0.05);
+    display: flex; flex-direction: column;
+  }
+  .apps h2 { font-size: 18px; font-weight: 900; color: #0F2A56; margin-bottom: 4px; }
+  .apps .sub { font-size: 13px; font-weight: 600; color: #64748B; margin-bottom: 12px; }
+  .app-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; flex: 1; }
+  .app {
+    border-radius: 12px; padding: 10px 14px; border: 1.5px solid #E2E8F0;
+    background: #F8FAFC; display: flex; gap: 10px; align-items: flex-start;
+  }
+  .dot {
+    width: 26px; height: 26px; border-radius: 8px; color: #FFFFFF;
+    font-size: 13px; font-weight: 900; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .app strong { display: block; font-size: 13.8px; font-weight: 800; color: #0F2A56; }
+  .app p { font-size: 12px; font-weight: 500; color: #475569; line-height: 1.35; margin-top: 2px; }
+  .app.wide { grid-column: span 2; background: #EDE9FE; border-color: #C4B5FD; }
+
+  /* 3-part bottom explanation panel (STYLE_MASTER_PROMPT.MD) */
+  .explain {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    margin-top: 14px; height: 142px;
+  }
+  .ep {
+    background: #FFFFFF; border-radius: 16px; overflow: hidden;
+    display: flex; flex-direction: column;
+    box-shadow: 0 3px 8px rgba(15,42,86,0.05);
+  }
+  .ep.blue { border: 2px solid #BAE6FD; }
+  .ep.orange { border: 2px solid #FED7AA; }
+  .ep.green { border: 2px solid #BBF7D0; }
+  .ep-hdr { padding: 7px 18px; font-size: 12.2px; font-weight: 900; letter-spacing: 0.7px; }
+  .ep.blue .ep-hdr { background: #E0F2FE; color: #0369A1; }
+  .ep.orange .ep-hdr { background: #FFEDD5; color: #C2410C; }
+  .ep.green .ep-hdr { background: #DCFCE7; color: #15803D; }
+  .ep-body { padding: 12px 18px; font-size: 13.3px; line-height: 1.42; color: #1E293B; font-weight: 500; }
+  .ep.green .ep-body strong { display: block; font-size: 14px; color: #0F2A56; margin-bottom: 3px; }
+</style>
+</head>
+<body>
+<div class="topbar-accent"></div>
+<div class="wrap">
+  <div class="header-row">
+    <div class="left-meta">
+      <div class="badge">CH1-15</div>
+      <div class="ch-lbl">CHAPTER 1  ·  ICT: WORLD &amp; BANGLADESH PERSPECTIVE</div>
+    </div>
+    <div class="ref">§1.3.2  (pp. 17–18)</div>
+  </div>
+  <h1>Anatomy &amp; Applications of Robotics</h1>
+  <div class="subtitle">Every robot combines three essential parts — a specialized body, electrical power, and a computer program — to work safely and precisely.</div>
+
+  <div class="stage">
+    <img src="CH1-15_base.jpg" alt="Sleek modern robot with purple brain processor, chest battery, and microchip">
+
+    <div class="pin p-brain"><strong>1. Computer Program (Brain)</strong><span>Software tells it how to sense &amp; act</span></div>
+    <div class="pin p-power"><strong>2. Electricity Supply (Power)</strong><span>Battery or mains powers motors</span></div>
+    <div class="pin p-body"><strong>3. Task-Specific Body</strong><span>Built physically for its exact job</span></div>
+    <div class="pin p-prec"><strong>Precision End-Effector</strong><span>Holds delicate chips &amp; tools</span></div>
+
+    <div class="apps">
+      <h2>Seven Real-World Applications of Robotics</h2>
+      <div class="sub">From dangerous bomb defusal to assembling microscopic circuits</div>
+      <div class="app-grid">
+        <div class="app"><div class="dot" style="background:#DC2626">1</div><div><strong>Hazardous Work</strong><p>Bombs, mines, toxic waste, radiation &amp; undersea tunnels.</p></div></div>
+        <div class="app"><div class="dot" style="background:#0EA5E9">2</div><div><strong>Industrial Factories</strong><p>Heavy lifting, welding, sorting &amp; nonstop packaging.</p></div></div>
+        <div class="app"><div class="dot" style="background:#16A34A">3</div><div><strong>Precision Micro-Work</strong><p>Tiny microcircuits, ICs &amp; circuit boards (PCBs).</p></div></div>
+        <div class="app"><div class="dot" style="background:#0D9488">4</div><div><strong>Healthcare &amp; Surgery</strong><p>Dispensing medicine &amp; steady micro-surgical arms.</p></div></div>
+        <div class="app"><div class="dot" style="background:#F97316">5</div><div><strong>Warfare &amp; Defence</strong><p>Unmanned drones &amp; remote bomb-disposal bots.</p></div></div>
+        <div class="app"><div class="dot" style="background:#0F2A56">6</div><div><strong>Surveillance</strong><p>Patrolling, cameras &amp; reconnaissance in risky zones.</p></div></div>
+        <div class="app wide"><div class="dot" style="background:#7C3AED">7</div><div><strong>Education &amp; Entertainment</strong><p>Hands-on university robotics labs (like Bangladeshi student walking robots!) and friendly companion robots supporting children with autism or disabilities.</p></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="explain">
+    <div class="ep blue">
+      <div class="ep-hdr">HOW IT WORKS</div>
+      <div class="ep-body">A robot reads sensor data, follows instructions inside its <strong>computer program</strong>, and drives motors using <strong>electricity</strong> — repeating movements accurately without getting tired.</div>
+    </div>
+    <div class="ep orange">
+      <div class="ep-hdr">REAL-LIFE EXAMPLE</div>
+      <div class="ep-body">In a modern electronics factory, robotic arms place tiny phone chips smaller than a grain of rice — faster and far steadier than a human hand could.</div>
+    </div>
+    <div class="ep green">
+      <div class="ep-hdr">REMEMBER</div>
+      <div class="ep-body"><strong>Body + Power + Program = Robot.</strong>Without all three, a machine is just an ordinary tool — robots shine at dangerous, heavy, repetitive, or ultra-precise jobs!</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-03 — Online Jobs: Outsourcing vs. Freelancing</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 18px; }
+
+  .main { display: grid; grid-template-columns: 1fr 440px; gap: 22px; flex: 1; min-height: 0; }
+  .stage {
+    position: relative; background: #F4F7FC; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.05);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage img { width: 101%; height: auto; display: block; margin-top: 8px; }
+  .lbl {
+    position: absolute; background: #FFFFFF; border: 1.5px solid #BFDBFE; border-radius: 999px;
+    padding: 6px 14px; font-size: 13.5px; font-weight: 800; color: #0F172A;
+    box-shadow: 0 3px 10px rgba(15,23,42,0.08); white-space: nowrap;
+  }
+  .l-home { left: 24px; bottom: 20px; border-color: #6EE7B7; color: #065F46; }
+  .l-work { left: 53%; top: 18px; transform: translateX(-50%); }
+  .l-client { right: 24px; bottom: 20px; border-color: #93C5FD; color: #1E40AF; }
+
+  .side { display: flex; flex-direction: column; gap: 14px; }
+  .card {
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 16px;
+    padding: 15px 18px; box-shadow: 0 4px 12px rgba(15,23,42,0.04);
+  }
+  .card.out { border-left: 6px solid #2563EB; }
+  .card.free { border-left: 6px solid #10B981; }
+  .card.local { border-left: 6px solid #0D9488; }
+  .card.warn { border-left: 6px solid #EF4444; background: #FEF2F2; border-color: #FECACA; }
+  .card h2 { font-size: 16.5px; font-weight: 800; margin-bottom: 5px; }
+  .card.out h2 { color: #1D4ED8; }
+  .card.free h2 { color: #047857; }
+  .card.local h2 { color: #0F766E; }
+  .card.warn h2 { color: #B91C1C; }
+  .card p { font-size: 13.5px; line-height: 1.44; color: #334155; font-weight: 500; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip {
+    background: #F1F5F9; border: 1px solid #CBD5E1; border-radius: 999px;
+    padding: 3px 10px; font-size: 12px; font-weight: 700; color: #334155;
+  }
+  .chip.g { background: #ECFDF5; border-color: #A7F3D0; color: #065F46; }
+  .chip.t { background: #F0FDFA; border-color: #99F6E4; color: #115E59; }
+
+  .footer {
+    margin-top: 16px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer small { font-size: 12.5px; color: #64748B; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-03</div><div class="ref">Ch 1 · §1.1.2  (pp. 4–5)</div></div>
+  <h1>Online Jobs: Outsourcing vs. Freelancing</h1>
+  <div class="subtitle">ICT turns your laptop into a global workplace — connecting skilled talent in Bangladesh to jobs worldwide.</div>
+  <div class="divider"></div>
+
+  <div class="main">
+    <div class="stage">
+      <img src="CH1-03_base.jpg" alt="Remote workers in Bangladesh connected to global clients">
+      <div class="lbl l-home">🇧🇩 Working from Bangladesh</div>
+      <div class="lbl l-work">Data • Design • Coding • Writing &amp; Ideas</div>
+      <div class="lbl l-client">🌍 Client / Organization Abroad</div>
+    </div>
+
+    <div class="side">
+      <div class="card out">
+        <h2>Outsourcing</h2>
+        <p>Providing remote services to an organization in <strong>another country</strong> from your home country — great for reducing unemployment.</p>
+      </div>
+      <div class="card free">
+        <h2>Freelancing</h2>
+        <p><strong>Part-time or project-based</strong> remote work without strict office hours or location limits.</p>
+        <div class="chips">
+          <span class="chip g">Upwork</span>
+          <span class="chip g">Freelancer</span>
+          <span class="chip g">Fiverr</span>
+          <span class="chip g">Belancer</span>
+        </div>
+      </div>
+      <div class="card local">
+        <h2>Bangladesh Job Ecosystem</h2>
+        <p>Local job portals, union centers &amp; app-based transport jobs.</p>
+        <div class="chips">
+          <span class="chip t">bdjobs.com</span>
+          <span class="chip t">chakri.com</span>
+          <span class="chip t">everjobs.com</span>
+          <span class="chip t">Uber</span>
+          <span class="chip t">Pathao</span>
+        </div>
+      </div>
+      <div class="card warn">
+        <h2>Real-World Challenges</h2>
+        <p>Late-night shifts, isolation from family, skill mismatch, mental stress, payment hurdles &amp; limited social recognition.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Skills like software, design, SEO, data analysis &amp; writing can now earn income locally or globally — right from home.</span>
+    <small>Union Info Centers boost access</small>
+  </div>
+</div>
+</body>
+</html>

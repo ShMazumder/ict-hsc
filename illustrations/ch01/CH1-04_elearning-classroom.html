@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-04 — E-Learning &amp; The Boundaryless Classroom</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 18px; }
+
+  .stage {
+    position: relative; flex: 1; min-height: 0;
+    background: #F4F8FB; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.05);
+    display: flex; align-items: flex-end; justify-content: center;
+  }
+  .stage img { width: 1040px; height: auto; display: block; margin-bottom: -4px; }
+
+  .callout {
+    position: absolute; background: #FFFFFF; border: 1.5px solid #CBD5E1;
+    border-radius: 14px; padding: 10px 16px; width: 256px;
+    box-shadow: 0 4px 12px rgba(15,23,42,0.07);
+  }
+  .callout h3 { font-size: 15px; font-weight: 800; color: #0F172A; margin-bottom: 3px; }
+  .callout p { font-size: 12.6px; font-weight: 500; color: #475569; line-height: 1.38; }
+  .c1 { left: 26px; bottom: 150px; border-left: 5px solid #2563EB; }
+  .c2 { left: 240px; top: 18px; border-left: 5px solid #F59E0B; }
+  .c3 { right: 240px; top: 18px; border-left: 5px solid #7C3AED; }
+  .c4 { right: 26px; bottom: 150px; border-left: 5px solid #10B981; }
+
+  .def-strip {
+    position: absolute; left: 26px; bottom: 20px;
+    background: #FFFFFF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 8px 14px; max-width: 310px; font-size: 12.8px; color: #334155; font-weight: 600;
+  }
+  .def-strip strong { color: #1D4ED8; }
+
+  .covid-pill {
+    position: absolute; right: 26px; bottom: 20px;
+    background: #F0FDFA; border: 1.5px solid #99F6E4; border-radius: 12px;
+    padding: 8px 14px; max-width: 310px; font-size: 12.6px; color: #115E59; font-weight: 600;
+  }
+  .covid-pill strong { color: #0F766E; }
+
+  .footer {
+    margin-top: 16px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .warn { background: #FFFBEB; border: 1px solid #FCD34D; color: #92400E; font-size: 12.5px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-04</div><div class="ref">Ch 1 · §1.1.3  (pp. 5–6)</div></div>
+  <h1>E-Learning &amp; The Boundaryless Classroom</h1>
+  <div class="subtitle">Textbooks, teachers, and entire university courses now reach students anywhere — no travel required.</div>
+  <div class="divider"></div>
+
+  <div class="stage">
+    <img src="CH1-04_base.jpg" alt="Student learning online connected to 4 e-learning tools">
+
+    <div class="callout c1">
+      <h3>1. Free E-Books</h3>
+      <p>Low-cost digital textbooks — download official NCTB books free online.</p>
+    </div>
+    <div class="callout c2">
+      <h3>2. Live Online Classes</h3>
+      <p>Google Meet, Zoom, Skype, Webinar, Imo &amp; WhatsApp.</p>
+    </div>
+    <div class="callout c3">
+      <h3>3. Video Lectures</h3>
+      <p>Watch tutorials &amp; foreign university courses at your own pace.</p>
+    </div>
+    <div class="callout c4">
+      <h3>4. Online Assignments</h3>
+      <p>Complete, submit &amp; review work digitally from home.</p>
+    </div>
+
+    <div class="def-strip"><strong>E-learning</strong> = delivering education using computers, electronic media &amp; the Internet.</div>
+    <div class="covid-pill"><strong>COVID-19 (2020):</strong> Kept schools, colleges &amp; universities running worldwide.</div>
+  </div>
+
+  <div class="footer">
+    <span>With e-learning, a classroom is no longer just four walls — textbooks and teachers come right to your screen.</span>
+    <span class="warn">Trade-off: less human face-to-face interaction</span>
+  </div>
+</div>
+</body>
+</html>

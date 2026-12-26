@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-05 — Telemedicine &amp; Electronic Health Records (EHR)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 18px; }
+
+  .stage {
+    position: relative; height: 454px;
+    background: #F4F8FB; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.05);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage img { width: 1320px; height: auto; display: block; margin-top: 32px; }
+  .step-tag {
+    position: absolute; top: 14px; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 8px;
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 999px;
+    padding: 6px 16px; font-size: 14.5px; font-weight: 800; color: #0F172A;
+    box-shadow: 0 3px 8px rgba(15,23,42,0.06); white-space: nowrap;
+  }
+  .sn {
+    width: 24px; height: 24px; border-radius: 50%; color: #FFFFFF;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 13px;
+  }
+  .t1 { left: 21.5%; }
+  .t2 { left: 50%; }
+  .t3 { left: 79%; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 16px; flex: 1; min-height: 0; }
+  .card {
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 16px;
+    padding: 14px 20px; box-shadow: 0 4px 12px rgba(15,23,42,0.04);
+    display: flex; flex-direction: column; justify-content: center; gap: 10px;
+  }
+  .c1 { border-top: 5px solid #F59E0B; }
+  .c2 { border-top: 5px solid #0D9488; }
+  .c3 { border-top: 5px solid #2563EB; }
+  .card h2 { font-size: 16.5px; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+  .card p { font-size: 13.6px; line-height: 1.44; color: #334155; font-weight: 500; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip {
+    background: #F1F5F9; border: 1px solid #CBD5E1; border-radius: 999px;
+    padding: 3px 10px; font-size: 12px; font-weight: 700; color: #334155;
+  }
+  .chip.b { background: #EFF6FF; border-color: #BFDBFE; color: #1E40AF; }
+  .chip.g { background: #ECFDF5; border-color: #A7F3D0; color: #065F46; }
+
+  .footer {
+    margin-top: 14px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer small { font-size: 12.5px; color: #047857; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-05</div><div class="ref">Ch 1 · §1.1.4  (p. 6)</div></div>
+  <h1>Telemedicine &amp; Electronic Health Records (EHR)</h1>
+  <div class="subtitle">Reaching remote villages — where a hospital might be 2–3 days away — with doctors, AI &amp; digital records.</div>
+  <div class="divider"></div>
+
+  <div class="stage">
+    <img src="CH1-05_base.jpg" alt="Telemedicine 3-step workflow">
+    <div class="step-tag t1"><span class="sn" style="background:#F59E0B">1</span>Village Patient / Union Clinic</div>
+    <div class="step-tag t2"><span class="sn" style="background:#0D9488">2</span>Specialist Doctor + AI</div>
+    <div class="step-tag t3"><span class="sn" style="background:#2563EB">3</span>Cloud EHR Database</div>
+  </div>
+
+  <div class="cards">
+    <div class="card c1">
+      <div>
+        <h2>Remote Access</h2>
+        <p>Patients in wards, unions &amp; upazilas join video calls, email test reports, or call <strong>24/7 hotlines</strong> (widely used in COVID-19).</p>
+      </div>
+      <div class="chips"><span class="chip">Video calls</span><span class="chip">Email reports</span><span class="chip">24/7 Hotlines</span></div>
+    </div>
+    <div class="card c2">
+      <div>
+        <h2>Smart Diagnosis &amp; Care</h2>
+        <p>Doctors consult specialists before complex surgeries and use <strong>AI</strong> to help pinpoint symptoms and effective treatments.</p>
+      </div>
+      <div class="chips"><span class="chip g">Teladoc</span><span class="chip g">MDLive</span><span class="chip g">Amwell</span><span class="chip g">iCliniq</span></div>
+    </div>
+    <div class="card c3">
+      <div>
+        <h2>Portable Medical History</h2>
+        <p><strong>Electronic Health Records (EHR)</strong> store treatment history online so patients and doctors can access it from anywhere.</p>
+      </div>
+      <div class="chips"><span class="chip b">Epic Care</span><span class="chip b">Care 360</span><span class="chip b">Therapy Notes</span></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Telemedicine brings specialist doctors to remote areas, while EHR databases keep your medical history handy anywhere.</span>
+    <small>Also: Maven Clinic • Doctor on Demand</small>
+  </div>
+</div>
+</body>
+</html>

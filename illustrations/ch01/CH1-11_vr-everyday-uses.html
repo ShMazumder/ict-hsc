@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-11 — Six Everyday Uses of Virtual Reality</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge {
+    background: #2563EB; color: #FFFFFF;
+    font-family: "SF Mono", "JetBrains Mono", Menlo, monospace;
+    font-size: 14px; font-weight: 800; letter-spacing: 0.5px;
+    padding: 6px 16px; border-radius: 999px;
+  }
+  .ref {
+    background: #E2E8F0; color: #475569;
+    font-size: 13.5px; font-weight: 600;
+    padding: 6px 16px; border-radius: 999px;
+  }
+  h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 16px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 18px 24px;
+    flex: 1;
+    min-height: 0;
+  }
+  .card {
+    background: #FFFFFF;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  }
+  .img-box {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    background: #F5F9FC;
+    border-bottom: 1.5px solid #E2E8F0;
+  }
+  .img-box img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .meta {
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .num {
+    width: 26px; height: 26px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13.5px; font-weight: 800; color: #FFFFFF; flex-shrink: 0;
+  }
+  .n1 { background: #7C3AED; }
+  .n2 { background: #2563EB; }
+  .n3 { background: #0D9488; }
+  .n4 { background: #10B981; }
+  .n5 { background: #F59E0B; }
+  .n6 { background: #EF4444; }
+  .meta-txt h2 { font-size: 16px; font-weight: 800; color: #0F172A; line-height: 1.15; }
+  .meta-txt p { font-size: 12.8px; font-weight: 500; color: #475569; margin-top: 2px; }
+  .footer {
+    margin-top: 16px;
+    background: #EFF6FF;
+    border: 1.5px solid #BFDBFE;
+    border-radius: 12px;
+    padding: 11px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #1E293B;
+  }
+  .warn-pill {
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #B91C1C;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="badge">CH1-11</div>
+      <div class="ref">Ch 1 · §1.2.1  (pp. 13–14)</div>
+    </div>
+    <h1>Six Everyday Uses of Virtual Reality (VR)</h1>
+    <div class="subtitle">VR lets people safely practice real-world skills inside a believable 3D digital environment.</div>
+    <div class="divider"></div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="img-box"><img src="_tmp_vr_1.png" alt="Entertainment"></div>
+        <div class="meta">
+          <div class="num n1">1</div>
+          <div class="meta-txt">
+            <h2>Entertainment</h2>
+            <p>3D games, movies &amp; virtual museum tours</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="_tmp_vr_2.png" alt="Driving and Training"></div>
+        <div class="meta">
+          <div class="num n2">2</div>
+          <div class="meta-txt">
+            <h2>Driving &amp; Training</h2>
+            <p>Flight, ship, train &amp; car simulators</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="_tmp_vr_3.png" alt="Education and Research"></div>
+        <div class="meta">
+          <div class="num n3">3</div>
+          <div class="meta-txt">
+            <h2>Education &amp; Research</h2>
+            <p>Exploring 3D atoms, DNA &amp; RNA simulations</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="_tmp_vr_4.png" alt="Healthcare"></div>
+        <div class="meta">
+          <div class="num n4">4</div>
+          <div class="meta-txt">
+            <h2>Healthcare</h2>
+            <p>Practicing surgery &amp; testing prosthetics safely</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="_tmp_vr_5.png" alt="Warfare"></div>
+        <div class="meta">
+          <div class="num n5">5</div>
+          <div class="meta-txt">
+            <h2>Warfare &amp; Tactics</h2>
+            <p>Safe indoor combat &amp; terrain map training</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="_tmp_vr_6.png" alt="Business"></div>
+        <div class="meta">
+          <div class="num n6">6</div>
+          <div class="meta-txt">
+            <h2>Business &amp; Design</h2>
+            <p>3D product mockups &amp; hazard training</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>VR lets you make mistakes in simulation — saving money, equipment, and lives before doing things for real.</span>
+      <span class="warn-pill">Caution: limit VR for young children</span>
+    </div>
+  </div>
+</body>
+</html>

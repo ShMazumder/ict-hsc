@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CH1-10 — How Virtual Reality (VR) &amp; AR Work</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1600px; height: 900px; overflow: hidden;
+    background: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+  }
+  .wrap { padding: 34px 52px 26px; display: flex; flex-direction: column; height: 100%; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { background: #2563EB; color: #FFFFFF; font-family: "SF Mono", Menlo, monospace; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; }
+  .ref { background: #E2E8F0; color: #475569; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; }
+  h1 { font-size: 33px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.15; }
+  .subtitle { font-size: 16.5px; font-weight: 500; color: #475569; margin-top: 4px; margin-bottom: 14px; }
+  .divider { height: 1.5px; background: #CBD5E1; margin-bottom: 16px; }
+
+  .stage {
+    position: relative; flex: 1; min-height: 0;
+    background: #F5F9FC; border: 1.5px solid #CBD5E1; border-radius: 20px;
+    overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.05);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage img { width: 1200px; height: auto; display: block; margin-top: 0; }
+
+  .pin {
+    position: absolute; background: #FFFFFF; border: 1.5px solid #CBD5E1;
+    border-radius: 12px; padding: 7px 14px;
+    box-shadow: 0 4px 10px rgba(15,23,42,0.07);
+    font-size: 13px; font-weight: 700; color: #0F172A;
+    white-space: nowrap;
+  }
+  .pin span { display: block; font-size: 11.5px; font-weight: 500; color: #64748B; }
+  .p-hmd   { left: 26px; top: 82px; border-left: 4px solid #2563EB; }
+  .p-glove { left: 26px; top: 224px; border-left: 4px solid #0D9488; }
+  .p-boot  { left: 26px; bottom: 72px; border-left: 4px solid #7C3AED; }
+  .p-eyes  { left: 458px; top: 28px; border-left: 4px solid #7C3AED; }
+  .p-3d    { left: 468px; bottom: 92px; border-left: 4px solid #10B981; }
+
+  .cmp-lbl {
+    position: absolute; right: 32px;
+    background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 999px;
+    padding: 5px 14px; font-size: 13px; font-weight: 800;
+    box-shadow: 0 3px 8px rgba(15,23,42,0.06);
+  }
+  .vr-lbl { top: 22px; border-color: #93C5FD; color: #1D4ED8; }
+  .ar-lbl { bottom: 20px; border-color: #6EE7B7; color: #047857; }
+
+  .tele {
+    position: absolute; left: 26px; bottom: 16px;
+    background: #FFFBEB; border: 1px solid #FCD34D; border-radius: 10px;
+    padding: 5px 12px; font-size: 12px; font-weight: 700; color: #92400E;
+  }
+
+  .footer {
+    margin-top: 14px; background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 12px;
+    padding: 10px 20px; font-size: 14.5px; font-weight: 600; color: #1E293B;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer small { font-size: 12.5px; color: #475569; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="badge">CH1-10</div><div class="ref">Ch 1 · §1.2  (pp. 12–13)</div></div>
+  <h1>How Virtual Reality (VR) &amp; Augmented Reality (AR) Work</h1>
+  <div class="subtitle">Tricking your eyes, ears, and touch sensors to feel inside a computer-made 3D world — or layer digital objects onto real life.</div>
+  <div class="divider"></div>
+
+  <div class="stage">
+    <img src="CH1-10_base.jpg" alt="Student using VR headset, gloves and boots plus VR vs AR comparison">
+
+    <div class="pin p-hmd">HMD Headset<span>3D screen + audio per ear</span></div>
+    <div class="pin p-glove">Sensor Gloves<span>Touch &amp; hand tracking</span></div>
+    <div class="pin p-boot">Sensor Boots<span>Movement &amp; step feedback</span></div>
+    <div class="pin p-eyes">Two slightly different images<span>One per eye → brain sees true 3D!</span></div>
+    <div class="pin p-3d">Realistic 3D World<span>HD graphics + sound + touch</span></div>
+
+    <div class="cmp-lbl vr-lbl">VR — 100% digital world</div>
+    <div class="cmp-lbl ar-lbl">AR — Real room + digital overlay</div>
+
+    <div class="tele"><strong>Telepresence:</strong> Remote-control interaction with real-world sound &amp; feedback</div>
+  </div>
+
+  <div class="footer">
+    <span>VR replaces your real surroundings with a computer-made 3D world; AR keeps the real room and adds digital holograms on top.</span>
+    <small>Engages all 5 senses</small>
+  </div>
+</div>
+</body>
+</html>

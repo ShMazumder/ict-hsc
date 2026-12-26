@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 35px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 17.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 14px; font-weight: 600; fill: #475569; }
+      .h2 { font-size: 20px; font-weight: 800; fill: #0F172A; }
+      .p { font-size: 13.5px; font-weight: 500; fill: #475569; }
+      .caption { font-size: 16px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="40" width="106" height="34" rx="17" fill="#2563EB"/>
+  <text x="105" y="62" text-anchor="middle" class="mono badge-txt">CH1-23</text>
+  <rect x="1320" y="40" width="228" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="1434" y="62" text-anchor="middle" class="sans ref-txt">Ch 1 · §1.4  (pp. 29–32)</text>
+
+  <text x="52" y="114" class="sans title">Computer Ethics, Cyber Crimes &amp; Bangladesh Laws</text>
+  <text x="52" y="143" class="sans subtitle">Ethics guide how we SHOULD behave online; laws punish serious digital crimes with fines and jail time.</text>
+  <line x1="52" y1="166" x2="1548" y2="166" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- TOP ROW: Ethics vs Law Box (Left) + 5 Cyber Crimes (Right) -->
+  <!-- Left Card: Unethical vs Illegal -->
+  <g transform="translate(52, 192)">
+    <rect width="530" height="360" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="490" height="6" rx="3" fill="#2563EB"/>
+    <text x="30" y="42" class="sans h2">Unethical vs. Illegal</text>
+
+    <!-- Nested Circle Venn Diagram -->
+    <circle cx="265" cy="196" r="126" fill="#FFFBEB" stroke="#F59E0B" stroke-width="3"/>
+    <text x="265" y="106" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" fill="#B45309">UNETHICAL ACTS</text>
+    <text x="265" y="125" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#92400E">e.g., snooping, copying</text>
+    <text x="265" y="140" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#92400E">without credit</text>
+
+    <circle cx="265" cy="228" r="76" fill="#FEF2F2" stroke="#EF4444" stroke-width="3"/>
+    <text x="265" y="218" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#B91C1C">ILLEGAL</text>
+    <text x="265" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#991B1B">Hacking, fraud,</text>
+    <text x="265" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#991B1B">piracy, bank theft</text>
+
+    <text x="265" y="344" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E293B">"All illegal acts are unethical — not all unethical acts are illegal."</text>
+  </g>
+
+  <!-- Right Card: 5 Unethical / Illegal Acts -->
+  <g transform="translate(606, 192)">
+    <rect width="942" height="360" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="902" height="6" rx="3" fill="#EF4444"/>
+    <text x="32" y="42" class="sans h2">Five Common Cyber Crimes &amp; Misuses</text>
+
+    <!-- 5 sleek horizontal sub-cards -->
+    <g transform="translate(28, 62)">
+      <rect width="886" height="48" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+      <circle cx="28" cy="24" r="15" fill="#EF4444"/><text x="28" y="29" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">1</text>
+      <text x="58" y="30" class="sans" font-size="16" font-weight="800" fill="#991B1B">Hacking</text>
+      <text x="240" y="30" class="sans p">Breaking into someone's computer, account, or private network without permission.</text>
+    </g>
+    <g transform="translate(28, 120)">
+      <rect width="886" height="48" rx="12" fill="#FFFBEB" stroke="#FDE68A"/>
+      <circle cx="28" cy="24" r="15" fill="#F59E0B"/><text x="28" y="29" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">2</text>
+      <text x="58" y="30" class="sans" font-size="16" font-weight="800" fill="#92400E">Phishing</text>
+      <text x="240" y="30" class="sans p">Sending fake emails or links posing as trusted banks/sites to steal passwords.</text>
+    </g>
+    <g transform="translate(28, 178)">
+      <rect width="886" height="48" rx="12" fill="#F5F3FF" stroke="#DDD6FE"/>
+      <circle cx="28" cy="24" r="15" fill="#7C3AED"/><text x="28" y="29" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">3</text>
+      <text x="58" y="30" class="sans" font-size="16" font-weight="800" fill="#5B21B6">Spamming</text>
+      <text x="240" y="30" class="sans p">Flooding inboxes or chats with unwanted junk ads, scams, or bulk messages.</text>
+    </g>
+    <g transform="translate(28, 236)">
+      <rect width="886" height="48" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+      <circle cx="28" cy="24" r="15" fill="#2563EB"/><text x="28" y="29" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">4</text>
+      <text x="58" y="30" class="sans" font-size="16" font-weight="800" fill="#1E40AF">Software Piracy</text>
+      <text x="240" y="30" class="sans p">Using or copying paid software without a license. (BSA notes 36% software is pirated.)</text>
+    </g>
+    <g transform="translate(28, 294)">
+      <rect width="886" height="48" rx="12" fill="#F0FDFA" stroke="#99F6E4"/>
+      <circle cx="28" cy="24" r="15" fill="#0D9488"/><text x="28" y="29" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">5</text>
+      <text x="58" y="30" class="sans" font-size="16" font-weight="800" fill="#115E59">Plagiarism</text>
+      <text x="240" y="30" class="sans p">Claiming another person's writing, code, or ideas as your own without credit.</text>
+    </g>
+  </g>
+
+  <!-- MIDDLE ROW: 3 Bangladesh Cyber Laws -->
+  <text x="52" y="592" class="sans" font-size="18" font-weight="800" fill="#0F172A">Three Key Bangladesh Cyber Laws</text>
+
+  <g transform="translate(52, 608)">
+    <rect width="480" height="196" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="440" height="6" rx="3" fill="#2563EB"/>
+    <text x="26" y="40" class="sans" font-size="19" font-weight="800" fill="#1D4ED8">ICT Act 2006 — §57(1)</text>
+    <rect x="26" y="54" width="248" height="28" rx="14" fill="#EFF6FF"/>
+    <text x="150" y="73" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#1E40AF">Max 10 yrs jail  /  1 crore Tk</text>
+    <text x="26" y="112" class="sans p">Covers publishing fake, obscene, or</text>
+    <text x="26" y="132" class="sans p">defamatory material online that harms</text>
+    <text x="26" y="152" class="sans p">law &amp; order or damages someone's honor.</text>
+    <text x="26" y="178" class="sans" font-size="12" font-weight="700" fill="#64748B">Note: Discussed widely in media &amp; law.</text>
+  </g>
+
+  <g transform="translate(560, 608)">
+    <rect width="480" height="196" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="440" height="6" rx="3" fill="#7C3AED"/>
+    <text x="26" y="40" class="sans" font-size="19" font-weight="800" fill="#6D28D9">Pornography Act 2012</text>
+    <rect x="26" y="54" width="242" height="28" rx="14" fill="#F5F3FF"/>
+    <text x="147" y="73" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#5B21B6">Max 5 yrs jail  /  2 lakh Tk</text>
+    <text x="26" y="112" class="sans p">Criminalizes producing, storing, sharing,</text>
+    <text x="26" y="132" class="sans p">or selling pornographic content online</text>
+    <text x="26" y="152" class="sans p">or via mobile/digital devices.</text>
+    <text x="26" y="178" class="sans" font-size="12" font-weight="700" fill="#64748B">Protects privacy, dignity &amp; minors.</text>
+  </g>
+
+  <g transform="translate(1068, 608)">
+    <rect width="480" height="196" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="20" y="0" width="440" height="6" rx="3" fill="#0D9488"/>
+    <text x="26" y="40" class="sans" font-size="19" font-weight="800" fill="#0F766E">Digital Security Act 2018</text>
+    <rect x="26" y="54" width="224" height="28" rx="14" fill="#F0FDFA"/>
+    <text x="138" y="73" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#115E59">7 Key Digital Prohibitions</text>
+    <text x="26" y="108" class="sans p">• Entering confidential terminals &amp; networks</text>
+    <text x="26" y="128" class="sans p">• Electronic fraud, blackmail &amp; defamation</text>
+    <text x="26" y="148" class="sans p">• Bank &amp; financial system infiltration</text>
+    <text x="26" y="168" class="sans p">• Hate speech &amp; national/war defamation</text>
+  </g>
+
+  <!-- BOTTOM ROW: 10 Commandments of Computer Ethics (1992) -->
+  <g transform="translate(52, 826)">
+    <rect width="1496" height="248" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <text x="32" y="38" class="sans" font-size="18" font-weight="800" fill="#0F172A">Ten Commandments of Computer Ethics</text>
+    <rect x="410" y="18" width="290" height="26" rx="13" fill="#ECFDF5"/>
+    <text x="555" y="36" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#047857">Computer Ethics Institute · 1992</text>
+
+    <!-- 2 columns × 5 rules -->
+    <g transform="translate(32, 62)" font-size="14" font-weight="600" fill="#334155" class="sans">
+      <text x="0" y="18"><tspan font-weight="800" fill="#2563EB">1.</tspan>  Do not use a computer to harm other people.</text>
+      <text x="0" y="52"><tspan font-weight="800" fill="#2563EB">2.</tspan>  Do not interfere with other people's computer work.</text>
+      <text x="0" y="86"><tspan font-weight="800" fill="#2563EB">3.</tspan>  Do not snoop around in other people's computer files.</text>
+      <text x="0" y="120"><tspan font-weight="800" fill="#2563EB">4.</tspan>  Do not use a computer to steal.</text>
+      <text x="0" y="154"><tspan font-weight="800" fill="#2563EB">5.</tspan>  Do not use a computer to bear false witness (lie).</text>
+    </g>
+    <line x1="748" y1="60" x2="748" y2="226" stroke="#E2E8F0" stroke-width="1.5"/>
+    <g transform="translate(778, 62)" font-size="14" font-weight="600" fill="#334155" class="sans">
+      <text x="0" y="18"><tspan font-weight="800" fill="#0D9488">6.</tspan>  Do not copy or use proprietary software you haven't paid for.</text>
+      <text x="0" y="52"><tspan font-weight="800" fill="#0D9488">7.</tspan>  Do not use other people's computer resources without permission.</text>
+      <text x="0" y="86"><tspan font-weight="800" fill="#0D9488">8.</tspan>  Do not take credit for other people's intellectual output.</text>
+      <text x="0" y="120"><tspan font-weight="800" fill="#0D9488">9.</tspan>  Think about the social consequences of the programs you write.</text>
+      <text x="0" y="154"><tspan font-weight="800" fill="#0D9488">10.</tspan> Always use a computer in ways that show respect for fellow humans.</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="1098" width="1496" height="64" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="80" y="1136" class="sans caption">Good digital citizenship means acting fairly even when no one is watching — while Bangladesh's cyber laws punish serious abuse.</text>
+  <text x="1520" y="1136" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#64748B">Class XI–XII ICT · Illustrated Companion</text>
+</svg>

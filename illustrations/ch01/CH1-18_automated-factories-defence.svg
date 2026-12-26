@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0EA5E9"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH1-18</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 1  ·  ICT: WORLD &amp; BANGLADESH PERSPECTIVE</text>
+  <rect x="1312" y="28" width="240" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1432" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§1.3.5–1.3.6  (pp. 21–23)</text>
+
+  <text x="48" y="98" class="sans title">Automated Factories (PLC/CAD) &amp; Modern Defence Tech</text>
+  <text x="48" y="124" class="sans subtitle">How software, sensors, and robots boost speed and safety on factory floors, farms, and defence operations!</text>
+
+  <!-- ==================== LEFT: ICT-DEPENDENT PRODUCTION ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="738" height="532" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#0EA5E9"/>
+    <text x="28" y="40" class="sans" font-size="20" font-weight="900" fill="#0F2A56">1. ICT-Dependent Production</text>
+    <text x="28" y="62" class="sans" font-size="13" font-weight="600" fill="#64748B">From digital blueprint to 24/7 robotic assembly &amp; smart farming</text>
+
+    <!-- 3-Step Horizontal Pipeline -->
+    <g transform="translate(28, 92)">
+      <!-- Step 1: CAD -->
+      <rect x="0" y="0" width="194" height="172" rx="14" fill="#EFF6FF" stroke="#0EA5E9" stroke-width="2"/>
+      <rect x="14" y="14" width="66" height="22" rx="11" fill="#0EA5E9"/>
+      <text x="47" y="29" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#FFFFFF">STEP 1</text>
+      <!-- Mini Monitor Icon with wireframe gear -->
+      <rect x="52" y="48" width="90" height="56" rx="6" fill="#0F2A56"/>
+      <rect x="58" y="54" width="78" height="44" rx="3" fill="#0EA5E9" opacity="0.25"/>
+      <circle cx="97" cy="76" r="14" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="4 3"/>
+      <circle cx="97" cy="76" r="5" fill="#7DD3FC"/>
+      <rect x="82" y="106" width="30" height="6" rx="2" fill="#475569"/>
+      <text x="97" y="132" text-anchor="middle" class="sans" font-size="15" font-weight="900" fill="#0369A1">CAD Design</text>
+      <text x="97" y="150" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">Design &amp; test 3D parts</text>
+      <text x="97" y="164" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">on screen first</text>
+
+      <line x1="198" y1="86" x2="238" y2="86" stroke="#0EA5E9" stroke-width="3.5" marker-end="url(#arrSky)"/>
+
+      <!-- Step 2: PLC -->
+      <rect x="244" y="0" width="194" height="172" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+      <rect x="258" y="14" width="66" height="22" rx="11" fill="#0D9488"/>
+      <text x="291" y="29" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#FFFFFF">STEP 2</text>
+      <!-- PLC controller box icon -->
+      <rect x="298" y="48" width="86" height="60" rx="8" fill="#0F2A56" stroke="#14B8A6" stroke-width="2"/>
+      <rect x="308" y="58" width="66" height="16" rx="3" fill="#0D9488" opacity="0.4"/>
+      <g>
+        <circle cx="316" cy="88" r="4" fill="#22C55E"/>
+        <circle cx="332" cy="88" r="4" fill="#22C55E"/>
+        <circle cx="348" cy="88" r="4" fill="#F97316"/>
+        <circle cx="364" cy="88" r="4" fill="#38BDF8"/>
+      </g>
+      <text x="341" y="132" text-anchor="middle" class="sans" font-size="15" font-weight="900" fill="#0F766E">PLC Controller</text>
+      <text x="341" y="150" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">Programmable Logic</text>
+      <text x="341" y="164" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">brain directs timing</text>
+
+      <line x1="442" y1="86" x2="482" y2="86" stroke="#0D9488" stroke-width="3.5" marker-end="url(#arrTeal)"/>
+
+      <!-- Step 3: Robotic Line -->
+      <rect x="488" y="0" width="194" height="172" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+      <rect x="502" y="14" width="66" height="22" rx="11" fill="#7C3AED"/>
+      <text x="535" y="29" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#FFFFFF">STEP 3</text>
+      <!-- Robot arm + conveyor -->
+      <line x1="528" y1="104" x2="640" y2="104" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+      <rect x="598" y="88" width="24" height="14" rx="2" fill="#F97316"/>
+      <path d="M554,100 L554,68 L586,56 L608,76" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="554" cy="68" r="5" fill="#0F2A56"/>
+      <circle cx="586" cy="56" r="5" fill="#0F2A56"/>
+      <circle cx="608" cy="76" r="4" fill="#EF4444"/>
+      <text x="585" y="132" text-anchor="middle" class="sans" font-size="15" font-weight="900" fill="#6D28D9">24/7 Robotics</text>
+      <text x="585" y="150" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">Welding, assembly,</text>
+      <text x="585" y="164" text-anchor="middle" class="sans" font-size="11.5" fill="#334155">auto quality checks</text>
+    </g>
+
+    <!-- Benefits Strip -->
+    <g transform="translate(28, 286)">
+      <rect width="682" height="92" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+      <text x="20" y="28" class="sans" font-size="13" font-weight="900" fill="#0F2A56">WHY FACTORIES ADOPT AUTOMATION</text>
+      <g transform="translate(20, 44)" class="sans" font-size="12.5" font-weight="700">
+        <rect x="0" y="0" width="146" height="32" rx="8" fill="#DCFCE7"/><text x="73" y="21" text-anchor="middle" fill="#15803D">Higher Precision</text>
+        <rect x="160" y="0" width="146" height="32" rx="8" fill="#E0F2FE"/><text x="233" y="21" text-anchor="middle" fill="#0369A1">Faster Output</text>
+        <rect x="320" y="0" width="150" height="32" rx="8" fill="#FFEDD5"/><text x="395" y="21" text-anchor="middle" fill="#C2410C">Less Raw Waste</text>
+        <rect x="484" y="0" width="156" height="32" rx="8" fill="#EDE9FE"/><text x="562" y="21" text-anchor="middle" fill="#6D28D9">Safer for Humans</text>
+      </g>
+    </g>
+
+    <!-- Smart Agriculture & Local Example -->
+    <g transform="translate(28, 398)">
+      <rect width="682" height="106" rx="14" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.8"/>
+      <text x="22" y="30" class="sans" font-size="14" font-weight="900" fill="#15803D">MODERN AGRICULTURE &amp; BANGLADESH EXAMPLES</text>
+      <g transform="translate(22, 46)" class="sans" font-size="12.5" fill="#1E293B">
+        <circle cx="8" cy="10" r="5" fill="#16A34A"/><text x="22" y="14"><tspan font-weight="800">Local Industry:</tspan> Automated appliance, electronics &amp; garment assembly lines</text>
+        <circle cx="8" cy="36" r="5" fill="#0D9488"/><text x="22" y="40"><tspan font-weight="800">Farm &amp; Sugar-Mill Apps:</tspan> Weather alerts, crop disease ID, e-Purghee SMS</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT: MODERN DEFENCE TECH ==================== -->
+  <g transform="translate(814, 152)">
+    <rect width="738" height="532" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#F97316"/>
+    <text x="28" y="40" class="sans" font-size="20" font-weight="900" fill="#0F2A56">2. ICT in Modern Defence</text>
+    <text x="28" y="62" class="sans" font-size="13" font-weight="600" fill="#64748B">Secure networks, smart sensing, unmanned craft &amp; virtual training</text>
+
+    <!-- 5 Feature Cards in 2-col grid + wide bottom -->
+    <g transform="translate(28, 92)">
+      <!-- Card 1: VR Training -->
+      <rect x="0" y="0" width="330" height="96" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.8"/>
+      <circle cx="42" cy="48" r="24" fill="#F97316"/>
+      <rect x="29" y="41" width="26" height="14" rx="4" fill="#FFFFFF"/>
+      <circle cx="37" cy="48" r="3" fill="#F97316"/><circle cx="47" cy="48" r="3" fill="#F97316"/>
+      <text x="80" y="38" class="sans" font-size="15" font-weight="900" fill="#C2410C">VR &amp; Simulator Training</text>
+      <text x="80" y="58" class="sans" font-size="12" fill="#334155">Pilots &amp; soldiers practice safely</text>
+      <text x="80" y="75" class="sans" font-size="12" fill="#334155">without fuel cost or injury risk.</text>
+
+      <!-- Card 2: Radar & Anti-Missile -->
+      <rect x="352" y="0" width="330" height="96" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
+      <circle cx="394" cy="48" r="24" fill="#0EA5E9"/>
+      <circle cx="394" cy="48" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="394" cy="48" r="7" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      <line x1="394" y1="48" x2="405" y2="39" stroke="#FFFFFF" stroke-width="2.5"/>
+      <text x="432" y="38" class="sans" font-size="15" font-weight="900" fill="#0369A1">Radar &amp; Anti-Missile</text>
+      <text x="432" y="58" class="sans" font-size="12" fill="#334155">Scans airspace in real time and</text>
+      <text x="432" y="75" class="sans" font-size="12" fill="#334155">calculates instant intercepts.</text>
+
+      <!-- Card 3: Drones / UAV -->
+      <rect x="0" y="114" width="330" height="96" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
+      <circle cx="42" cy="162" r="24" fill="#7C3AED"/>
+      <path d="M27,162 L57,162 M42,149 L42,175" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="29" cy="162" r="5" fill="#C4B5FD"/><circle cx="55" cy="162" r="5" fill="#C4B5FD"/>
+      <circle cx="42" cy="162" r="5" fill="#FFFFFF"/>
+      <text x="80" y="152" class="sans" font-size="15" font-weight="900" fill="#6D28D9">Drones &amp; UAVs</text>
+      <text x="80" y="172" class="sans" font-size="12" fill="#334155">Remote-controlled craft handle</text>
+      <text x="80" y="189" class="sans" font-size="12" fill="#334155">mapping, recon &amp; risky areas.</text>
+
+      <!-- Card 4: Signal Jamming & Cyber -->
+      <rect x="352" y="114" width="330" height="96" rx="14" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
+      <circle cx="394" cy="162" r="24" fill="#EF4444"/>
+      <path d="M394,146 L408,152 L408,164 C408,172 401,177 394,180 C387,177 380,172 380,164 L380,152 Z" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <text x="432" y="152" class="sans" font-size="15" font-weight="900" fill="#B91C1C">Signal Jamming &amp; Cyber</text>
+      <text x="432" y="172" class="sans" font-size="12" fill="#334155">Encrypts own messages &amp; blocks</text>
+      <text x="432" y="189" class="sans" font-size="12" fill="#334155">unauthorized enemy signals.</text>
+
+      <!-- Card 5: Satellite Comms & Navigation -->
+      <rect x="0" y="228" width="682" height="82" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.8"/>
+      <circle cx="42" cy="269" r="24" fill="#0D9488"/>
+      <rect x="34" y="261" width="16" height="16" rx="3" fill="#FFFFFF"/>
+      <rect x="23" y="265" width="9" height="8" rx="1" fill="#5EEAD4"/><rect x="52" y="265" width="9" height="8" rx="1" fill="#5EEAD4"/>
+      <text x="80" y="261" class="sans" font-size="15" font-weight="900" fill="#0F766E">Satellite Comms &amp; GPS Navigation</text>
+      <text x="80" y="281" class="sans" font-size="12.5" fill="#334155">Connects ships, aircraft, bases &amp; UN peacekeeping missions securely worldwide.</text>
+    </g>
+
+    <!-- Fun History Callout -->
+    <g transform="translate(28, 422)">
+      <rect width="682" height="82" rx="14" fill="#0F2A56"/>
+      <rect x="20" y="22" width="112" height="36" rx="10" fill="#F97316"/>
+      <text x="76" y="45" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#FFFFFF">DID YOU KNOW?</text>
+      <text x="152" y="38" class="sans" font-size="13.5" font-weight="800" fill="#FFFFFF">Both GPS and the Internet began in defence research!</text>
+      <text x="152" y="58" class="sans" font-size="12" fill="#BAE6FD">ARPANET (1969) &amp; military navigation satellites later became everyday civilian tools.</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">In factories, <tspan font-weight="700">CAD</tspan> designs products digitally, <tspan font-weight="700">PLCs</tspan></text>
+    <text x="20" y="90" class="sans ep-txt">execute exact timing rules, and robots assemble</text>
+    <text x="20" y="112" class="sans ep-txt">parts nonstop. In defence, sensors and encrypted</text>
+    <text x="20" y="134" class="sans ep-txt">networks give faster, safer decision-making.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Bangladesh's modern electronics plants use robotic</text>
+    <text x="527" y="90" class="sans ep-txt">arms to build refrigerators &amp; TVs uniformly, while</text>
+    <text x="527" y="112" class="sans ep-txt">Bangladesh UN peacekeepers rely on satellite</text>
+    <text x="527" y="134" class="sans ep-txt">links and GPS across remote global missions.</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">CAD designs → PLC directs → Robot builds.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Automation raises precision, speed &amp; safety.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Many everyday techs (Internet, GPS) grew from defence!</text>
+  </g>
+</svg>

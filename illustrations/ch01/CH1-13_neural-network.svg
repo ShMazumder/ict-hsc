@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 33px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16.5px; font-weight: 500; fill: #475569; }
+      .badge-txt { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.5px; }
+      .ref-txt { font-size: 13.5px; font-weight: 600; fill: #475569; }
+      .lyr { font-size: 17px; font-weight: 800; }
+      .sub { font-size: 13px; font-weight: 600; fill: #64748B; }
+      .caption { font-size: 15px; font-weight: 600; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-6%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <rect x="52" y="36" width="106" height="32" rx="16" fill="#2563EB"/>
+  <text x="105" y="57" text-anchor="middle" class="mono badge-txt">CH1-13</text>
+  <rect x="1312" y="36" width="236" height="32" rx="16" fill="#E2E8F0"/>
+  <text x="1430" y="57" text-anchor="middle" class="sans ref-txt">Ch 1 · §1.3.1  (pp. 15–16)</text>
+
+  <text x="52" y="106" class="sans title">Inside a Neural Network (Perceptrons)</text>
+  <text x="52" y="133" class="sans subtitle">Inspired by brain neurons, simple math circles pass signals forward in layers to recognize patterns.</text>
+  <line x1="52" y1="154" x2="1548" y2="154" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Main Stage Card -->
+  <rect x="52" y="182" width="1496" height="476" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Layer Column Titles -->
+  <text x="380" y="230" text-anchor="middle" class="sans lyr" fill="#1D4ED8">Input Layer (3)</text>
+  <text x="380" y="250" text-anchor="middle" class="sans sub">Receives raw numbers / features</text>
+
+  <text x="780" y="230" text-anchor="middle" class="sans lyr" fill="#6D28D9">Hidden Layer (4)</text>
+  <text x="780" y="250" text-anchor="middle" class="sans sub">Adjusts weights during training</text>
+
+  <text x="1180" y="230" text-anchor="middle" class="sans lyr" fill="#047857">Output Layer (2)</text>
+  <text x="1180" y="250" text-anchor="middle" class="sans sub">Final prediction / answer</text>
+
+  <!-- Soft Layer Backgrounds -->
+  <rect x="306" y="268" width="148" height="314" rx="24" fill="#EFF6FF" stroke="#BFDBFE" stroke-dasharray="6 5"/>
+  <rect x="706" y="260" width="148" height="330" rx="24" fill="#F5F3FF" stroke="#DDD6FE" stroke-dasharray="6 5"/>
+  <rect x="1106" y="294" width="148" height="260" rx="24" fill="#ECFDF5" stroke="#A7F3D0" stroke-dasharray="6 5"/>
+
+  <!-- Connection Lines: Input (380, [320,424,528]) -> Hidden (780, [304,384,464,544]) -->
+  <g stroke="#94A3B8" stroke-width="2" opacity="0.58">
+    <line x1="406" y1="320" x2="754" y2="304"/>
+    <line x1="406" y1="320" x2="754" y2="384"/>
+    <line x1="406" y1="320" x2="754" y2="464"/>
+    <line x1="406" y1="320" x2="754" y2="544"/>
+    <line x1="406" y1="424" x2="754" y2="304"/>
+    <line x1="406" y1="424" x2="754" y2="384"/>
+    <line x1="406" y1="424" x2="754" y2="464"/>
+    <line x1="406" y1="424" x2="754" y2="544"/>
+    <line x1="406" y1="528" x2="754" y2="304"/>
+    <line x1="406" y1="528" x2="754" y2="384"/>
+    <line x1="406" y1="528" x2="754" y2="464"/>
+    <line x1="406" y1="528" x2="754" y2="544"/>
+  </g>
+  <!-- Highlighted strong signal path -->
+  <g stroke="#7C3AED" stroke-width="3.6" opacity="0.88">
+    <line x1="406" y1="320" x2="754" y2="384"/>
+    <line x1="406" y1="424" x2="754" y2="384"/>
+    <line x1="806" y1="384" x2="1154" y2="368"/>
+  </g>
+  <!-- Connection Lines: Hidden -> Output (1180, [368,480]) -->
+  <g stroke="#94A3B8" stroke-width="2" opacity="0.62">
+    <line x1="806" y1="304" x2="1154" y2="368"/>
+    <line x1="806" y1="304" x2="1154" y2="480"/>
+    <line x1="806" y1="384" x2="1154" y2="480"/>
+    <line x1="806" y1="464" x2="1154" y2="368"/>
+    <line x1="806" y1="464" x2="1154" y2="480"/>
+    <line x1="806" y1="544" x2="1154" y2="368"/>
+    <line x1="806" y1="544" x2="1154" y2="480"/>
+  </g>
+
+  <!-- Input Example Labels + Arrows -->
+  <g transform="translate(88, 294)">
+    <rect width="174" height="52" rx="12" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="87" y="23" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#1E40AF">Ear Shape</text>
+    <text x="87" y="40" text-anchor="middle" class="mono" font-size="12" fill="#475569">x₁ = 0.90</text>
+    <line x1="178" y1="26" x2="254" y2="26" stroke="#64748B" stroke-width="2.5" marker-end="url(#arr)"/>
+  </g>
+  <g transform="translate(88, 398)">
+    <rect width="174" height="52" rx="12" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="87" y="23" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#1E40AF">Whisker Length</text>
+    <text x="87" y="40" text-anchor="middle" class="mono" font-size="12" fill="#475569">x₂ = 0.85</text>
+    <line x1="178" y1="26" x2="254" y2="26" stroke="#64748B" stroke-width="2.5" marker-end="url(#arr)"/>
+  </g>
+  <g transform="translate(88, 502)">
+    <rect width="174" height="52" rx="12" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="87" y="23" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#1E40AF">Nose Size</text>
+    <text x="87" y="40" text-anchor="middle" class="mono" font-size="12" fill="#475569">x₃ = 0.25</text>
+    <line x1="178" y1="26" x2="254" y2="26" stroke="#64748B" stroke-width="2.5" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- Input Nodes -->
+  <circle cx="380" cy="320" r="28" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/><text x="380" y="326" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">x₁</text>
+  <circle cx="380" cy="424" r="28" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/><text x="380" y="430" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">x₂</text>
+  <circle cx="380" cy="528" r="28" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/><text x="380" y="534" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">x₃</text>
+
+  <!-- Hidden Nodes -->
+  <circle cx="780" cy="304" r="26" fill="#7C3AED" stroke="#FFFFFF" stroke-width="4"/><text x="780" y="310" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#FFFFFF">h₁</text>
+  <circle cx="780" cy="384" r="26" fill="#7C3AED" stroke="#FFFFFF" stroke-width="4"/><text x="780" y="390" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#FFFFFF">h₂</text>
+  <circle cx="780" cy="464" r="26" fill="#7C3AED" stroke="#FFFFFF" stroke-width="4"/><text x="780" y="470" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#FFFFFF">h₃</text>
+  <circle cx="780" cy="544" r="26" fill="#7C3AED" stroke="#FFFFFF" stroke-width="4"/><text x="780" y="550" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#FFFFFF">h₄</text>
+
+  <!-- Output Nodes -->
+  <circle cx="1180" cy="368" r="30" fill="#10B981" stroke="#FFFFFF" stroke-width="4"/><text x="1180" y="374" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">y₁</text>
+  <circle cx="1180" cy="480" r="30" fill="#94A3B8" stroke="#FFFFFF" stroke-width="4"/><text x="1180" y="486" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">y₂</text>
+
+  <!-- Output Labels -->
+  <line x1="1214" y1="368" x2="1282" y2="368" stroke="#10B981" stroke-width="3" marker-end="url(#arr)"/>
+  <g transform="translate(1292, 338)">
+    <rect width="214" height="60" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="107" y="27" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#065F46">✓  "Cat"  (92%)</text>
+    <text x="107" y="46" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#047857">Highest score wins!</text>
+  </g>
+  <line x1="1214" y1="480" x2="1282" y2="480" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#arr)"/>
+  <g transform="translate(1292, 452)">
+    <rect width="214" height="56" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="107" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#475569">"Dog"  (8%)</text>
+    <text x="107" y="44" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#94A3B8">Low confidence</text>
+  </g>
+
+  <!-- Weight note on connector -->
+  <rect x="526" y="348" width="110" height="26" rx="13" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.5"/>
+  <text x="581" y="366" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#6D28D9">Weighted link</text>
+
+  <!-- Deep Learning Bracket -->
+  <path d="M 650 606 L 650 618 L 910 618 L 910 606" fill="none" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="780" y="639" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#6D28D9">Many hidden layers stacked together = Deep Learning</text>
+
+  <!-- 3 Bottom Explainer Pills -->
+  <g transform="translate(52, 682)">
+    <rect width="484" height="100" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="44" cy="50" r="20" fill="#7C3AED"/>
+    <text x="44" y="56" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#FFFFFF">P</text>
+    <text x="80" y="38" class="sans" font-size="16" font-weight="800" fill="#0F172A">What is a Perceptron?</text>
+    <text x="80" y="60" class="sans" font-size="13.5" font-weight="500" fill="#475569">One circle (artificial neuron) — multiplies</text>
+    <text x="80" y="79" class="sans" font-size="13.5" font-weight="500" fill="#475569">inputs by weights and passes a score on.</text>
+  </g>
+  <g transform="translate(558, 682)">
+    <rect width="484" height="100" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="44" cy="50" r="20" fill="#2563EB"/>
+    <text x="44" y="56" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#FFFFFF">⟳</text>
+    <text x="80" y="38" class="sans" font-size="16" font-weight="800" fill="#0F172A">What is "Training"?</text>
+    <text x="80" y="60" class="sans" font-size="13.5" font-weight="500" fill="#475569">Showing thousands of examples while slowly</text>
+    <text x="80" y="79" class="sans" font-size="13.5" font-weight="500" fill="#475569">tuning hidden-layer weights until guesses win.</text>
+  </g>
+  <g transform="translate(1064, 682)">
+    <rect width="484" height="100" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="44" cy="50" r="20" fill="#10B981"/>
+    <text x="44" y="56" text-anchor="middle" class="sans" font-size="15" font-weight="800" fill="#FFFFFF">DL</text>
+    <text x="80" y="38" class="sans" font-size="16" font-weight="800" fill="#0F172A">Why "Deep" Learning?</text>
+    <text x="80" y="60" class="sans" font-size="13.5" font-weight="500" fill="#475569">Adding dozens of hidden layers lets AI learn</text>
+    <text x="80" y="79" class="sans" font-size="13.5" font-weight="500" fill="#475569">tiny lines → shapes → full faces or voices!</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="52" y="806" width="1496" height="60" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="78" y="841" class="sans caption">A neural network passes data through layers of simple math units ("perceptrons") that tune themselves during training.</text>
+  <text x="1522" y="841" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Structure matches Textbook Fig. 1.8 (3–4–2)</text>
+</svg>
