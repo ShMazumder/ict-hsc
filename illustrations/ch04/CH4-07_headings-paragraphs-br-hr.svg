@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-07</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 124–128)</text>
+
+  <g filter="url(#softSh)"><rect x="330" y="20" width="940" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#FFFFFF">Headings (h1–h6), &lt;p&gt;, &lt;br&gt; &amp; &lt;hr&gt;</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">See your HTML code on the left — and the exact browser page it draws on the right!</text>
+
+  <!-- ==================== LEFT: HEADINGS H1-H6 CODE -> OUTPUT ==================== -->
+  <g transform="translate(80, 168)" filter="url(#softSh)">
+    <rect width="730" height="474" rx="26" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="4"/>
+    <rect width="730" height="50" rx="22" fill="#06437A"/><rect y="28" width="730" height="22" fill="#06437A"/>
+    <text x="365" y="33" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">1. Six Heading Levels  (Biggest → Smallest)</text>
+
+    <!-- Code vs Output Rows -->
+    <g transform="translate(30, 74)">
+      <rect x="0" y="0" width="320" height="52" rx="12" fill="#EAF5FE"/><text x="20" y="33" class="mono" font-size="19" font-weight="800" fill="#06437A">&lt;h1&gt;Main Title&lt;/h1&gt;</text>
+      <text x="348" y="36" class="sans" font-size="36" font-weight="900" fill="#0C2340">Main Title</text>
+
+      <rect x="0" y="64" width="320" height="48" rx="12" fill="#EAF5FE"/><text x="20" y="95" class="mono" font-size="18.5" font-weight="800" fill="#06437A">&lt;h2&gt;Section&lt;/h2&gt;</text>
+      <text x="348" y="98" class="sans" font-size="30" font-weight="900" fill="#0C2340">Section</text>
+
+      <rect x="0" y="124" width="320" height="46" rx="12" fill="#EAF5FE"/><text x="20" y="154" class="mono" font-size="18" font-weight="800" fill="#06437A">&lt;h3&gt;Topic&lt;/h3&gt;</text>
+      <text x="348" y="156" class="sans" font-size="25" font-weight="800" fill="#0C2340">Topic</text>
+
+      <rect x="0" y="182" width="320" height="44" rx="12" fill="#EAF5FE"/><text x="20" y="211" class="mono" font-size="18" font-weight="800" fill="#06437A">&lt;h4&gt;Subtopic&lt;/h4&gt;</text>
+      <text x="348" y="212" class="sans" font-size="21" font-weight="800" fill="#0C2340">Subtopic</text>
+
+      <rect x="0" y="238" width="320" height="44" rx="12" fill="#EAF5FE"/><text x="20" y="267" class="mono" font-size="17.5" font-weight="800" fill="#06437A">&lt;h5&gt;Small Note&lt;/h5&gt;</text>
+      <text x="348" y="267" class="sans" font-size="17.5" font-weight="800" fill="#0C2340">Small Note</text>
+
+      <rect x="0" y="294" width="320" height="44" rx="12" fill="#EAF5FE"/><text x="20" y="323" class="mono" font-size="17.5" font-weight="800" fill="#06437A">&lt;h6&gt;Tiny Label&lt;/h6&gt;</text>
+      <text x="348" y="322" class="sans" font-size="14.5" font-weight="800" fill="#0C2340">Tiny Label</text>
+
+      <rect x="0" y="352" width="670" height="36" rx="12" fill="#DFF0C9" stroke="#6EA845" stroke-width="2"/>
+      <text x="335" y="376" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#2E6B24">Use ONLY ONE &lt;h1&gt; per page for your main headline!</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT: PARAGRAPH, <br> & <hr> ==================== -->
+  <g transform="translate(838, 168)" filter="url(#softSh)">
+    <rect width="682" height="474" rx="26" fill="#FFFFFF" stroke="#6EA845" stroke-width="4"/>
+    <rect width="682" height="50" rx="22" fill="#2E6B24"/><rect y="28" width="682" height="22" fill="#2E6B24"/>
+    <text x="341" y="33" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">2. Paragraphs, Line Breaks &amp; Dividers</text>
+
+    <!-- HTML Code Box -->
+    <rect x="30" y="72" width="622" height="160" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2.5"/>
+    <text x="48" y="106" class="mono" font-size="19.5" font-weight="800" fill="#06437A">&lt;p&gt;First paragraph.&lt;/p&gt;</text>
+    <text x="48" y="138" class="mono" font-size="19.5" font-weight="800" fill="#9A3412">&lt;hr&gt;</text>
+    <text x="48" y="170" class="mono" font-size="19.5" font-weight="800" fill="#2E6B24">&lt;p&gt;Line one&lt;br&gt;Line two&lt;/p&gt;</text>
+    <text x="48" y="206" class="mono" font-size="17" font-weight="700" fill="#64748B">&lt;p&gt;Raw   Enter/spaces   collapse!&lt;/p&gt;</text>
+
+    <!-- Browser Preview Box -->
+    <rect x="30" y="254" width="622" height="196" rx="18" fill="#F0FDF4" stroke="#6EA845" stroke-width="3"/>
+    <rect x="442" y="266" width="194" height="28" rx="14" fill="#2E6B24"/>
+    <text x="539" y="285" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#FFFFFF">Browser Output</text>
+
+    <text x="54" y="302" class="sans" font-size="22" font-weight="700" fill="#0C2340">First paragraph.</text>
+    <line x1="54" y1="326" x2="626" y2="326" stroke="#E08C3E" stroke-width="4"/>
+    <text x="560" y="320" class="sans" font-size="13" font-weight="800" fill="#9A3412">&lt;hr&gt; line</text>
+
+    <text x="54" y="362" class="sans" font-size="22" font-weight="700" fill="#0C2340">Line one</text>
+    <text x="200" y="362" class="sans" font-size="14" font-weight="800" fill="#2E6B24">← tight &lt;br&gt; jump!</text>
+    <text x="54" y="388" class="sans" font-size="22" font-weight="700" fill="#0C2340">Line two</text>
+
+    <text x="54" y="428" class="sans" font-size="19" font-weight="600" fill="#475569">Raw Enter/spaces collapse! (only 1 space!)</text>
+  </g>
+
+  <!-- Tip pill -->
+  <rect x="430" y="666" width="740" height="40" rx="20" fill="#FDE3C2" stroke="#E08C3E" stroke-width="2.5"/>
+  <text x="800" y="692" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#9A3412">
+    Quick Tip: Save your file (Ctrl+S), then press F5 in your browser to refresh!
+  </text>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Doesn't Enter Work?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Browsers ignore extra blank spaces and raw Enter keys in</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">HTML code — you must explicitly ask for &lt;p&gt; or &lt;br&gt;!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">&lt;p&gt; = gap · &lt;br&gt; = break · &lt;hr&gt; = line!</text>
+  </g>
+</svg>

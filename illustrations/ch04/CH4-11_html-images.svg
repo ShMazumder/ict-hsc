@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-11</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 134–135)</text>
+
+  <g filter="url(#softSh)"><rect x="310" y="20" width="980" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">Adding Images with &lt;img&gt;</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Point src to your picture, size it in pixels — or wrap it in &lt;a&gt; to make it clickable!</text>
+
+  <!-- ==================== TOP: ANNOTATED IMG + VISUAL RULERS ==================== -->
+  <g transform="translate(80, 170)" filter="url(#softSh)">
+    <rect width="1440" height="232" rx="28" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="4"/>
+    <!-- Code pill -->
+    <rect x="36" y="44" width="960" height="72" rx="18" fill="#FFFFFF" stroke="#06437A" stroke-width="3.5"/>
+    <text x="516" y="89" text-anchor="middle" class="mono" font-size="22" font-weight="900">
+      <tspan fill="#06437A">&lt;img </tspan><tspan fill="#2E6B24">src="pic.jpg"</tspan><tspan fill="#9A3412"> width="300" height="200"</tspan><tspan fill="#5B21B6"> alt="Campus"</tspan><tspan fill="#06437A">&gt;</tspan>
+    </text>
+    <!-- Empty tag note -->
+    <rect x="36" y="138" width="960" height="58" rx="16" fill="#DFF0C9" stroke="#6EA845" stroke-width="2.5"/>
+    <text x="516" y="174" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#2E6B24">
+      Empty tag (no &lt;/img&gt;)  ·  alt = helpful backup text if the photo fails to load!
+    </text>
+
+    <!-- Visual Photo Card with Width/Height Ruler -->
+    <g transform="translate(1062, 24)">
+      <rect width="290" height="162" rx="18" fill="#DFF0C9" stroke="#6EA845" stroke-width="4"/>
+      <circle cx="62" cy="54" r="22" fill="#FFD84D"/>
+      <polygon points="18,144 104,64 166,120 220,70 272,144" fill="#6EA845"/>
+      <!-- Width label -->
+      <line x1="0" y1="184" x2="290" y2="184" stroke="#9A3412" stroke-width="3"/>
+      <rect x="92" y="172" width="106" height="24" rx="12" fill="#FDE3C2" stroke="#E08C3E"/>
+      <text x="145" y="189" text-anchor="middle" class="mono" font-size="13.5" font-weight="900" fill="#9A3412">300 px</text>
+      <!-- Height label -->
+      <line x1="312" y1="0" x2="312" y2="162" stroke="#9A3412" stroke-width="3"/>
+      <text x="322" y="88" class="mono" font-size="14" font-weight="900" fill="#9A3412">200</text>
+      <text x="322" y="106" class="mono" font-size="13" font-weight="900" fill="#9A3412">px</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM LEFT: 3 PATH OPTIONS ==================== -->
+  <g transform="translate(80, 434)" filter="url(#softSh)">
+    <rect width="840" height="260" rx="26" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="4"/>
+    <rect x="26" y="20" width="380" height="40" rx="20" fill="#06437A"/>
+    <text x="216" y="47" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">3 Ways to Write src="?"</text>
+
+    <g transform="translate(26, 78)">
+      <rect width="788" height="48" rx="14" fill="#DFF0C9" stroke="#6EA845" stroke-width="2.5"/>
+      <text x="20" y="31" class="sans" font-size="17" font-weight="900" fill="#2E6B24">1. Same folder:</text>
+      <text x="216" y="31" class="mono" font-size="18.5" font-weight="900" fill="#0C2340">src="image.jpg"</text>
+
+      <rect y="60" width="788" height="48" rx="14" fill="#FDE3C2" stroke="#E08C3E" stroke-width="2.5"/>
+      <text x="20" y="91" class="sans" font-size="17" font-weight="900" fill="#9A3412">2. Local drive:</text>
+      <text x="216" y="91" class="mono" font-size="17.5" font-weight="900" fill="#0C2340">src="D:/My Pictures/image.jpg"</text>
+
+      <rect y="120" width="788" height="48" rx="14" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="20" y="151" class="sans" font-size="17" font-weight="900" fill="#06437A">3. Web URL:</text>
+      <text x="216" y="151" class="mono" font-size="17.5" font-weight="900" fill="#0C2340">src="https://site.com/pic.png"</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM RIGHT: CLICKABLE IMAGE ==================== -->
+  <g transform="translate(956, 434)" filter="url(#softSh)">
+    <rect width="564" height="260" rx="26" fill="#E3DDF6" stroke="#8470BF" stroke-width="4"/>
+    <rect x="26" y="20" width="320" height="40" rx="20" fill="#5B21B6"/>
+    <text x="186" y="47" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Clickable Image Link!</text>
+
+    <rect x="26" y="78" width="512" height="106" rx="18" fill="#FFFFFF"/>
+    <g class="mono" font-size="18.5" font-weight="900">
+      <text x="46" y="112" fill="#5B21B6">&lt;a href="page.html"&gt;</text>
+      <text x="72" y="140" fill="#06437A">&lt;img src="logo.png"&gt;</text>
+      <text x="46" y="168" fill="#5B21B6">&lt;/a&gt;</text>
+    </g>
+    <text x="282" y="224" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#2E1065">
+      Wrap &lt;img&gt; inside &lt;a&gt; → Click picture!
+    </text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Put Files Together?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Keep images in the same folder as your .html file — if you</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">use D:/ paths, the image breaks on everyone else's computer!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Always add alt text for safety!</text>
+  </g>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-08</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 128–129)</text>
+
+  <g filter="url(#softSh)"><rect x="330" y="20" width="940" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">HTML Text Formatting Tags</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">All 9 classic tags side-by-side — including superscript powers and subscript indices!</text>
+
+  <!-- ==================== 3x3 AIRY PASTEL CARDS ==================== -->
+  <g transform="translate(80, 168)" filter="url(#softSh)">
+    <!-- Row 1 -->
+    <!-- <b> -->
+    <rect x="0" y="0" width="460" height="156" rx="24" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+    <rect x="22" y="18" width="106" height="38" rx="19" fill="#06437A"/><text x="75" y="43" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">&lt;b&gt;</text>
+    <text x="146" y="44" class="sans" font-size="22" font-weight="800" fill="#06437A">Bold Text</text>
+    <rect x="22" y="70" width="416" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="42" y="110" class="mono" font-size="17" fill="#475569">&lt;b&gt;Hi&lt;/b&gt;  →</text>
+    <text x="206" y="112" class="sans" font-size="26" font-weight="900" fill="#0C2340">Hi  (Bold)</text>
+
+    <!-- <i> -->
+    <rect x="490" y="0" width="460" height="156" rx="24" fill="#DFF0C9" stroke="#6EA845" stroke-width="3.5"/>
+    <rect x="512" y="18" width="106" height="38" rx="19" fill="#2E6B24"/><text x="565" y="43" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">&lt;i&gt;</text>
+    <text x="636" y="44" class="sans" font-size="22" font-weight="800" fill="#2E6B24">Italic Text</text>
+    <rect x="512" y="70" width="416" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="532" y="110" class="mono" font-size="17" fill="#475569">&lt;i&gt;Hi&lt;/i&gt;  →</text>
+    <text x="696" y="112" class="sans" font-size="26" font-weight="700" font-style="italic" fill="#0C2340">Hi  (Italic)</text>
+
+    <!-- <u> -->
+    <rect x="980" y="0" width="460" height="156" rx="24" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+    <rect x="1002" y="18" width="106" height="38" rx="19" fill="#5B21B6"/><text x="1055" y="43" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">&lt;u&gt;</text>
+    <text x="1126" y="44" class="sans" font-size="22" font-weight="800" fill="#2E1065">Underline</text>
+    <rect x="1002" y="70" width="416" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="1022" y="110" class="mono" font-size="17" fill="#475569">&lt;u&gt;Hi&lt;/u&gt;  →</text>
+    <text x="1186" y="112" class="sans" font-size="26" font-weight="700" text-decoration="underline" fill="#0C2340">Hi (Underlined)</text>
+
+    <!-- Row 2 -->
+    <!-- <strong> -->
+    <rect x="0" y="182" width="460" height="156" rx="24" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3.5"/>
+    <rect x="22" y="200" width="146" height="38" rx="19" fill="#9A3412"/><text x="95" y="225" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">&lt;strong&gt;</text>
+    <text x="186" y="226" class="sans" font-size="21" font-weight="800" fill="#9A3412">Important Bold</text>
+    <rect x="22" y="252" width="416" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="42" y="294" class="sans" font-size="24" font-weight="900" fill="#0C2340">Warning!</text>
+    <text x="200" y="292" class="sans" font-size="15.5" font-weight="600" fill="#475569">(adds meaning too)</text>
+
+    <!-- <em> -->
+    <rect x="490" y="182" width="460" height="156" rx="24" fill="#D1EFEA" stroke="#3D9E93" stroke-width="3.5"/>
+    <rect x="512" y="200" width="110" height="38" rx="19" fill="#0F766E"/><text x="567" y="225" text-anchor="middle" class="mono" font-size="19.5" font-weight="900" fill="#FFFFFF">&lt;em&gt;</text>
+    <text x="640" y="226" class="sans" font-size="21" font-weight="800" fill="#0F766E">Emphasized</text>
+    <rect x="512" y="252" width="416" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="532" y="294" class="sans" font-size="24" font-weight="700" font-style="italic" fill="#0C2340">Really important</text>
+    <text x="748" y="292" class="sans" font-size="15" font-weight="600" fill="#475569">(stressed italic)</text>
+
+    <!-- <big> & <small> -->
+    <rect x="980" y="182" width="460" height="156" rx="24" fill="#FFF4B8" stroke="#D4A017" stroke-width="3.5"/>
+    <rect x="1002" y="200" width="234" height="38" rx="19" fill="#92400E"/><text x="1119" y="225" text-anchor="middle" class="mono" font-size="18" font-weight="900" fill="#FFFFFF">&lt;big&gt; / &lt;small&gt;</text>
+    <text x="1256" y="226" class="sans" font-size="21" font-weight="800" fill="#713F12">Size Tags</text>
+    <rect x="1002" y="252" width="416" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="1032" y="296" class="sans" font-size="31" font-weight="800" fill="#0C2340">Big</text>
+    <text x="1136" y="293" class="sans" font-size="21" font-weight="600" fill="#475569">Normal</text>
+    <text x="1264" y="291" class="sans" font-size="15" font-weight="600" fill="#64748B">Small text</text>
+
+    <!-- Row 3: WIDE HEROES FOR <sup> & <sub> -->
+    <!-- <sup> -->
+    <rect x="0" y="364" width="706" height="164" rx="26" fill="#EAF5FE" stroke="#1565C0" stroke-width="4"/>
+    <rect x="26" y="384" width="146" height="40" rx="20" fill="#06437A"/><text x="99" y="411" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#FFFFFF">&lt;sup&gt;</text>
+    <text x="192" y="412" class="sans" font-size="24" font-weight="900" fill="#06437A">Superscript  (Lifts UP ↑)</text>
+    <rect x="26" y="440" width="654" height="68" rx="18" fill="#FFFFFF"/>
+    <text x="48" y="482" class="mono" font-size="16" fill="#475569">(a+b)&lt;sup&gt;2&lt;/sup&gt;  →</text>
+    <text x="320" y="486" class="sans" font-size="30" font-weight="900" fill="#0C2340">(a + b)² = a² + 2ab + b²</text>
+
+    <!-- <sub> -->
+    <rect x="734" y="364" width="706" height="164" rx="26" fill="#F0FDF4" stroke="#6EA845" stroke-width="4"/>
+    <rect x="760" y="384" width="146" height="40" rx="20" fill="#2E6B24"/><text x="833" y="411" text-anchor="middle" class="mono" font-size="21" font-weight="900" fill="#FFFFFF">&lt;sub&gt;</text>
+    <text x="926" y="412" class="sans" font-size="24" font-weight="900" fill="#2E6B24">Subscript  (Drops DOWN ↓)</text>
+    <rect x="760" y="440" width="654" height="68" rx="18" fill="#FFFFFF"/>
+    <text x="782" y="482" class="mono" font-size="16" fill="#475569">H&lt;sub&gt;2&lt;/sub&gt;O  ·  f&lt;sub&gt;n&lt;/sub&gt;  →</text>
+    <text x="1084" y="486" class="sans" font-size="30" font-weight="900" fill="#0C2340">H₂O  ·  fₙ = fₙ₋₁ + fₙ₋₂</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">How Do You Remember?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Use &lt;sup&gt; for math powers (x²) — "super" floats up!</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Use &lt;sub&gt; for formulas (H₂O) — "submarine" dives down!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">SUP = Up ↑  ·  SUB = Down ↓</text>
+  </g>
+</svg>

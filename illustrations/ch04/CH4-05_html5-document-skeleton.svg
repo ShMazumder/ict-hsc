@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#06437A" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrLav" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8470BF"/>
+    </marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6EA845"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-05</text>
+  <rect x="1372" y="28" width="184" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1464" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 122–123)</text>
+
+  <g filter="url(#softSh)"><rect x="370" y="20" width="860" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">HTML5 Document Skeleton</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Every web page uses this 5-part blueprint: backstage &lt;head&gt; and visible &lt;body&gt;!</text>
+
+  <!-- ==================== LEFT: NESTED CODE BLUEPRINT ==================== -->
+  <g transform="translate(80, 174)" filter="url(#softSh)">
+    <rect width="740" height="516" rx="26" fill="#F8FAFC" stroke="#06437A" stroke-width="4"/>
+    <rect width="740" height="48" rx="22" fill="#06437A"/><rect y="28" width="740" height="20" fill="#06437A"/>
+    <text x="32" y="32" class="mono" font-size="18" font-weight="800" fill="#BAE6FD">index.html</text>
+
+    <!-- Line 1: DOCTYPE -->
+    <rect x="28" y="68" width="684" height="46" rx="12" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="2.5"/>
+    <text x="48" y="99" class="mono" font-size="24" font-weight="900" fill="#06437A">&lt;!DOCTYPE html&gt;</text>
+    <text x="692" y="98" text-anchor="end" class="sans" font-size="15.5" font-weight="700" fill="#06437A">HTML5 rule</text>
+
+    <!-- <html> wrapper -->
+    <text x="48" y="148" class="mono" font-size="24" font-weight="900" fill="#0C2340">&lt;html&gt;</text>
+
+    <!-- <head> box -->
+    <rect x="64" y="162" width="636" height="148" rx="18" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+    <text x="86" y="196" class="mono" font-size="23" font-weight="900" fill="#2E1065">&lt;head&gt;</text>
+    <text x="122" y="232" class="mono" font-size="21.5" font-weight="800" fill="#4C1D95">&lt;meta charset="utf-8"&gt;</text>
+    <text x="122" y="266" class="mono" font-size="21.5" font-weight="800" fill="#4C1D95">&lt;title&gt;My First Page&lt;/title&gt;</text>
+    <text x="86" y="298" class="mono" font-size="23" font-weight="900" fill="#2E1065">&lt;/head&gt;</text>
+
+    <!-- <body> box -->
+    <rect x="64" y="326" width="636" height="132" rx="18" fill="#DFF0C9" stroke="#6EA845" stroke-width="3.5"/>
+    <text x="86" y="360" class="mono" font-size="23" font-weight="900" fill="#2E6B24">&lt;body&gt;</text>
+    <text x="122" y="398" class="mono" font-size="22" font-weight="800" fill="#14532D">&lt;h1&gt;Hello, World!&lt;/h1&gt;</text>
+    <text x="122" y="428" class="mono" font-size="20" font-weight="700" fill="#166534">&lt;p&gt;Welcome to my site.&lt;/p&gt;</text>
+    <text x="86" y="450" class="mono" font-size="23" font-weight="900" fill="#2E6B24">&lt;/body&gt;</text>
+
+    <text x="48" y="496" class="mono" font-size="24" font-weight="900" fill="#0C2340">&lt;/html&gt;</text>
+  </g>
+
+  <!-- Connecting arrows to Browser -->
+  <path d="M 786,396 C 860,396 860,260 936,260" fill="none" stroke="#8470BF" stroke-width="6" stroke-linecap="round" marker-end="url(#arrLav)"/>
+  <path d="M 786,574 C 860,574 860,468 936,468" fill="none" stroke="#6EA845" stroke-width="6" stroke-linecap="round" marker-end="url(#arrGrn)"/>
+
+  <!-- ==================== RIGHT: BROWSER RESULT ==================== -->
+  <g transform="translate(946, 206)" filter="url(#softSh)">
+    <rect width="574" height="420" rx="24" fill="#FFFFFF" stroke="#06437A" stroke-width="5"/>
+    <!-- Tab Bar (HEAD!) -->
+    <path d="M0,24 Q0,0 24,0 L550,0 Q574,0 574,24 L574,78 L0,78 Z" fill="#E3DDF6"/>
+    <rect x="28" y="18" width="276" height="60" rx="14" fill="#FFFFFF" stroke="#8470BF" stroke-width="3.5"/>
+    <text x="166" y="55" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#2E1065">My First Page</text>
+    <rect x="330" y="28" width="218" height="34" rx="17" fill="#8470BF"/>
+    <text x="439" y="51" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" fill="#FFFFFF">&lt;head&gt; → Tab Title</text>
+
+    <!-- Visible Canvas (BODY!) -->
+    <rect x="24" y="102" width="526" height="292" rx="18" fill="#DFF0C9" fill-opacity="0.45" stroke="#6EA845" stroke-width="3.5" stroke-dasharray="10 6"/>
+    <rect x="278" y="118" width="254" height="34" rx="17" fill="#2E6B24"/>
+    <text x="405" y="141" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" fill="#FFFFFF">&lt;body&gt; → Visible Page</text>
+
+    <text x="58" y="220" class="sans" font-size="46" font-weight="900" fill="#0C2340">Hello, World!</text>
+    <text x="58" y="276" class="sans" font-size="26" font-weight="600" fill="#1E293B">Welcome to my site.</text>
+    <rect x="58" y="314" width="210" height="44" rx="22" fill="#06437A"/>
+    <text x="163" y="343" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#FFFFFF">User sees THIS!</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Head vs. Body?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Put hidden settings and the tab title inside &lt;head&gt;.</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Put every heading, photo, link &amp; table inside &lt;body&gt;!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">&lt;head&gt; = info. &lt;body&gt; = display!</text>
+  </g>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-15</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 140–142)</text>
+
+  <g filter="url(#softSh)"><rect x="310" y="20" width="980" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">&lt;div&gt; vs. &lt;span&gt; &amp; CSS Box Model</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Big section blocks (&lt;div&gt;), inline word styling (&lt;span&gt;) &amp; spacing layers!</text>
+
+  <!-- ==================== TOP: <div> vs <span> ==================== -->
+  <g transform="translate(80, 170)" filter="url(#softSh)">
+    <!-- <div> -->
+    <rect width="690" height="170" rx="26" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="4"/>
+    <rect x="26" y="18" width="260" height="38" rx="19" fill="#06437A"/>
+    <text x="156" y="43" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">&lt;div&gt;  (Block)</text>
+    <text x="306" y="44" class="sans" font-size="19" font-weight="800" fill="#06437A">Takes full row width!</text>
+    <rect x="26" y="70" width="638" height="36" rx="10" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+    <text x="345" y="94" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#0C2340">Section Box 1 (starts on its own new line)</text>
+    <rect x="26" y="114" width="638" height="36" rx="10" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+    <text x="345" y="138" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#0C2340">Section Box 2 (stacks below)</text>
+
+    <!-- <span> -->
+    <g transform="translate(750, 0)">
+      <rect width="690" height="170" rx="26" fill="#FDE3C2" stroke="#E08C3E" stroke-width="4"/>
+      <rect x="26" y="18" width="276" height="38" rx="19" fill="#9A3412"/>
+      <text x="164" y="43" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">&lt;span&gt;  (Inline)</text>
+      <text x="320" y="44" class="sans" font-size="19" font-weight="800" fill="#9A3412">Stays inside the sentence!</text>
+      <rect x="26" y="78" width="638" height="66" rx="14" fill="#FFFFFF" stroke="#E08C3E" stroke-width="2.5"/>
+      <text x="345" y="119" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">
+        This is black text. But <tspan fill="#DC2626" font-weight="900">this is red</tspan>.
+      </text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM LEFT: 3 PASTEL BOXES (Textbook p. 141) ==================== -->
+  <g transform="translate(80, 372)" filter="url(#softSh)">
+    <rect width="690" height="320" rx="26" fill="#FFFFFF" stroke="#6EA845" stroke-width="4"/>
+    <text x="345" y="44" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#2E6B24">3 Styled &lt;div&gt; Boxes  (Textbook p. 141)</text>
+
+    <g transform="translate(36, 72)" text-anchor="middle">
+      <rect x="0" y="0" width="188" height="122" rx="18" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+      <text x="94" y="68" class="sans" font-size="20" font-weight="800" fill="#06437A">Hello There!</text>
+
+      <rect x="215" y="0" width="188" height="122" rx="18" fill="#DFF0C9" stroke="#6EA845" stroke-width="3.5"/>
+      <text x="309" y="68" class="sans" font-size="20" font-weight="800" fill="#2E6B24">How are you!</text>
+
+      <rect x="430" y="0" width="188" height="122" rx="18" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+      <text x="524" y="62" class="sans" font-size="18.5" font-weight="800" fill="#2E1065">Nice to</text>
+      <text x="524" y="86" class="sans" font-size="18.5" font-weight="800" fill="#2E1065">meet you!</text>
+    </g>
+
+    <!-- Valid CSS Property Pills -->
+    <rect x="30" y="218" width="630" height="78" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2.5"/>
+    <text x="345" y="248" text-anchor="middle" class="mono" font-size="15.5" font-weight="900" fill="#06437A">
+      width · height · color · background-color
+    </text>
+    <text x="345" y="276" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#475569">
+      font-family · font-size · border · text-align   <tspan class="sans" font-size="13" fill="#2E6B24">(US spelling!)</tspan>
+    </text>
+  </g>
+
+  <!-- ==================== BOTTOM RIGHT: CSS BOX MODEL ==================== -->
+  <g transform="translate(830, 372)" filter="url(#softSh)">
+    <rect width="690" height="320" rx="26" fill="#FFFFFF" stroke="#8470BF" stroke-width="4"/>
+    <text x="345" y="42" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#2E1065">CSS Box Anatomy  (Outside → Inside)</text>
+
+    <!-- Concentric Margin -> Border -> Padding -> Content -->
+    <g transform="translate(105, 62)" text-anchor="middle">
+      <!-- Margin -->
+      <rect x="0" y="0" width="480" height="232" rx="24" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3.5" stroke-dasharray="10 6"/>
+      <text x="240" y="26" class="mono" font-size="16" font-weight="900" fill="#9A3412">margin (outside gap)</text>
+
+      <!-- Border -->
+      <rect x="44" y="40" width="392" height="162" rx="20" fill="#06437A"/>
+      <text x="240" y="64" class="mono" font-size="15.5" font-weight="900" fill="#FFD84D">border (frame)</text>
+
+      <!-- Padding -->
+      <rect x="78" y="76" width="324" height="104" rx="16" fill="#DFF0C9"/>
+      <text x="240" y="99" class="mono" font-size="15" font-weight="900" fill="#2E6B24">padding (cushion)</text>
+
+      <!-- Content -->
+      <rect x="116" y="110" width="248" height="50" rx="12" fill="#D8EEFD" stroke="#1565C0" stroke-width="3"/>
+      <text x="240" y="143" class="sans" font-size="21" font-weight="900" fill="#06437A">CONTENT</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Margin vs. Padding?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Padding pushes space INSIDE the border (like bubble wrap).</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Margin pushes space OUTSIDE the border between boxes!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21" font-weight="700" fill="#111827">color (not colour!) in CSS!</text>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-14</text>
+  <rect x="1372" y="28" width="184" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1464" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (p. 139)</text>
+
+  <g filter="url(#softSh)"><rect x="290" y="20" width="1020" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">Bangla Text (UTF-8) &amp; Comments</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Tell the browser to read Bangla cleanly — and leave invisible notes for humans!</text>
+
+  <!-- ==================== SPLIT: WITHOUT vs WITH UTF-8 ==================== -->
+  <!-- WITHOUT -->
+  <g transform="translate(80, 180)" filter="url(#softSh)">
+    <rect width="684" height="328" rx="28" fill="#FEF2F2" stroke="#DC2626" stroke-width="4.5"/>
+    <rect x="150" y="-24" width="384" height="48" rx="24" fill="#DC2626"/>
+    <text x="342" y="8" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#FFFFFF">✗  WITHOUT charset="utf-8"</text>
+
+    <rect x="44" y="54" width="596" height="62" rx="16" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2.5"/>
+    <text x="342" y="92" text-anchor="middle" class="mono" font-size="18.5" font-weight="800" fill="#64748B">&lt;head&gt;  (missing meta tag!)  &lt;/head&gt;</text>
+
+    <!-- Garbled Browser Output -->
+    <rect x="44" y="140" width="596" height="122" rx="18" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+    <text x="342" y="210" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#991B1B">à¦à¦‡à¦šà¦Ÿà¦¿à¦à¦®à¦à¦² ...</text>
+
+    <text x="342" y="298" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#991B1B">Broken garbled symbols (mojibake)!</text>
+  </g>
+
+  <!-- WITH UTF-8 -->
+  <g transform="translate(836, 180)" filter="url(#softSh)">
+    <rect width="684" height="328" rx="28" fill="#F0FDF4" stroke="#6EA845" stroke-width="4.5"/>
+    <rect x="150" y="-24" width="384" height="48" rx="24" fill="#2E6B24"/>
+    <text x="342" y="8" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#FFFFFF">✓  WITH charset="utf-8"</text>
+
+    <rect x="44" y="54" width="596" height="62" rx="16" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/>
+    <text x="342" y="92" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#06437A">&lt;meta charset="utf-8"&gt;</text>
+
+    <!-- Crisp Bangla Output -->
+    <rect x="44" y="140" width="596" height="122" rx="18" fill="#FFFFFF" stroke="#6EA845" stroke-width="3"/>
+    <text x="342" y="212" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="#0C2340">এইচটিএমএল একটি মার্কআপ ভাষা।</text>
+
+    <text x="342" y="298" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#2E6B24">Crisp, accurate Bangla on every device!</text>
+  </g>
+
+  <!-- ==================== LOWER STRIP: lang="" & COMMENTS ==================== -->
+  <g transform="translate(80, 540)" filter="url(#softSh)">
+    <rect width="740" height="156" rx="26" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3.5"/>
+    <rect x="28" y="18" width="290" height="36" rx="18" fill="#06437A"/>
+    <text x="173" y="42" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#FFFFFF">Language Attribute</text>
+    <text x="28" y="90" class="mono" font-size="21" font-weight="900" fill="#0C2340">&lt;html lang="bn"&gt;  <tspan class="sans" font-size="18" font-weight="700" fill="#06437A">→ Bangla</tspan></text>
+    <text x="28" y="128" class="mono" font-size="18" font-weight="800" fill="#475569">lang="en-US" (US)   ·   lang="en-UK" (UK)</text>
+
+    <g transform="translate(772, 0)">
+      <rect width="668" height="156" rx="26" fill="#E3DDF6" stroke="#8470BF" stroke-width="3.5"/>
+      <rect x="28" y="18" width="290" height="36" rx="18" fill="#5B21B6"/>
+      <text x="173" y="42" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#FFFFFF">HTML Comments</text>
+      <rect x="28" y="68" width="612" height="44" rx="12" fill="#FFFFFF"/>
+      <text x="334" y="96" text-anchor="middle" class="mono" font-size="19" font-weight="800" fill="#64748B">&lt;!-- Developer note: header starts here --&gt;</text>
+      <text x="334" y="136" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#2E1065">Completely INVISIBLE on the rendered web page!</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">What Is UTF-8?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">UTF-8 is the universal Unicode translator — covering</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">English, Bangla, Arabic, Chinese &amp; emojis in one file!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Always put charset="utf-8" in &lt;head&gt;!</text>
+  </g>
+</svg>

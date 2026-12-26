@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#06437A" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565C0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-16</text>
+  <rect x="1328" y="28" width="228" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1442" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.3–4.4 (pp. 143–145)</text>
+
+  <g filter="url(#softSh)"><rect x="290" y="20" width="1020" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">Designing &amp; Publishing a Website</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Four simple steps from a paper sketch to a live website anyone can visit!</text>
+
+  <!-- ==================== 4 BIG AIRY STEPS ==================== -->
+  <!-- Connectors -->
+  <g stroke="#1565C0" stroke-width="7" stroke-linecap="round" marker-end="url(#arrB)">
+    <line x1="398" y1="406" x2="432" y2="406"/>
+    <line x1="772" y1="406" x2="806" y2="406"/>
+    <line x1="1146" y1="406" x2="1180" y2="406"/>
+  </g>
+
+  <!-- Step 1: Wireframe -->
+  <g transform="translate(62, 186)" filter="url(#softSh)">
+    <rect width="330" height="440" rx="28" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="4.5"/>
+    <rect x="75" y="-22" width="180" height="44" rx="22" fill="#06437A"/>
+    <text x="165" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">STEP 1: PLAN</text>
+    <!-- Mini Wireframe Sketch -->
+    <rect x="44" y="54" width="242" height="174" rx="14" fill="#FFFFFF" stroke="#06437A" stroke-width="3.5"/>
+    <rect x="58" y="68" width="214" height="24" rx="6" fill="#06437A" opacity="0.18"/>
+    <rect x="58" y="102" width="136" height="80" rx="8" fill="#3B8ED0" opacity="0.25"/>
+    <rect x="204" y="102" width="68" height="80" rx="8" fill="#E08C3E" opacity="0.35"/>
+    <rect x="58" y="192" width="214" height="20" rx="6" fill="#CBD5E1"/>
+    <text x="165" y="274" text-anchor="middle" class="sans" font-size="25" font-weight="900" fill="#06437A">Wireframe</text>
+    <text x="165" y="310" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">Sketch logo, menu,</text>
+    <text x="165" y="338" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">main area, login</text>
+    <text x="165" y="366" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">&amp; footer layout!</text>
+  </g>
+
+  <!-- Step 2: Build & Test -->
+  <g transform="translate(436, 186)" filter="url(#softSh)">
+    <rect width="330" height="440" rx="28" fill="#DFF0C9" stroke="#6EA845" stroke-width="4.5"/>
+    <rect x="75" y="-22" width="180" height="44" rx="22" fill="#2E6B24"/>
+    <text x="165" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">STEP 2: BUILD</text>
+    <!-- Code Icon -->
+    <circle cx="165" cy="141" r="76" fill="#FFFFFF" stroke="#6EA845" stroke-width="4"/>
+    <text x="165" y="156" text-anchor="middle" class="mono" font-size="52" font-weight="900" fill="#2E6B24">&lt;/&gt;</text>
+    <text x="165" y="274" text-anchor="middle" class="sans" font-size="25" font-weight="900" fill="#2E6B24">Code &amp; Debug</text>
+    <text x="165" y="310" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#14532D">Front-End: HTML/CSS</text>
+    <text x="165" y="338" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#14532D">Back-End: Logic / DB</text>
+    <text x="165" y="370" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#06437A">(= Full-Stack!)</text>
+  </g>
+
+  <!-- Step 3: Web Hosting -->
+  <g transform="translate(810, 186)" filter="url(#softSh)">
+    <rect width="330" height="440" rx="28" fill="#FDE3C2" stroke="#E08C3E" stroke-width="4.5"/>
+    <rect x="75" y="-22" width="180" height="44" rx="22" fill="#9A3412"/>
+    <text x="165" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">STEP 3: HOST</text>
+    <!-- Server rack -->
+    <rect x="96" y="64" width="138" height="154" rx="18" fill="#06437A" stroke="#0C2340" stroke-width="3.5"/>
+    <rect x="112" y="82" width="106" height="30" rx="6" fill="#0B5CA8"/>
+    <circle cx="128" cy="97" r="4.5" fill="#4ADE80"/>
+    <rect x="112" y="124" width="106" height="30" rx="6" fill="#0B5CA8"/>
+    <circle cx="128" cy="139" r="4.5" fill="#4ADE80"/>
+    <rect x="112" y="166" width="106" height="30" rx="6" fill="#0B5CA8"/>
+    <circle cx="128" cy="181" r="4.5" fill="#FBBF24"/>
+    <text x="165" y="274" text-anchor="middle" class="sans" font-size="25" font-weight="900" fill="#9A3412">Web Hosting</text>
+    <text x="165" y="310" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">Upload files to a</text>
+    <text x="165" y="338" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">24/7 server with a</text>
+    <text x="165" y="366" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#9A3412">Public IP Address</text>
+  </g>
+
+  <!-- Step 4: Domain Name -->
+  <g transform="translate(1184, 186)" filter="url(#softSh)">
+    <rect width="354" height="440" rx="28" fill="#E3DDF6" stroke="#8470BF" stroke-width="4.5"/>
+    <rect x="87" y="-22" width="180" height="44" rx="22" fill="#5B21B6"/>
+    <text x="177" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">STEP 4: GO LIVE</text>
+    <!-- Globe + friendly URL -->
+    <circle cx="177" cy="126" r="54" fill="#FFFFFF" stroke="#8470BF" stroke-width="4"/>
+    <ellipse cx="177" cy="126" rx="22" ry="54" fill="none" stroke="#8470BF" stroke-width="2.5"/>
+    <line x1="123" y1="126" x2="231" y2="126" stroke="#8470BF" stroke-width="2.5"/>
+    <rect x="34" y="196" width="286" height="38" rx="19" fill="#06437A"/>
+    <text x="177" y="222" text-anchor="middle" class="mono" font-size="16" font-weight="900" fill="#FFFFFF">bangladesh.gov.bd</text>
+    <text x="177" y="274" text-anchor="middle" class="sans" font-size="25" font-weight="900" fill="#2E1065">Domain Name</text>
+    <text x="177" y="310" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">Friendly web address</text>
+    <text x="177" y="338" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">pointing straight to</text>
+    <text x="177" y="366" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#1E293B">your hosting server!</text>
+  </g>
+
+  <!-- Chapter Complete Banner -->
+  <rect x="460" y="654" width="680" height="44" rx="22" fill="#DFF0C9" stroke="#6EA845" stroke-width="3"/>
+  <text x="800" y="683" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#2E6B24">
+    ★ Chapter 4 Complete!  You can now read, build &amp; launch a website!
+  </text>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Domain vs. Hosting?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Web hosting is the house that stores your website files.</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Your domain name is the easy street address visitors type!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Plan → Code → Host → Domain!</text>
+  </g>
+</svg>

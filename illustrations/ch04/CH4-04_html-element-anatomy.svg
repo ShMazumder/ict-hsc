@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-04</text>
+  <rect x="1372" y="28" width="184" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1464" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 121–123)</text>
+
+  <g filter="url(#softSh)"><rect x="330" y="20" width="940" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">Anatomy of an HTML Element</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Break one line of HTML into simple pieces — tags, attributes, content &amp; empty tags!</text>
+
+  <!-- ==================== BIG CENTERED HTML SPOTLIGHT ==================== -->
+  <!-- Full element bracket above -->
+  <path d="M126,236 L126,216 L1474,216 L1474,236" fill="none" stroke="#06437A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="610" y="182" width="380" height="44" rx="22" fill="#06437A"/>
+  <text x="800" y="211" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">ONE COMPLETE HTML ELEMENT</text>
+
+  <!-- Color-coded code block strip -->
+  <g transform="translate(106, 258)" filter="url(#softSh)">
+    <rect width="1388" height="122" rx="26" fill="#F8FAFC" stroke="#06437A" stroke-width="4"/>
+
+    <!-- Opening Tag highlight -->
+    <rect x="26" y="22" width="844" height="78" rx="16" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <!-- Attribute Name highlight -->
+    <rect x="134" y="34" width="136" height="54" rx="10" fill="#FDE3C2" stroke="#E08C3E" stroke-width="2.5"/>
+    <!-- Attribute Value highlight -->
+    <rect x="294" y="34" width="530" height="54" rx="10" fill="#DFF0C9" stroke="#6EA845" stroke-width="2.5"/>
+    <!-- Content highlight -->
+    <rect x="892" y="22" width="286" height="78" rx="16" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <!-- Closing Tag highlight -->
+    <rect x="1200" y="22" width="162" height="78" rx="16" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+
+    <text x="78" y="75" text-anchor="middle" class="mono" font-size="40" font-weight="900" fill="#06437A">&lt;a</text>
+    <text x="202" y="74" text-anchor="middle" class="mono" font-size="36" font-weight="900" fill="#9A3412">href</text>
+    <text x="281" y="74" text-anchor="middle" class="mono" font-size="36" font-weight="900" fill="#0C2340">=</text>
+    <text x="559" y="73" text-anchor="middle" class="mono" font-size="32" font-weight="900" fill="#2E6B24">"https://example.com"</text>
+    <text x="846" y="75" text-anchor="middle" class="mono" font-size="40" font-weight="900" fill="#06437A">&gt;</text>
+
+    <text x="1035" y="74" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#2E1065">Click me!</text>
+
+    <text x="1281" y="75" text-anchor="middle" class="mono" font-size="40" font-weight="900" fill="#991B1B">&lt;/a&gt;</text>
+  </g>
+
+  <!-- Vertical leader lines & Pastel Callout Pills -->
+  <g stroke-width="4" stroke-linecap="round">
+    <line x1="184" y1="384" x2="184" y2="432" stroke="#3B8ED0"/>
+    <line x1="312" y1="384" x2="386" y2="432" stroke="#E08C3E"/>
+    <line x1="665" y1="384" x2="665" y2="432" stroke="#6EA845"/>
+    <line x1="1141" y1="384" x2="1100" y2="432" stroke="#8470BF"/>
+    <line x1="1387" y1="384" x2="1387" y2="432" stroke="#DC2626"/>
+  </g>
+  <g text-anchor="middle">
+    <rect x="64" y="432" width="240" height="72" rx="20" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <text x="184" y="463" class="sans" font-size="20" font-weight="800" fill="#06437A">Opening Tag</text>
+    <text x="184" y="489" class="sans" font-size="15.5" font-weight="600" fill="#1E293B">Starts the link</text>
+
+    <rect x="322" y="432" width="228" height="72" rx="20" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3"/>
+    <text x="436" y="463" class="sans" font-size="20" font-weight="800" fill="#9A3412">Attribute Name</text>
+    <text x="436" y="489" class="sans" font-size="15.5" font-weight="600" fill="#1E293B">Extra setting</text>
+
+    <rect x="568" y="432" width="268" height="72" rx="20" fill="#DFF0C9" stroke="#6EA845" stroke-width="3"/>
+    <text x="702" y="463" class="sans" font-size="20" font-weight="800" fill="#2E6B24">Attribute Value</text>
+    <text x="702" y="489" class="sans" font-size="15.5" font-weight="600" fill="#1E293B">Always inside quotes " "</text>
+
+    <rect x="970" y="432" width="244" height="72" rx="20" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <text x="1092" y="463" class="sans" font-size="20" font-weight="800" fill="#2E1065">Content</text>
+    <text x="1092" y="489" class="sans" font-size="15.5" font-weight="600" fill="#1E293B">What users see</text>
+
+    <rect x="1256" y="432" width="262" height="72" rx="20" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+    <text x="1387" y="463" class="sans" font-size="20" font-weight="800" fill="#991B1B">Closing Tag</text>
+    <text x="1387" y="489" class="sans" font-size="15.5" font-weight="600" fill="#1E293B">Has a slash ( / )</text>
+  </g>
+
+  <!-- ==================== EMPTY ELEMENTS STRIP ==================== -->
+  <g transform="translate(64, 540)" filter="url(#softSh)">
+    <rect width="1472" height="156" rx="26" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="3.5"/>
+    <rect x="28" y="16" width="520" height="38" rx="19" fill="#06437A"/>
+    <text x="288" y="42" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#FFFFFF">Empty Elements  (NO closing tag!)</text>
+    <rect x="1194" y="16" width="250" height="38" rx="19" fill="#DFF0C9" stroke="#6EA845" stroke-width="2.5"/>
+    <text x="1319" y="41" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#2E6B24">Save as: mypage.html</text>
+
+    <g transform="translate(28, 70)" text-anchor="middle">
+      <rect x="0" y="0" width="268" height="66" rx="16" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="134" y="30" class="mono" font-size="22" font-weight="900" fill="#06437A">&lt;br&gt;</text>
+      <text x="134" y="54" class="sans" font-size="15" font-weight="600" fill="#475569">Line break</text>
+
+      <rect x="292" y="0" width="268" height="66" rx="16" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="426" y="30" class="mono" font-size="22" font-weight="900" fill="#06437A">&lt;hr&gt;</text>
+      <text x="426" y="54" class="sans" font-size="15" font-weight="600" fill="#475569">Horizontal line</text>
+
+      <rect x="584" y="0" width="386" height="66" rx="16" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="777" y="30" class="mono" font-size="21" font-weight="900" fill="#06437A">&lt;img src="pic.jpg"&gt;</text>
+      <text x="777" y="54" class="sans" font-size="15" font-weight="600" fill="#475569">Inserts an image</text>
+
+      <rect x="994" y="0" width="422" height="66" rx="16" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2.5"/>
+      <text x="1205" y="30" class="mono" font-size="20" font-weight="900" fill="#06437A">&lt;meta charset="utf-8"&gt;</text>
+      <text x="1205" y="54" class="sans" font-size="15" font-weight="600" fill="#475569">Page settings (Bangla ready!)</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">How Do Tags Work?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Tags act like invisible labels wrapped in angle brackets &lt; &gt;.</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">They tell the browser what each piece of text or media is!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">Open tag + Content + Close tag!</text>
+  </g>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH4-12</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 4 · §4.2 (pp. 135–137)</text>
+
+  <g filter="url(#softSh)"><rect x="330" y="20" width="940" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="71" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="#FFFFFF">HTML Table Structure</text>
+  <text x="800" y="130" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Color-coded guide: every table tag maps straight to its row or cell!</text>
+
+  <!-- ==================== LEFT: COLOR-CODED CODE ==================== -->
+  <g transform="translate(80, 170)" filter="url(#softSh)">
+    <rect width="660" height="524" rx="26" fill="#F8FAFC" stroke="#06437A" stroke-width="4"/>
+    <rect width="660" height="48" rx="22" fill="#06437A"/><rect y="28" width="660" height="20" fill="#06437A"/>
+    <text x="32" y="32" class="mono" font-size="18" font-weight="800" fill="#BAE6FD">gpa-table.html</text>
+
+    <g class="mono" font-size="17" font-weight="800">
+      <text x="28" y="84" fill="#0C2340">&lt;table border="1" cellspacing="0"&gt;</text>
+      <rect x="44" y="96" width="588" height="32" rx="8" fill="#E3DDF6"/>
+      <text x="56" y="118" fill="#2E1065">&lt;caption&gt;HSC Result&lt;/caption&gt;</text>
+
+      <rect x="44" y="138" width="588" height="92" rx="10" fill="#D8EEFD"/>
+      <text x="56" y="164" fill="#06437A">&lt;thead&gt;</text>
+      <text x="76" y="190" fill="#06437A">&lt;tr&gt;&lt;th&gt;Subject&lt;/th&gt;&lt;th&gt;GPA&lt;/th&gt;&lt;/tr&gt;</text>
+      <text x="56" y="216" fill="#06437A">&lt;/thead&gt;</text>
+
+      <rect x="44" y="240" width="588" height="122" rx="10" fill="#DFF0C9"/>
+      <text x="56" y="266" fill="#2E6B24">&lt;tbody&gt;</text>
+      <text x="76" y="294" fill="#14532D">&lt;tr&gt;&lt;td&gt;ICT&lt;/td&gt;&lt;td&gt;5.00&lt;/td&gt;&lt;/tr&gt;</text>
+      <text x="76" y="322" fill="#14532D">&lt;tr&gt;&lt;td&gt;Physics&lt;/td&gt;&lt;td&gt;5.00&lt;/td&gt;&lt;/tr&gt;</text>
+      <text x="56" y="350" fill="#2E6B24">&lt;/tbody&gt;</text>
+
+      <rect x="44" y="372" width="588" height="92" rx="10" fill="#FDE3C2"/>
+      <text x="56" y="398" fill="#9A3412">&lt;tfoot&gt;</text>
+      <text x="76" y="424" fill="#9A3412">&lt;tr&gt;&lt;td&gt;CGPA&lt;/td&gt;&lt;td&gt;5.00&lt;/td&gt;&lt;/tr&gt;</text>
+      <text x="56" y="450" fill="#9A3412">&lt;/tfoot&gt;</text>
+
+      <text x="28" y="496" fill="#0C2340">&lt;/table&gt;</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT: MATCHING COLORED TABLE ==================== -->
+  <g transform="translate(800, 170)" filter="url(#softSh)">
+    <rect width="720" height="524" rx="26" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="4"/>
+    <text x="360" y="46" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#06437A">What the Browser Draws</text>
+
+    <!-- Table caption -->
+    <rect x="170" y="70" width="380" height="44" rx="14" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <text x="360" y="99" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#2E1065">HSC Result</text>
+    <text x="572" y="99" class="mono" font-size="14" font-weight="900" fill="#5B21B6">&lt;caption&gt;</text>
+
+    <!-- Visual Table Grid -->
+    <g transform="translate(64, 134)">
+      <!-- thead row -->
+      <rect x="0" y="0" width="260" height="68" fill="#D8EEFD" stroke="#06437A" stroke-width="3.5"/>
+      <rect x="260" y="0" width="220" height="68" fill="#D8EEFD" stroke="#06437A" stroke-width="3.5"/>
+      <text x="130" y="43" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#06437A">Subject</text>
+      <text x="370" y="43" text-anchor="middle" class="sans" font-size="24" font-weight="900" fill="#06437A">GPA</text>
+      <text x="498" y="40" class="mono" font-size="14.5" font-weight="900" fill="#06437A">&lt;thead&gt; / &lt;th&gt;</text>
+
+      <!-- tbody row 1 -->
+      <rect x="0" y="68" width="260" height="68" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3.5"/>
+      <rect x="260" y="68" width="220" height="68" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3.5"/>
+      <text x="130" y="111" text-anchor="middle" class="sans" font-size="23" font-weight="700" fill="#0C2340">ICT</text>
+      <text x="370" y="111" text-anchor="middle" class="mono" font-size="23" font-weight="800" fill="#0C2340">5.00</text>
+      <text x="498" y="108" class="mono" font-size="14.5" font-weight="900" fill="#2E6B24">&lt;tbody&gt; / &lt;td&gt;</text>
+
+      <!-- tbody row 2 -->
+      <rect x="0" y="136" width="260" height="68" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3.5"/>
+      <rect x="260" y="136" width="220" height="68" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3.5"/>
+      <text x="130" y="179" text-anchor="middle" class="sans" font-size="23" font-weight="700" fill="#0C2340">Physics</text>
+      <text x="370" y="179" text-anchor="middle" class="mono" font-size="23" font-weight="800" fill="#0C2340">5.00</text>
+      <text x="498" y="176" class="mono" font-size="14.5" font-weight="900" fill="#2E6B24">&lt;tr&gt; = 1 row</text>
+
+      <!-- tfoot row -->
+      <rect x="0" y="204" width="260" height="68" fill="#FDE3C2" stroke="#9A3412" stroke-width="3.5"/>
+      <rect x="260" y="204" width="220" height="68" fill="#FDE3C2" stroke="#9A3412" stroke-width="3.5"/>
+      <text x="130" y="247" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#9A3412">CGPA</text>
+      <text x="370" y="247" text-anchor="middle" class="mono" font-size="23" font-weight="900" fill="#9A3412">5.00</text>
+      <text x="498" y="244" class="mono" font-size="14.5" font-weight="900" fill="#9A3412">&lt;tfoot&gt;</text>
+    </g>
+
+    <!-- Single-line border tip -->
+    <rect x="44" y="432" width="632" height="66" rx="16" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="2.5"/>
+    <text x="360" y="460" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#06437A">Tip: border="1" alone draws double grid lines.</text>
+    <text x="360" y="484" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1E293B">Add <tspan class="mono" font-weight="900">cellspacing="0"</tspan> to merge them into crisp single lines!</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR + YELLOW LIGHTBULB ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">How Are Tables Built?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">You build a table row by row using &lt;tr&gt;. Inside each row,</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">put bold header cells in &lt;th&gt; and normal data cells in &lt;td&gt;!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="21.5" font-weight="700" fill="#111827">tr = Row · th = Header · td = Data</text>
+  </g>
+</svg>
