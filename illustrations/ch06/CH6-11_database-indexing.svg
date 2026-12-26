@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2E6B24"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-11</text>
+  <rect x="1332" y="28" width="224" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1444" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.3.2 (pp. 212–214)</text>
+
+  <g filter="url(#softSh)"><rect x="295" y="20" width="1010" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">Database Indexing: Fast Lookups</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Just like dictionary letter tabs, an index lets SQL jump straight to the right page!</text>
+
+  <!-- ==================== SPLIT COMPARISON ==================== -->
+  <!-- Left: Without Index (Linear Scan) -->
+  <g transform="translate(56, 182)" filter="url(#softSh)">
+    <rect width="716" height="422" rx="28" fill="#FEF2F2" stroke="#DC2626" stroke-width="4"/>
+    <rect x="138" y="-22" width="440" height="44" rx="22" fill="#DC2626"/>
+    <text x="358" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">✗  Without Index (Linear Scan)</text>
+
+    <text x="358" y="64" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#991B1B">Checks EVERY row one by one from #1…</text>
+
+    <!-- Row scan chain -->
+    <g transform="translate(46, 100)" class="mono" font-size="16" font-weight="800" text-anchor="middle">
+      <rect x="0" y="0" width="96" height="58" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/><text x="48" y="36" fill="#991B1B">Row 1</text>
+      <line x1="98" y1="29" x2="128" y2="29" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arrR)"/>
+      <rect x="132" y="0" width="96" height="58" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/><text x="180" y="36" fill="#991B1B">Row 2</text>
+      <line x1="230" y1="29" x2="260" y2="29" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arrR)"/>
+      <rect x="264" y="0" width="96" height="58" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/><text x="312" y="36" fill="#991B1B">Row 3</text>
+      <line x1="362" y1="29" x2="392" y2="29" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arrR)"/>
+      <text x="424" y="36" font-size="24" fill="#DC2626">…</text>
+      <line x1="454" y1="29" x2="484" y2="29" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arrR)"/>
+      <rect x="488" y="0" width="136" height="58" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/><text x="556" y="36" fill="#7F1D1D">Row 1,000,000</text>
+    </g>
+
+    <!-- Magnifying glass icon / time pill -->
+    <rect x="128" y="210" width="460" height="84" rx="22" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="3"/>
+    <text x="358" y="248" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#991B1B">🐢 Slow on Big Tables!</text>
+    <text x="358" y="276" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#7F1D1D">Up to 1,000,000 checks for a single name</text>
+
+    <text x="358" y="352" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#991B1B">Like flipping a shuffled dictionary page by page</text>
+    <text x="358" y="382" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#991B1B">just to look up the letter "M"!</text>
+  </g>
+
+  <!-- Right: With Index (Dictionary / Binary Search) -->
+  <g transform="translate(828, 182)" filter="url(#softSh)">
+    <rect width="716" height="422" rx="28" fill="#F0FDF4" stroke="#2E6B24" stroke-width="4.5"/>
+    <rect x="128" y="-22" width="460" height="44" rx="22" fill="#2E6B24"/>
+    <text x="358" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">✓  With Index (Dictionary Jump!)</text>
+
+    <!-- SQL Command -->
+    <rect x="36" y="42" width="644" height="54" rx="14" fill="#0F172A"/>
+    <text x="358" y="75" text-anchor="middle" class="mono" font-size="16.5" font-weight="900" fill="#86EFAC">CREATE INDEX student_class_idx ON student (class);</text>
+
+    <!-- Alphabet Tabs jumping directly to M -->
+    <g transform="translate(76, 126)" text-anchor="middle" class="mono" font-size="20" font-weight="900">
+      <rect x="0" y="0" width="76" height="56" rx="12" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/><text x="38" y="36" fill="#64748B">A–C</text>
+      <rect x="96" y="0" width="76" height="56" rx="12" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/><text x="134" y="36" fill="#64748B">D–G</text>
+      <rect x="192" y="0" width="76" height="56" rx="12" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/><text x="230" y="36" fill="#64748B">H–L</text>
+      <rect x="288" y="0" width="90" height="56" rx="12" fill="#2E6B24" stroke="#1E4A16" stroke-width="3.5"/><text x="333" y="36" fill="#FFFFFF">M ★</text>
+      <rect x="398" y="0" width="76" height="56" rx="12" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/><text x="436" y="36" fill="#64748B">N–S</text>
+      <rect x="494" y="0" width="76" height="56" rx="12" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/><text x="532" y="36" fill="#64748B">T–Z</text>
+    </g>
+
+    <line x1="409" y1="186" x2="409" y2="218" stroke="#2E6B24" stroke-width="5" marker-end="url(#arrG)"/>
+
+    <rect x="128" y="226" width="460" height="84" rx="22" fill="#DCFCE7" stroke="#2E6B24" stroke-width="3"/>
+    <text x="358" y="264" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#1E4A16">⚡ ~20 Jumps Total!</text>
+    <text x="358" y="292" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#2E6B24">Binary search cuts 1M rows in half every step!</text>
+
+    <text x="358" y="352" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#1E4A16">Like grabbing the "M" tab straight off</text>
+    <text x="358" y="382" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#1E4A16">the edge of a dictionary — instant hit!</text>
+  </g>
+
+  <!-- ==================== 4 BALANCE PILLS STRIP ==================== -->
+  <g transform="translate(56, 632)" filter="url(#softSh)" font-weight="800">
+    <rect x="0" y="0" width="354" height="62" rx="20" fill="#DFF0C9" stroke="#6EA845" stroke-width="3"/>
+    <text x="177" y="38" text-anchor="middle" class="sans" font-size="16.5" fill="#1E4A16">✓ Fast SELECT &amp; ORDER BY</text>
+
+    <rect x="378" y="0" width="354" height="62" rx="20" fill="#D8EEFD" stroke="#3B8ED0" stroke-width="3"/>
+    <text x="555" y="38" text-anchor="middle" class="sans" font-size="16.5" fill="#06437A">✓ Primary Keys auto-indexed</text>
+
+    <rect x="756" y="0" width="354" height="62" rx="20" fill="#E3DDF6" stroke="#8470BF" stroke-width="3"/>
+    <text x="933" y="38" text-anchor="middle" class="sans" font-size="16" fill="#2E1065">✓ UNIQUE INDEX blocks dupes</text>
+
+    <rect x="1134" y="0" width="354" height="62" rx="20" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3"/>
+    <text x="1311" y="29" text-anchor="middle" class="sans" font-size="14.5" fill="#7C2D12">⚠ Slower INSERT/UPDATE/DELETE</text>
+    <text x="1311" y="49" text-anchor="middle" class="sans" font-size="13.5" fill="#9A3412">+ uses extra disk space</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Not Index Every Column?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Every index speeds up reading, but must also be updated</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">on every INSERT/DELETE — so index only columns you search!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19.5" font-weight="700" fill="#111827">Index = faster read, slower write!</text>
+  </g>
+</svg>

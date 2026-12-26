@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-15</text>
+  <rect x="1322" y="28" width="234" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1439" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.4.2–5 (pp. 216–218)</text>
+
+  <g filter="url(#softSh)"><rect x="305" y="20" width="990" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">RDBMS Principles, ERP &amp; Gov DBs</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">How E. F. Codd's 6 relational rules power modern companies and national citizen services!</text>
+
+  <!-- ==================== 3 CRISP PANELS ==================== -->
+  <!-- Panel 1: E. F. Codd's 6 Key Rules -->
+  <g transform="translate(56, 186)" filter="url(#softSh)">
+    <rect width="474" height="504" rx="28" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="4"/>
+    <rect x="67" y="-22" width="340" height="44" rx="22" fill="#1565C0"/>
+    <text x="237" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">1. E. F. Codd's 6 Rules</text>
+
+    <g transform="translate(30, 50)" font-size="17" font-weight="800">
+      <rect width="414" height="60" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="20" y="37" class="sans" fill="#06437A">① Data stored in Tables + Relations</text>
+
+      <rect y="72" width="414" height="60" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="20" y="109" class="sans" fill="#06437A">② Query any cell by Table + PK</text>
+
+      <rect y="144" width="414" height="60" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="20" y="181" class="sans" fill="#06437A">③ Multi-row edits in 1 command</text>
+
+      <rect y="216" width="414" height="60" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="20" y="253" class="sans" fill="#06437A">④ Physical storage independence</text>
+
+      <rect y="288" width="414" height="60" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="20" y="325" class="sans" fill="#06437A">⑤ Clean app / SQL interface</text>
+
+      <rect y="360" width="414" height="60" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+      <text x="20" y="397" class="sans" fill="#06437A">⑥ Multi-drive transparency</text>
+    </g>
+  </g>
+
+  <!-- Panel 2: Corporate ERP Hub -->
+  <g transform="translate(563, 186)" filter="url(#softSh)">
+    <rect width="474" height="504" rx="28" fill="#F0FDF4" stroke="#6EA845" stroke-width="4"/>
+    <rect x="87" y="-22" width="300" height="44" rx="22" fill="#2E6B24"/>
+    <text x="237" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">2. Corporate ERP Hub</text>
+
+    <!-- Spokes from center hub -->
+    <line x1="237" y1="226" x2="112" y2="128" stroke="#2E6B24" stroke-width="5"/>
+    <line x1="237" y1="226" x2="362" y2="128" stroke="#2E6B24" stroke-width="5"/>
+    <line x1="237" y1="226" x2="112" y2="334" stroke="#2E6B24" stroke-width="5"/>
+    <line x1="237" y1="226" x2="362" y2="334" stroke="#2E6B24" stroke-width="5"/>
+
+    <!-- Center ERP circle -->
+    <circle cx="237" cy="226" r="68" fill="#2E6B24" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="237" y="220" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#FFFFFF">Central</text>
+    <text x="237" y="246" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#BBF7D0">ERP DB</text>
+
+    <!-- 4 corner satellite pills -->
+    <rect x="28" y="88" width="166" height="62" rx="20" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3"/>
+    <text x="111" y="126" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#1E4A16">💰 Accounts</text>
+
+    <rect x="280" y="88" width="166" height="62" rx="20" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3"/>
+    <text x="363" y="126" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#1E4A16">📦 Inventory</text>
+
+    <rect x="28" y="308" width="166" height="62" rx="20" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3"/>
+    <text x="111" y="346" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#1E4A16">💳 Payroll</text>
+
+    <rect x="280" y="308" width="166" height="62" rx="20" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3"/>
+    <text x="363" y="346" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#1E4A16">🤝 CRM</text>
+
+    <rect x="34" y="404" width="406" height="68" rx="18" fill="#DCFCE7" stroke="#6EA845" stroke-width="2.5"/>
+    <text x="237" y="434" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#1E4A16">One shared database powers every</text>
+    <text x="237" y="456" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#2E6B24">branch, shop &amp; warehouse in real time!</text>
+  </g>
+
+  <!-- Panel 3: Connected Government Databases -->
+  <g transform="translate(1070, 186)" filter="url(#softSh)">
+    <rect width="474" height="504" rx="28" fill="#E3DDF6" stroke="#8470BF" stroke-width="4"/>
+    <rect x="57" y="-22" width="360" height="44" rx="22" fill="#5B21B6"/>
+    <text x="237" y="7" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#FFFFFF">3. Connected Gov Databases</text>
+
+    <g transform="translate(46, 52)" text-anchor="middle" font-weight="900">
+      <!-- NID Hub Top -->
+      <rect x="76" y="0" width="230" height="60" rx="20" fill="#5B21B6"/>
+      <text x="191" y="38" class="sans" font-size="20" fill="#FFFFFF">🪪 NID (Unique Key)</text>
+
+      <!-- Vertical connectors -->
+      <line x1="191" y1="60" x2="191" y2="100" stroke="#5B21B6" stroke-width="4"/>
+      <line x1="64" y1="100" x2="318" y2="100" stroke="#5B21B6" stroke-width="4"/>
+      <line x1="64" y1="100" x2="64" y2="128" stroke="#5B21B6" stroke-width="4"/>
+      <line x1="318" y1="100" x2="318" y2="128" stroke="#5B21B6" stroke-width="4"/>
+
+      <!-- Row 1: Passport & SSC/HSC -->
+      <rect x="-12" y="128" width="178" height="64" rx="18" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="77" y="167" class="sans" font-size="18.5" fill="#2E1065">🛂 Passport</text>
+
+      <rect x="216" y="128" width="178" height="64" rx="18" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="305" y="167" class="sans" font-size="18.5" fill="#2E1065">🎓 SSC / HSC</text>
+
+      <!-- Vertical down to Row 2 -->
+      <line x1="77" y1="192" x2="77" y2="232" stroke="#5B21B6" stroke-width="4"/>
+      <line x1="305" y1="192" x2="305" y2="232" stroke="#5B21B6" stroke-width="4"/>
+
+      <!-- Row 2: Tax & Land -->
+      <rect x="-12" y="232" width="178" height="64" rx="18" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="77" y="271" class="sans" font-size="18.5" fill="#2E1065">📊 Tax (TIN)</text>
+
+      <rect x="216" y="232" width="178" height="64" rx="18" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="305" y="271" class="sans" font-size="18.5" fill="#2E1065">🏡 Land Records</text>
+    </g>
+
+    <rect x="34" y="404" width="406" height="68" rx="18" fill="#FFFFFF" stroke="#8470BF" stroke-width="2.5"/>
+    <text x="237" y="434" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#2E1065">Syncing stops repeated paper forms</text>
+    <text x="237" y="456" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#5B21B6">&amp; powers data-driven decisions!</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Big Picture: Why RDBMS?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">From tiny school tables to national e-governance, relational</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">databases keep millions of records accurate, fast, and connected!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19" font-weight="700" fill="#111827">Connected tables power the real world!</text>
+  </g>
+</svg>

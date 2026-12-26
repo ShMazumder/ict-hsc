@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2E6B24"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-09</text>
+  <rect x="1332" y="28" width="224" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1444" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.3.1 (pp. 210–211)</text>
+
+  <g filter="url(#softSh)"><rect x="295" y="20" width="1010" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#FFFFFF">Joining Two Tables Together</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Match rows sharing the same roll number to stitch two clean tables into one report!</text>
+
+  <!-- ==================== LEFT: TWO SEPARATE TABLES ==================== -->
+  <g transform="translate(56, 178)" filter="url(#softSh)">
+    <!-- Table 1: student_info -->
+    <rect width="386" height="196" rx="22" fill="#EAF5FE" stroke="#1565C0" stroke-width="3.5"/>
+    <rect width="386" height="44" rx="20" fill="#1565C0"/>
+    <text x="193" y="29" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">student_info</text>
+    <g font-weight="800" text-anchor="middle">
+      <rect x="16" y="56" width="354" height="34" rx="8" fill="#06437A"/>
+      <text x="82" y="79" class="mono" font-size="15.5" fill="#FFFFFF">roll (PK)</text>
+      <text x="256" y="79" class="mono" font-size="15.5" fill="#FFFFFF">name</text>
+
+      <!-- Match roll=1 highlighted -->
+      <rect x="16" y="98" width="354" height="40" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+      <text x="82" y="124" class="mono" font-size="18" font-weight="900" fill="#92400E">1</text>
+      <text x="256" y="124" class="sans" font-size="17" font-weight="900" fill="#06437A">Fardeen Munir</text>
+
+      <rect x="16" y="144" width="354" height="38" rx="8" fill="#FFFFFF"/>
+      <text x="82" y="169" class="mono" font-size="17" fill="#64748B">2</text>
+      <text x="256" y="169" class="sans" font-size="16" fill="#64748B">Anika Islam</text>
+    </g>
+
+    <!-- Linking arc between roll=1 rows -->
+    <path d="M16,118 C-16,118 -16,380 16,380" fill="none" stroke="#D97706" stroke-width="5"/>
+    <circle cx="16" cy="118" r="7" fill="#D97706"/>
+    <circle cx="16" cy="380" r="7" fill="#D97706"/>
+    <rect x="-12" y="232" width="128" height="32" rx="16" fill="#D97706"/>
+    <text x="52" y="253" text-anchor="middle" class="mono" font-size="14" font-weight="900" fill="#FFFFFF">roll = 1 ✓</text>
+
+    <!-- Table 2: result -->
+    <g transform="translate(0, 266)">
+      <rect width="386" height="242" rx="22" fill="#E3DDF6" stroke="#5B21B6" stroke-width="3.5"/>
+      <rect width="386" height="44" rx="20" fill="#5B21B6"/>
+      <text x="193" y="29" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">result</text>
+      <g font-weight="800" text-anchor="middle">
+        <rect x="16" y="56" width="354" height="34" rx="8" fill="#2E1065"/>
+        <text x="68" y="79" class="mono" font-size="14.5" fill="#FFFFFF">roll</text>
+        <text x="192" y="79" class="mono" font-size="14.5" fill="#FFFFFF">subject</text>
+        <text x="314" y="79" class="mono" font-size="14.5" fill="#FFFFFF">marks</text>
+
+        <rect x="16" y="98" width="354" height="38" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+        <text x="68" y="123" class="mono" font-size="17" font-weight="900" fill="#92400E">1</text>
+        <text x="192" y="123" class="sans" font-size="16" fill="#2E1065">Bangla</text>
+        <text x="314" y="123" class="mono" font-size="17" fill="#2E1065">88</text>
+
+        <rect x="16" y="142" width="354" height="38" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+        <text x="68" y="167" class="mono" font-size="17" font-weight="900" fill="#92400E">1</text>
+        <text x="192" y="167" class="sans" font-size="16" fill="#2E1065">ICT</text>
+        <text x="314" y="167" class="mono" font-size="17" fill="#2E1065">94</text>
+
+        <rect x="16" y="186" width="354" height="38" rx="8" fill="#FFFFFF"/>
+        <text x="68" y="211" class="mono" font-size="16.5" fill="#64748B">2</text>
+        <text x="192" y="211" class="sans" font-size="15.5" fill="#64748B">Bangla</text>
+        <text x="314" y="211" class="mono" font-size="16.5" fill="#64748B">82</text>
+      </g>
+    </g>
+  </g>
+
+  <line x1="450" y1="430" x2="494" y2="430" stroke="#1565C0" stroke-width="6" marker-end="url(#arrB)"/>
+
+  <!-- ==================== CENTER: SQL JOIN QUERY ==================== -->
+  <g transform="translate(504, 290)" filter="url(#softSh)">
+    <rect width="486" height="282" rx="26" fill="#0F172A" stroke="#1565C0" stroke-width="4"/>
+    <rect x="93" y="-20" width="300" height="40" rx="20" fill="#1565C0"/>
+    <text x="243" y="6" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#FFFFFF">SQL Join Query</text>
+
+    <g class="mono" font-size="16" font-weight="800">
+      <text x="28" y="64" fill="#7DD3FC">SELECT</text>
+      <text x="48" y="92" fill="#F8FAFC">name, <tspan fill="#FDE047">result.roll</tspan>,</text>
+      <text x="48" y="120" fill="#F8FAFC">subject, marks</text>
+      <text x="28" y="154" fill="#7DD3FC">FROM <tspan fill="#86EFAC">student_info, result</tspan></text>
+      <text x="28" y="188" fill="#C4B5FD">WHERE</text>
+      <text x="48" y="216" fill="#FDE047">student_info.roll =</text>
+      <text x="48" y="244" fill="#FDE047">result.roll<tspan fill="#F8FAFC">;</tspan></text>
+    </g>
+  </g>
+
+  <!-- Prefix Tip Pill under SQL card -->
+  <rect x="504" y="592" width="486" height="62" rx="20" fill="#FDE3C2" stroke="#E08C3E" stroke-width="3"/>
+  <text x="747" y="619" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#7C2D12">Why write <tspan class="mono" fill="#C2410C">result.roll</tspan>?</text>
+  <text x="747" y="641" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#9A3412">Both tables have "roll" — prefix avoids confusion!</text>
+
+  <line x1="998" y1="430" x2="1044" y2="430" stroke="#2E6B24" stroke-width="6" marker-end="url(#arrG)"/>
+
+  <!-- ==================== RIGHT: COMBINED OUTPUT TABLE ==================== -->
+  <g transform="translate(1056, 266)" filter="url(#softSh)">
+    <rect width="488" height="332" rx="26" fill="#F0FDF4" stroke="#2E6B24" stroke-width="4.5"/>
+    <rect x="94" y="-20" width="300" height="42" rx="21" fill="#2E6B24"/>
+    <text x="244" y="7" text-anchor="middle" class="sans" font-size="19.5" font-weight="900" fill="#FFFFFF">✓ Combined Report</text>
+
+    <g transform="translate(22, 54)" text-anchor="middle">
+      <rect width="444" height="46" rx="12" fill="#2E6B24"/>
+      <text x="108" y="29" class="mono" font-size="15.5" font-weight="900" fill="#FFFFFF">name</text>
+      <text x="220" y="29" class="mono" font-size="15.5" font-weight="900" fill="#FFFFFF">roll</text>
+      <text x="310" y="29" class="mono" font-size="15.5" font-weight="900" fill="#FFFFFF">subject</text>
+      <text x="404" y="29" class="mono" font-size="15.5" font-weight="900" fill="#FFFFFF">marks</text>
+
+      <rect y="56" width="444" height="58" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+      <text x="108" y="91" class="sans" font-size="15.5" font-weight="900" fill="#06437A">Fardeen Munir</text>
+      <text x="220" y="91" class="mono" font-size="17" font-weight="900" fill="#92400E">1</text>
+      <text x="310" y="91" class="sans" font-size="15.5" font-weight="800" fill="#2E1065">Bangla</text>
+      <text x="404" y="91" class="mono" font-size="17" font-weight="900" fill="#1E4A16">88</text>
+
+      <rect y="122" width="444" height="58" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+      <text x="108" y="157" class="sans" font-size="15.5" font-weight="900" fill="#06437A">Fardeen Munir</text>
+      <text x="220" y="157" class="mono" font-size="17" font-weight="900" fill="#92400E">1</text>
+      <text x="310" y="157" class="sans" font-size="15.5" font-weight="800" fill="#2E1065">ICT</text>
+      <text x="404" y="157" class="mono" font-size="17" font-weight="900" fill="#1E4A16">94</text>
+
+      <rect y="188" width="444" height="58" rx="10" fill="#FFFFFF" stroke="#6EA845" stroke-width="2"/>
+      <text x="108" y="223" class="sans" font-size="15.5" font-weight="700" fill="#475569">Anika Islam</text>
+      <text x="220" y="223" class="mono" font-size="17" font-weight="700" fill="#475569">2</text>
+      <text x="310" y="223" class="sans" font-size="15.5" font-weight="700" fill="#475569">Bangla</text>
+      <text x="404" y="223" class="mono" font-size="17" font-weight="700" fill="#475569">82</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">How a Table Join Works</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Keep student names in one table and exam marks in another —</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">then match their roll keys anytime you want a combined sheet!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19" font-weight="700" fill="#111827">Join on matching keys (table.column)!</text>
+  </g>
+</svg>

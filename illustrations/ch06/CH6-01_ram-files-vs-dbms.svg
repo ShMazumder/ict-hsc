@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-01</text>
+  <rect x="1322" y="28" width="234" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1439" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.1–6.1.2 (pp. 198–199)</text>
+
+  <g filter="url(#softSh)"><rect x="305" y="20" width="990" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">RAM vs. File System vs. DBMS</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Why modern apps outgrew flat text files and switched to database software!</text>
+
+  <!-- ==================== 3 PROGRESSIVE COLUMNS ==================== -->
+  <!-- Column 1: RAM -->
+  <g transform="translate(56, 186)" filter="url(#softSh)">
+    <rect width="440" height="440" rx="28" fill="#FEF2F2" stroke="#DC2626" stroke-width="4"/>
+    <rect x="90" y="-22" width="260" height="44" rx="22" fill="#DC2626"/>
+    <text x="220" y="7" text-anchor="middle" class="sans" font-size="20.5" font-weight="900" fill="#FFFFFF">1. RAM (Temporary)</text>
+
+    <!-- RAM stick icon -->
+    <rect x="120" y="56" width="200" height="74" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="3.5"/>
+    <g fill="#FCA5A5" stroke="#DC2626" stroke-width="2">
+      <rect x="138" y="72" width="32" height="42" rx="4"/>
+      <rect x="180" y="72" width="32" height="42" rx="4"/>
+      <rect x="222" y="72" width="32" height="42" rx="4"/>
+      <rect x="264" y="72" width="32" height="42" rx="4"/>
+    </g>
+
+    <text x="220" y="176" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#991B1B">Fast, but Volatile!</text>
+    <rect x="34" y="206" width="372" height="196" rx="18" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2.5"/>
+    <text x="220" y="250" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#7F1D1D">✗ Power OFF → data vanishes</text>
+    <text x="220" y="294" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#7F1D1D">✗ Only good while running</text>
+    <text x="220" y="338" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#7F1D1D">✗ Cannot share long-term</text>
+    <text x="220" y="378" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#64748B">Like writing on a whiteboard</text>
+  </g>
+
+  <line x1="504" y1="406" x2="562" y2="406" stroke="#1565C0" stroke-width="6" marker-end="url(#arrB)"/>
+
+  <!-- Column 2: Flat File System -->
+  <g transform="translate(574, 186)" filter="url(#softSh)">
+    <rect width="440" height="440" rx="28" fill="#FFFDF5" stroke="#E08C3E" stroke-width="4"/>
+    <rect x="80" y="-22" width="280" height="44" rx="22" fill="#D97706"/>
+    <text x="220" y="7" text-anchor="middle" class="sans" font-size="20.5" font-weight="900" fill="#FFFFFF">2. Flat File System</text>
+
+    <!-- Messy stacked files icon -->
+    <g transform="translate(132, 48)">
+      <rect x="14" y="8" width="136" height="72" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5" transform="rotate(-6 82 44)"/>
+      <rect x="24" y="16" width="136" height="72" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+      <text x="92" y="48" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#7C2D12">students.txt</text>
+      <text x="92" y="70" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#9A3412">Ali,10,5,A</text>
+    </g>
+
+    <text x="220" y="176" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#7C2D12">Saved, but Fragile!</text>
+    <rect x="34" y="206" width="372" height="196" rx="18" fill="#FFFFFF" stroke="#FCD34D" stroke-width="2.5"/>
+    <text x="220" y="248" text-anchor="middle" class="sans" font-size="17.5" font-weight="800" fill="#9A3412">✓ Survives power off</text>
+    <text x="220" y="288" text-anchor="middle" class="sans" font-size="17.5" font-weight="800" fill="#9A3412">⚠ Add 1 field (e.g. Email) →</text>
+    <text x="220" y="314" text-anchor="middle" class="sans" font-size="16.5" font-weight="800" fill="#DC2626">must rewrite EVERY program!</text>
+    <text x="220" y="352" text-anchor="middle" class="sans" font-size="17.5" font-weight="800" fill="#9A3412">✗ Slow search, duplicates</text>
+    <text x="220" y="382" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#64748B">Like loose paper folders</text>
+  </g>
+
+  <line x1="1022" y1="406" x2="1080" y2="406" stroke="#1565C0" stroke-width="6" marker-end="url(#arrB)"/>
+
+  <!-- Column 3: DBMS -->
+  <g transform="translate(1092, 186)" filter="url(#softSh)">
+    <rect width="452" height="440" rx="28" fill="#F0FDF4" stroke="#2E6B24" stroke-width="4.5"/>
+    <rect x="96" y="-22" width="260" height="44" rx="22" fill="#2E6B24"/>
+    <text x="226" y="7" text-anchor="middle" class="sans" font-size="20.5" font-weight="900" fill="#FFFFFF">3. DBMS Software ★</text>
+
+    <!-- Database cylinder icon -->
+    <g transform="translate(152, 46)">
+      <path d="M0,18 L0,78 A74,18 0 0,0 148,78 L148,18 Z" fill="#DFF0C9" stroke="#2E6B24" stroke-width="3.5"/>
+      <ellipse cx="74" cy="18" rx="74" ry="18" fill="#BBF7D0" stroke="#2E6B24" stroke-width="3.5"/>
+      <path d="M0,44 A74,16 0 0,0 148,44" fill="none" stroke="#2E6B24" stroke-width="2.5"/>
+      <rect x="20" y="54" width="108" height="24" rx="8" fill="#DFF0C9"/>
+      <text x="74" y="72" text-anchor="middle" class="mono" font-size="15.5" font-weight="900" fill="#1E4A16">SQL Tables</text>
+    </g>
+
+    <text x="226" y="176" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#1E4A16">Organized &amp; Safe!</text>
+    <rect x="30" y="206" width="392" height="196" rx="18" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5"/>
+    <text x="226" y="246" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#1E4A16">✓ Structured tables &amp; fast search</text>
+    <text x="226" y="284" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#1E4A16">✓ Add columns safely</text>
+    <text x="226" y="322" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#1E4A16">✓ Multi-user security &amp; backup</text>
+    <text x="226" y="366" text-anchor="middle" class="mono" font-size="14" font-weight="900" fill="#06437A">SQLite · MySQL · PostgreSQL</text>
+    <text x="226" y="388" text-anchor="middle" class="mono" font-size="14" font-weight="900" fill="#06437A">Oracle · SQL Server · MS Access</text>
+  </g>
+
+  <!-- Subtle NoSQL note strip -->
+  <g transform="translate(340, 646)" filter="url(#softSh)">
+    <rect width="920" height="50" rx="25" fill="#E3DDF6" stroke="#8470BF" stroke-width="2.5"/>
+    <text x="460" y="32" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#2E1065">💡 Bonus Note: Newer web apps also use <tspan class="mono" fill="#5B21B6">NoSQL</tspan> databases for flexible, non-table data!</text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">What Is a DBMS?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">A DBMS sits between your apps and your hard drive — storing</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">data neatly so adding a new field never breaks everything.</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19.5" font-weight="700" fill="#111827">DBMS beats flat files for real apps!</text>
+  </g>
+</svg>

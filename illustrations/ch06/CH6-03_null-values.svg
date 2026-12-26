@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-03</text>
+  <rect x="1352" y="28" width="204" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1454" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.2.1 (p. 201)</text>
+
+  <g filter="url(#softSh)"><rect x="290" y="20" width="1020" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#FFFFFF">Null Values: Blank ≠ 0 ≠ ""</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">When a student's Monthly Income is unknown or private, leave it truly blank!</text>
+
+  <!-- ==================== 3 SIDE-BY-SIDE CELL CARDS ==================== -->
+  <!-- 1. TRUE NULL (GREEN CHECK) -->
+  <g transform="translate(64, 198)" filter="url(#softSh)">
+    <rect width="460" height="466" rx="30" fill="#F0FDF4" stroke="#2E6B24" stroke-width="4.5"/>
+    <rect x="90" y="-24" width="280" height="48" rx="24" fill="#2E6B24"/>
+    <text x="230" y="8" text-anchor="middle" class="sans" font-size="21.5" font-weight="900" fill="#FFFFFF">✓  TRUE NULL</text>
+
+    <!-- Mini table cell -->
+    <rect x="44" y="58" width="372" height="156" rx="20" fill="#FFFFFF" stroke="#2E6B24" stroke-width="3.5"/>
+    <rect x="44" y="58" width="372" height="48" rx="18" fill="#DFF0C9"/>
+    <text x="230" y="90" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#1E4A16">Monthly Income</text>
+    <rect x="74" y="122" width="312" height="72" rx="14" fill="#F8FAFC" stroke="#6EA845" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <text x="230" y="167" text-anchor="middle" class="mono" font-size="26" font-weight="800" fill="#64748B">( blank / NULL )</text>
+
+    <text x="230" y="264" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#1E4A16">"We don't know yet!"</text>
+    <text x="230" y="308" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#166534">Missing, private, or not given.</text>
+    <text x="230" y="340" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#166534">SQL skips NULL in AVG() math</text>
+    <text x="230" y="370" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#166534">so averages stay honest!</text>
+    <rect x="68" y="396" width="324" height="44" rx="18" fill="#2E6B24"/>
+    <text x="230" y="425" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#FFFFFF">WHERE income IS NULL</text>
+  </g>
+
+  <!-- 2. ZERO (0) (WRONG!) -->
+  <g transform="translate(570, 198)" filter="url(#softSh)">
+    <rect width="460" height="466" rx="30" fill="#FEF2F2" stroke="#DC2626" stroke-width="4.5"/>
+    <rect x="90" y="-24" width="280" height="48" rx="24" fill="#DC2626"/>
+    <text x="230" y="8" text-anchor="middle" class="sans" font-size="21.5" font-weight="900" fill="#FFFFFF">✗  NOT NULL (Zero)</text>
+
+    <rect x="44" y="58" width="372" height="156" rx="20" fill="#FFFFFF" stroke="#DC2626" stroke-width="3.5"/>
+    <rect x="44" y="58" width="372" height="48" rx="18" fill="#FEE2E2"/>
+    <text x="230" y="90" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#991B1B">Monthly Income</text>
+    <rect x="74" y="122" width="312" height="72" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="230" y="172" text-anchor="middle" class="mono" font-size="44" font-weight="900" fill="#DC2626">0</text>
+
+    <text x="230" y="264" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#991B1B">"Income is literally 0!"</text>
+    <text x="230" y="308" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#7F1D1D">0 is a real, known number!</text>
+    <text x="230" y="340" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#7F1D1D">It drags AVG(income) down</text>
+    <text x="230" y="370" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#7F1D1D">and gives wrong reports.</text>
+    <rect x="68" y="396" width="324" height="44" rx="18" fill="#FCA5A5"/>
+    <text x="230" y="425" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#7F1D1D">0 is a number ≠ NULL</text>
+  </g>
+
+  <!-- 3. EMPTY STRING ("") (WRONG!) -->
+  <g transform="translate(1076, 198)" filter="url(#softSh)">
+    <rect width="460" height="466" rx="30" fill="#FFFDF5" stroke="#D97706" stroke-width="4.5"/>
+    <rect x="75" y="-24" width="310" height="48" rx="24" fill="#D97706"/>
+    <text x="230" y="8" text-anchor="middle" class="sans" font-size="21" font-weight="900" fill="#FFFFFF">✗  NOT NULL (Empty)</text>
+
+    <rect x="44" y="58" width="372" height="156" rx="20" fill="#FFFFFF" stroke="#D97706" stroke-width="3.5"/>
+    <rect x="44" y="58" width="372" height="48" rx="18" fill="#FDE3C2"/>
+    <text x="230" y="90" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#7C2D12">Monthly Income</text>
+    <rect x="74" y="122" width="312" height="72" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+    <text x="230" y="172" text-anchor="middle" class="mono" font-size="40" font-weight="900" fill="#C2410C">""</text>
+
+    <text x="230" y="264" text-anchor="middle" class="sans" font-size="23" font-weight="900" fill="#7C2D12">"Empty text string!"</text>
+    <text x="230" y="308" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#9A3412">Still a stored text value</text>
+    <text x="230" y="340" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#9A3412">(length 0) — SQLite does NOT</text>
+    <text x="230" y="370" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#9A3412">treat "" as IS NULL!</text>
+    <rect x="68" y="396" width="324" height="44" rx="18" fill="#FDE3C2"/>
+    <text x="230" y="425" text-anchor="middle" class="mono" font-size="17" font-weight="900" fill="#7C2D12">"" is text ≠ NULL</text>
+  </g>
+
+  <text x="800" y="704" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#64748B">Note: A NULL record is truly blank (no value entered yet — not 0, not "", and not a space).</text>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why NULL Matters</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Leave unknown or private fields genuinely blank (NULL) —</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">typing 0 or "" falsely claims you actually know the value!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19.5" font-weight="700" fill="#111827">NULL = blank · NEVER type 0 or ""!</text>
+  </g>
+</svg>

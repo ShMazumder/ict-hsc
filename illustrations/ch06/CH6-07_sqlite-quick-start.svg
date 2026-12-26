@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1565C0"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-07</text>
+  <rect x="1322" y="28" width="234" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1439" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.3–6.3.1 (pp. 205–207)</text>
+
+  <g filter="url(#softSh)"><rect x="305" y="20" width="990" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">SQLite Quick Start: Create &amp; Drop</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Three simple steps to build a brand-new database file and table on your laptop!</text>
+
+  <!-- ==================== TERMINAL CARD (LEFT) ==================== -->
+  <g transform="translate(56, 180)" filter="url(#softSh)">
+    <rect width="844" height="440" rx="28" fill="#0F172A" stroke="#06437A" stroke-width="4"/>
+    <circle cx="38" cy="30" r="8" fill="#F87171"/>
+    <circle cx="64" cy="30" r="8" fill="#FBBF24"/>
+    <circle cx="90" cy="30" r="8" fill="#4ADE80"/>
+    <text x="422" y="36" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#94A3B8">Terminal — sqlite3 school.db</text>
+    <line x1="0" y1="56" x2="844" y2="56" stroke="#334155" stroke-width="2"/>
+
+    <g class="mono" font-size="19.5" font-weight="800">
+      <text x="34" y="102" fill="#94A3B8"># Step 1: Open / create DB file</text>
+      <text x="34" y="132" fill="#4ADE80">$ sqlite3 school.db</text>
+
+      <text x="34" y="176" fill="#94A3B8"># Pretty output settings</text>
+      <text x="34" y="206" fill="#FDE047">sqlite&gt; .mode column</text>
+      <text x="34" y="236" fill="#FDE047">sqlite&gt; .headers on</text>
+
+      <text x="34" y="280" fill="#94A3B8"># Step 2: Create the table (valid SQL!)</text>
+      <text x="34" y="310" fill="#7DD3FC">CREATE TABLE <tspan fill="#F8FAFC">student (</tspan></text>
+      <text x="64" y="340" fill="#F8FAFC">name <tspan fill="#C4B5FD">TEXT</tspan>, class <tspan fill="#C4B5FD">INTEGER</tspan>,</text>
+      <text x="64" y="370" fill="#F8FAFC">roll <tspan fill="#C4B5FD">INTEGER</tspan>, section <tspan fill="#C4B5FD">TEXT</tspan></text>
+      <text x="34" y="400" fill="#F8FAFC">);  <tspan class="sans" font-size="14.5" font-weight="700" fill="#4ADE80">✓ don't forget closing );</tspan></text>
+    </g>
+  </g>
+
+  <line x1="908" y1="382" x2="964" y2="382" stroke="#1565C0" stroke-width="7" marker-end="url(#arrB)"/>
+
+  <!-- ==================== RIGHT: EMPTY TABLE + DROP WARNING ==================== -->
+  <g transform="translate(976, 180)" filter="url(#softSh)">
+    <!-- Table pops out -->
+    <rect width="568" height="252" rx="26" fill="#F0FDF4" stroke="#6EA845" stroke-width="4"/>
+    <rect x="124" y="-20" width="320" height="42" rx="21" fill="#2E6B24"/>
+    <text x="284" y="7" text-anchor="middle" class="sans" font-size="19.5" font-weight="900" fill="#FFFFFF">Table Created: student</text>
+
+    <g transform="translate(30, 56)" text-anchor="middle">
+      <rect width="508" height="62" rx="14" fill="#1565C0"/>
+      <text x="86" y="29" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">name</text><text x="86" y="50" class="mono" font-size="13" fill="#BAE6FD">TEXT</text>
+      <text x="210" y="29" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">class</text><text x="210" y="50" class="mono" font-size="13" fill="#BAE6FD">INTEGER</text>
+      <text x="322" y="29" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">roll</text><text x="322" y="50" class="mono" font-size="13" fill="#BAE6FD">INTEGER</text>
+      <text x="440" y="29" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">section</text><text x="440" y="50" class="mono" font-size="13" fill="#BAE6FD">TEXT</text>
+
+      <rect y="74" width="508" height="68" rx="14" fill="#FFFFFF" stroke="#6EA845" stroke-width="2.5" stroke-dasharray="7 5"/>
+      <text x="254" y="114" class="sans" font-size="18" font-weight="800" fill="#64748B">( Empty — ready for INSERT rows! )</text>
+    </g>
+
+    <!-- DROP TABLE warning card -->
+    <g transform="translate(0, 286)">
+      <rect width="568" height="154" rx="26" fill="#FEF2F2" stroke="#DC2626" stroke-width="4"/>
+      <rect x="124" y="-20" width="320" height="40" rx="20" fill="#DC2626"/>
+      <text x="284" y="6" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#FFFFFF">⚠  Step 3: Delete Table</text>
+      <rect x="44" y="40" width="480" height="54" rx="16" fill="#0F172A"/>
+      <text x="284" y="75" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FCA5A5">DROP TABLE student;</text>
+      <text x="284" y="128" text-anchor="middle" class="sans" font-size="16.5" font-weight="800" fill="#991B1B">Erases the ENTIRE table &amp; every row inside it!</text>
+    </g>
+  </g>
+
+  <!-- ==================== GUI TOOLS BADGE STRIP ==================== -->
+  <g transform="translate(220, 646)" filter="url(#softSh)">
+    <rect width="1160" height="52" rx="26" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="2.5"/>
+    <text x="580" y="33" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#06437A">🖥  Prefer clickable apps? Try free GUIs: <tspan fill="#1565C0">DB Browser for SQLite</tspan>   ·   <tspan fill="#1565C0">SQLiteStudio</tspan></text>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Learn SQLite First?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">SQLite saves your whole database inside ONE portable file</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">(school.db) — zero server setup needed to start practicing SQL!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19" font-weight="700" fill="#111827">End every SQL command with ( ; )!</text>
+  </g>
+</svg>

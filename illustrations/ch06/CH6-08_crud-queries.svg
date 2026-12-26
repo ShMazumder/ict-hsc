@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-08</text>
+  <rect x="1332" y="28" width="224" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1444" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.3.1 (pp. 207–210)</text>
+
+  <g filter="url(#softSh)"><rect x="295" y="20" width="1010" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">CRUD Queries: The 4 SQL Workhorses</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Add, read, edit, and delete student rows — always wrap text in 'single quotes'!</text>
+
+  <!-- ==================== 2x2 GRID ==================== -->
+  <!-- 1. INSERT (Top Left) -->
+  <g transform="translate(56, 174)" filter="url(#softSh)">
+    <rect width="726" height="234" rx="26" fill="#F0FDF4" stroke="#6EA845" stroke-width="4"/>
+    <rect x="24" y="16" width="236" height="36" rx="18" fill="#2E6B24"/>
+    <text x="142" y="40" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">1. INSERT (Create)</text>
+    <text x="278" y="41" class="sans" font-size="15.5" font-weight="800" fill="#1E4A16">Slides a new row into the table!</text>
+
+    <rect x="24" y="64" width="678" height="60" rx="14" fill="#0F172A"/>
+    <text x="42" y="99" class="mono" font-size="15" font-weight="800" fill="#F8FAFC"><tspan fill="#86EFAC">INSERT INTO</tspan> student <tspan fill="#7DD3FC">VALUES</tspan> (<tspan fill="#FCA5A5">'Fardeen Munir'</tspan>, 10, 1, <tspan fill="#FCA5A5">'morning'</tspan>);</text>
+
+    <!-- Visual row sliding in -->
+    <rect x="24" y="140" width="678" height="34" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="363" y="162" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#64748B">existing row:  Anika Islam  ·  class 9  ·  roll 4  ·  day</text>
+    <rect x="24" y="182" width="678" height="36" rx="10" fill="#DCFCE7" stroke="#2E6B24" stroke-width="2.5"/>
+    <text x="363" y="206" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#1E4A16">+ NEW:  Fardeen Munir  ·  class 10  ·  roll 1  ·  morning</text>
+  </g>
+
+  <!-- 2. SELECT (Top Right) -->
+  <g transform="translate(818, 174)" filter="url(#softSh)">
+    <rect width="726" height="234" rx="26" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="4"/>
+    <rect x="24" y="16" width="236" height="36" rx="18" fill="#1565C0"/>
+    <text x="142" y="40" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">2. SELECT (Read)</text>
+    <text x="278" y="41" class="sans" font-size="15.5" font-weight="800" fill="#06437A">Filters &amp; finds matching rows!</text>
+
+    <rect x="24" y="64" width="678" height="60" rx="14" fill="#0F172A"/>
+    <text x="42" y="99" class="mono" font-size="16" font-weight="800" fill="#F8FAFC"><tspan fill="#7DD3FC">SELECT</tspan> * <tspan fill="#7DD3FC">FROM</tspan> student <tspan fill="#FDE047">WHERE</tspan> class <tspan fill="#86EFAC">IN</tspan> (9, 10);</text>
+
+    <!-- Condition Operators chips -->
+    <rect x="24" y="140" width="678" height="76" rx="14" fill="#FFFFFF" stroke="#3B8ED0" stroke-width="2"/>
+    <text x="363" y="168" text-anchor="middle" class="sans" font-size="15" font-weight="900" fill="#06437A">Common WHERE Filters:</text>
+    <text x="363" y="198" text-anchor="middle" class="mono" font-size="16.5" font-weight="900" fill="#1565C0">=   &lt;&gt;   &gt;   &gt;=   &lt;   &lt;=   AND   OR   IN(8,9,10)</text>
+  </g>
+
+  <!-- 3. UPDATE (Bottom Left) -->
+  <g transform="translate(56, 434)" filter="url(#softSh)">
+    <rect width="726" height="234" rx="26" fill="#FFFDF5" stroke="#D97706" stroke-width="4"/>
+    <rect x="24" y="16" width="236" height="36" rx="18" fill="#D97706"/>
+    <text x="142" y="40" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">3. UPDATE (Edit)</text>
+    <text x="278" y="41" class="sans" font-size="15.5" font-weight="800" fill="#7C2D12">Changes fields on matching rows!</text>
+
+    <rect x="24" y="64" width="678" height="60" rx="14" fill="#0F172A"/>
+    <text x="42" y="99" class="mono" font-size="14.5" font-weight="800" fill="#F8FAFC"><tspan fill="#FDBA74">UPDATE</tspan> student <tspan fill="#7DD3FC">SET</tspan> class=10, roll=3 <tspan fill="#FDE047">WHERE</tspan> name=<tspan fill="#FCA5A5">'Fardeen Munir'</tspan>;</text>
+
+    <!-- Before / After -->
+    <rect x="24" y="140" width="320" height="74" rx="14" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2"/>
+    <text x="184" y="168" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#991B1B">BEFORE</text>
+    <text x="184" y="196" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#64748B">class=10, roll=1</text>
+
+    <text x="363" y="185" text-anchor="middle" class="sans" font-size="26" font-weight="900" fill="#D97706">→</text>
+
+    <rect x="382" y="140" width="320" height="74" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+    <text x="542" y="168" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#7C2D12">AFTER (UPDATED!)</text>
+    <text x="542" y="196" text-anchor="middle" class="mono" font-size="16" font-weight="900" fill="#92400E">class=10, roll=3 ✓</text>
+  </g>
+
+  <!-- 4. DELETE (Bottom Right) -->
+  <g transform="translate(818, 434)" filter="url(#softSh)">
+    <rect width="726" height="234" rx="26" fill="#FEF2F2" stroke="#DC2626" stroke-width="4"/>
+    <rect x="24" y="16" width="248" height="36" rx="18" fill="#DC2626"/>
+    <text x="148" y="40" text-anchor="middle" class="mono" font-size="18.5" font-weight="900" fill="#FFFFFF">4. DELETE (Remove)</text>
+    <text x="290" y="41" class="sans" font-size="15.5" font-weight="800" fill="#991B1B">Removes ONLY matching rows!</text>
+
+    <rect x="24" y="64" width="678" height="60" rx="14" fill="#0F172A"/>
+    <text x="42" y="99" class="mono" font-size="16.5" font-weight="800" fill="#F8FAFC"><tspan fill="#FCA5A5">DELETE FROM</tspan> student <tspan fill="#FDE047">WHERE</tspan> name = <tspan fill="#86EFAC">'Fardeen Munir'</tspan>;</text>
+
+    <!-- Red warning bar -->
+    <rect x="24" y="140" width="678" height="74" rx="14" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+    <text x="363" y="170" text-anchor="middle" class="sans" font-size="18.5" font-weight="900" fill="#991B1B">⚠  NEVER forget WHERE on DELETE or UPDATE!</text>
+    <text x="363" y="198" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" fill="#7F1D1D">Without WHERE, EVERY row in the table gets wiped or overwritten!</text>
+  </g>
+
+  <text x="800" y="704" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#64748B">Tip: Always wrap text values in single quotes (e.g., 'morning', 'Fardeen Munir'); numbers need no quotes.</text>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="320" height="40" rx="20" fill="#06437A"/>
+    <text x="188" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">What Does CRUD Mean?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Create (INSERT), Read (SELECT), Update (UPDATE), Delete</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">(DELETE) — these four words power nearly every app on Earth!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19" font-weight="700" fill="#111827">Always add WHERE to UPDATE &amp; DELETE!</text>
+  </g>
+</svg>

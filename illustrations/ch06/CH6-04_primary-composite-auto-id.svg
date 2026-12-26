@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    </style>
+    <filter id="softSh" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#06437A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="44" y="28" width="112" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#06437A">CH6-04</text>
+  <rect x="1332" y="28" width="224" height="32" rx="16" fill="#EAF5FE" stroke="#93C5FD" stroke-width="2"/>
+  <text x="1444" y="49" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#06437A">Ch 6 · §6.2.2 (pp. 201–202)</text>
+
+  <g filter="url(#softSh)"><rect x="295" y="20" width="1010" height="74" rx="37" fill="#06437A"/></g>
+  <text x="800" y="70" text-anchor="middle" class="sans" font-size="35" font-weight="800" fill="#FFFFFF">Primary Key, Composite Key &amp; Auto-ID</text>
+  <text x="800" y="129" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#0C2340">Every row needs a unique fingerprint — never two citizens or rows with the same ID!</text>
+
+  <!-- ==================== 3 PANELS ==================== -->
+  <!-- Panel 1: Why a Primary Key? (NID Card Mockup) -->
+  <g transform="translate(56, 186)" filter="url(#softSh)">
+    <rect width="474" height="498" rx="28" fill="#EAF5FE" stroke="#3B8ED0" stroke-width="4"/>
+    <rect x="77" y="-22" width="320" height="44" rx="22" fill="#1565C0"/>
+    <text x="237" y="7" text-anchor="middle" class="sans" font-size="20.5" font-weight="900" fill="#FFFFFF">1. Primary Key (PK)</text>
+
+    <!-- Stylized NID Card Mockup -->
+    <g transform="translate(42, 54)">
+      <rect width="390" height="222" rx="20" fill="#FFFFFF" stroke="#06437A" stroke-width="3.5"/>
+      <rect width="390" height="46" rx="18" fill="#2E6B24"/>
+      <text x="195" y="30" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#FFFFFF">BANGLADESH · NATIONAL ID (NID)</text>
+      <!-- Avatar box -->
+      <rect x="22" y="64" width="84" height="96" rx="12" fill="#DFF0C9" stroke="#6EA845" stroke-width="2.5"/>
+      <circle cx="64" cy="96" r="18" fill="#2E6B24"/>
+      <path d="M36,150 Q64,120 92,150 Z" fill="#2E6B24"/>
+      <!-- Details -->
+      <text x="126" y="88" class="sans" font-size="15" font-weight="800" fill="#64748B">NAME</text>
+      <text x="126" y="112" class="sans" font-size="20" font-weight="900" fill="#0C2340">Rahim Uddin</text>
+      <text x="126" y="142" class="sans" font-size="14" font-weight="800" fill="#64748B">NID NUMBER (UNIQUE!)</text>
+      <rect x="122" y="150" width="246" height="46" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+      <text x="245" y="182" text-anchor="middle" class="mono" font-size="20" font-weight="900" fill="#92400E">🔑 1998 2691 0421</text>
+    </g>
+
+    <rect x="42" y="304" width="390" height="162" rx="20" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2.5"/>
+    <text x="237" y="346" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#06437A">2 Golden Rules of PK:</text>
+    <text x="237" y="388" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#2E6B24">✓ UNIQUE — no duplicates</text>
+    <text x="237" y="424" text-anchor="middle" class="sans" font-size="18.5" font-weight="800" fill="#2E6B24">✓ NOT NULL — never blank</text>
+    <text x="237" y="454" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#64748B">Roll alone clashes across Class 9 &amp; 10!</text>
+  </g>
+
+  <!-- Panel 2: Composite Key -->
+  <g transform="translate(563, 186)" filter="url(#softSh)">
+    <rect width="474" height="498" rx="28" fill="#E3DDF6" stroke="#8470BF" stroke-width="4"/>
+    <rect x="77" y="-22" width="320" height="44" rx="22" fill="#5B21B6"/>
+    <text x="237" y="7" text-anchor="middle" class="sans" font-size="20.5" font-weight="900" fill="#FFFFFF">2. Composite Key</text>
+
+    <text x="237" y="64" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#2E1065">Combine columns when 1 isn't unique!</text>
+
+    <!-- 3 Combined Key Badges -->
+    <g transform="translate(42, 92)" text-anchor="middle">
+      <rect x="0" y="0" width="114" height="66" rx="16" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="57" y="29" class="sans" font-size="14" font-weight="800" fill="#64748B">Class</text>
+      <text x="57" y="53" class="mono" font-size="22" font-weight="900" fill="#2E1065">10</text>
+
+      <text x="126" y="42" class="sans" font-size="28" font-weight="900" fill="#5B21B6">+</text>
+
+      <rect x="138" y="0" width="114" height="66" rx="16" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="195" y="29" class="sans" font-size="14" font-weight="800" fill="#64748B">Section</text>
+      <text x="195" y="53" class="mono" font-size="22" font-weight="900" fill="#2E1065">'A'</text>
+
+      <text x="264" y="42" class="sans" font-size="28" font-weight="900" fill="#5B21B6">+</text>
+
+      <rect x="276" y="0" width="114" height="66" rx="16" fill="#FFFFFF" stroke="#5B21B6" stroke-width="3"/>
+      <text x="333" y="29" class="sans" font-size="14" font-weight="800" fill="#64748B">Roll</text>
+      <text x="333" y="53" class="mono" font-size="22" font-weight="900" fill="#2E1065">1</text>
+    </g>
+
+    <!-- Mini comparison table -->
+    <g transform="translate(38, 198)" class="mono" font-size="16.5" font-weight="800" text-anchor="middle">
+      <rect width="398" height="44" rx="12" fill="#5B21B6"/>
+      <text x="72" y="28" fill="#FFFFFF">Class</text><text x="166" y="28" fill="#FFFFFF">Sec</text><text x="246" y="28" fill="#FFFFFF">Roll</text><text x="336" y="28" fill="#FFFFFF">Unique?</text>
+
+      <rect y="52" width="398" height="48" rx="10" fill="#FFFFFF"/><text x="72" y="82" fill="#2E1065">9</text><text x="166" y="82" fill="#2E1065">A</text><text x="246" y="82" fill="#DC2626">1</text><text x="336" y="82" fill="#2E6B24">9-A-1 ✓</text>
+      <rect y="108" width="398" height="48" rx="10" fill="#FFFFFF"/><text x="72" y="138" fill="#2E1065">10</text><text x="166" y="138" fill="#2E1065">A</text><text x="246" y="138" fill="#DC2626">1</text><text x="336" y="138" fill="#2E6B24">10-A-1 ✓</text>
+      <rect y="164" width="398" height="48" rx="10" fill="#FFFFFF"/><text x="72" y="194" fill="#2E1065">10</text><text x="166" y="194" fill="#2E1065">B</text><text x="246" y="194" fill="#DC2626">1</text><text x="336" y="194" fill="#2E6B24">10-B-1 ✓</text>
+    </g>
+
+    <rect x="42" y="428" width="390" height="44" rx="18" fill="#5B21B6"/>
+    <text x="237" y="456" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#FFFFFF">Roll=1 repeats, combo NEVER repeats!</text>
+  </g>
+
+  <!-- Panel 3: Auto-Increment id -->
+  <g transform="translate(1070, 186)" filter="url(#softSh)">
+    <rect width="474" height="498" rx="28" fill="#F0FDF4" stroke="#6EA845" stroke-width="4"/>
+    <rect x="67" y="-22" width="340" height="44" rx="22" fill="#2E6B24"/>
+    <text x="237" y="7" text-anchor="middle" class="sans" font-size="20.5" font-weight="900" fill="#FFFFFF">3. Auto-Increment id</text>
+
+    <text x="237" y="64" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#1E4A16">Let SQLite count 1, 2, 3, 4 automatically!</text>
+
+    <!-- SQL badge -->
+    <rect x="34" y="88" width="406" height="58" rx="16" fill="#0F172A"/>
+    <text x="237" y="123" text-anchor="middle" class="mono" font-size="16" font-weight="900" fill="#86EFAC">id INTEGER PRIMARY KEY AUTOINCREMENT</text>
+
+    <!-- Auto table rows -->
+    <g transform="translate(42, 178)" class="mono" font-size="18.5" font-weight="900" text-anchor="middle">
+      <rect width="390" height="44" rx="12" fill="#2E6B24"/>
+      <text x="80" y="28" fill="#FFFFFF">🔑 id</text><text x="256" y="28" fill="#FFFFFF">Student Name</text>
+
+      <rect y="54" width="390" height="48" rx="10" fill="#FFFFFF" stroke="#6EA845" stroke-width="2"/><text x="80" y="84" fill="#D97706">1</text><text x="256" y="84" class="sans" fill="#1E4A16">Mijanur Rahman</text>
+      <rect y="110" width="390" height="48" rx="10" fill="#FFFFFF" stroke="#6EA845" stroke-width="2"/><text x="80" y="140" fill="#D97706">2</text><text x="256" y="140" class="sans" fill="#1E4A16">Mosharraf Hossain</text>
+      <rect y="166" width="390" height="48" rx="10" fill="#FFFFFF" stroke="#6EA845" stroke-width="2"/><text x="80" y="196" fill="#D97706">3</text><text x="256" y="196" class="sans" fill="#1E4A16">Sourav Das</text>
+      <rect y="222" width="390" height="48" rx="10" fill="#DCFCE7" stroke="#2E6B24" stroke-width="3" stroke-dasharray="6 4"/><text x="80" y="252" fill="#2E6B24">4 ←</text><text x="256" y="252" class="sans" font-size="16" fill="#2E6B24">next row gets 4 auto!</text>
+    </g>
+  </g>
+
+  <!-- ==================== 2-PART BOTTOM BAR ==================== -->
+  <g transform="translate(42, 730)">
+    <rect width="1516" height="146" rx="26" fill="#EAF5FE" stroke="#2D82C9" stroke-width="3.5"/>
+    <rect x="28" y="18" width="356" height="40" rx="20" fill="#06437A"/>
+    <text x="206" y="45" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">Why Need a Primary Key?</text>
+    <text x="28" y="88" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">Two students can share a name or roll across classes —</text>
+    <text x="28" y="118" class="sans" font-size="21.5" font-weight="600" fill="#0C2340">a Primary Key guarantees you always update the exact right row!</text>
+
+    <line x1="916" y1="22" x2="916" y2="124" stroke="#1565C0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="944" y="17" width="544" height="112" rx="22" fill="#FFD84D"/>
+    <g transform="translate(972, 34)">
+      <g stroke="#0C2340" stroke-width="4" stroke-linecap="round">
+        <line x1="40" y1="4" x2="40" y2="13"/><line x1="16" y1="14" x2="22" y2="20"/>
+        <line x1="64" y1="14" x2="58" y2="20"/><line x1="8" y1="36" x2="16" y2="36"/><line x1="72" y1="36" x2="64" y2="36"/>
+      </g>
+      <path d="M40,17 C27,17 20,26 20,37 C20,45 25,51 29,56 L51,56 C55,51 60,45 60,37 C60,26 53,17 40,17 Z" fill="#FFE57F" stroke="#0C2340" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M35,56 L35,42 Q40,35 45,42 L45,56" fill="none" stroke="#0C2340" stroke-width="3"/>
+      <rect x="30" y="56" width="20" height="8" rx="3" fill="#CBD5E1" stroke="#0C2340" stroke-width="3.5"/>
+      <rect x="33" y="64" width="14" height="7" rx="3.5" fill="#94A3B8" stroke="#0C2340" stroke-width="3.5"/>
+    </g>
+    <text x="1076" y="60" class="sans" font-size="27" font-weight="900" fill="#0C2340">Remember:</text>
+    <text x="1076" y="92" class="sans" font-size="19.5" font-weight="700" fill="#111827">Primary Key = UNIQUE &amp; NOT NULL!</text>
+  </g>
+</svg>
