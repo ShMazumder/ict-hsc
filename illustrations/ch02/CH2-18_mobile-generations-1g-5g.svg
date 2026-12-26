@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-18</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1312" y="28" width="240" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1432" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.4.1  (pp. 57–59)</text>
+
+  <text x="48" y="98" class="sans title">Evolution of Mobile Generations: 1G to 5G</text>
+  <text x="48" y="124" class="sans subtitle">40+ years of cellular leaps — from bulky analog brick phones to ultra-fast 4K streaming &amp; massive IoT!</text>
+
+  <!-- ==================== 5 ASCENDING GENERATION COLUMNS ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="1504" height="532" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- 1G (shortest card, sits on bottom baseline y=496) -->
+    <g transform="translate(32, 212)">
+      <rect width="272" height="284" rx="16" fill="#F8FAFC" stroke="#64748B" stroke-width="2.2"/>
+      <rect width="272" height="54" rx="16" fill="#475569"/><rect y="36" width="272" height="18" fill="#475569"/>
+      <text x="136" y="34" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#FFFFFF">1G</text>
+      <text x="136" y="49" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#CBD5E1">1979 – 1990</text>
+      <!-- Brick phone silhouette -->
+      <rect x="120" y="68" width="32" height="60" rx="4" fill="#334155"/>
+      <line x1="136" y1="68" x2="136" y2="58" stroke="#334155" stroke-width="3"/>
+      <rect x="125" y="76" width="22" height="14" rx="2" fill="#94A3B8"/>
+      <g font-family="sans-serif" text-anchor="middle">
+        <text x="136" y="156" font-size="14.5" font-weight="900" fill="#0F2A56">Analog Voice Only</text>
+        <rect x="52" y="168" width="168" height="24" rx="12" fill="#E2E8F0"/>
+        <text x="136" y="184" class="mono" font-size="11.5" font-weight="900" fill="#334155">AMPS / TACS</text>
+        <text x="136" y="216" font-size="12" fill="#475569">• No SMS, no Internet</text>
+        <text x="136" y="236" font-size="12" fill="#475569">• Heavy brick phone</text>
+        <text x="136" y="256" font-size="12" fill="#475569">• Poor call security</text>
+      </g>
+    </g>
+
+    <!-- 2G -->
+    <g transform="translate(324, 170)">
+      <rect width="272" height="326" rx="16" fill="#EFF6FF" stroke="#0EA5E9" stroke-width="2.2"/>
+      <rect width="272" height="54" rx="16" fill="#0EA5E9"/><rect y="36" width="272" height="18" fill="#0EA5E9"/>
+      <text x="136" y="34" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#FFFFFF">2G</text>
+      <text x="136" y="49" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#E0F2FE">1991 – 2000</text>
+      <!-- Feature phone -->
+      <rect x="116" y="72" width="40" height="68" rx="8" fill="#0369A1"/>
+      <rect x="122" y="80" width="28" height="24" rx="3" fill="#BAE6FD"/>
+      <g fill="#E0F2FE">
+        <circle cx="126" cy="116" r="2.5"/><circle cx="136" cy="116" r="2.5"/><circle cx="146" cy="116" r="2.5"/>
+        <circle cx="126" cy="126" r="2.5"/><circle cx="136" cy="126" r="2.5"/><circle cx="146" cy="126" r="2.5"/>
+      </g>
+      <g text-anchor="middle">
+        <text x="136" y="170" class="sans" font-size="14.5" font-weight="900" fill="#0369A1">Digital Voice &amp; SMS</text>
+        <rect x="52" y="182" width="168" height="24" rx="12" fill="#BAE6FD"/>
+        <text x="136" y="198" class="mono" font-size="11.5" font-weight="900" fill="#0369A1">GSM / CDMA</text>
+        <text x="136" y="232" class="sans" font-size="12" fill="#334155">• Encrypted digital calls</text>
+        <text x="136" y="252" class="sans" font-size="12" fill="#334155">• SMS, MMS &amp; SIM cards</text>
+        <text x="136" y="272" class="sans" font-size="12" fill="#334155">• International roaming</text>
+        <text x="136" y="294" class="mono" font-size="11" font-weight="800" fill="#0284C7">Speed: ~64–384 kbps</text>
+      </g>
+    </g>
+
+    <!-- 3G -->
+    <g transform="translate(616, 128)">
+      <rect width="272" height="368" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+      <rect width="272" height="54" rx="16" fill="#0D9488"/><rect y="36" width="272" height="18" fill="#0D9488"/>
+      <text x="136" y="34" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#FFFFFF">3G</text>
+      <text x="136" y="49" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#CCFBF1">2001 – 2008</text>
+      <!-- Early smartphone -->
+      <rect x="114" y="76" width="44" height="74" rx="8" fill="#0F766E"/>
+      <rect x="119" y="83" width="34" height="52" rx="4" fill="#99F6E4"/>
+      <circle cx="136" cy="142" r="3" fill="#FFFFFF"/>
+      <g text-anchor="middle">
+        <text x="136" y="184" class="sans" font-size="14.5" font-weight="900" fill="#0F766E">Mobile Web &amp; Video</text>
+        <rect x="34" y="196" width="204" height="24" rx="12" fill="#CCFBF1"/>
+        <text x="136" y="212" class="mono" font-size="11.5" font-weight="900" fill="#0F766E">UMTS / HSPA (Packet)</text>
+        <text x="136" y="246" class="sans" font-size="12" fill="#334155">• Packet-switched data</text>
+        <text x="136" y="266" class="sans" font-size="12" fill="#334155">• Browsing &amp; app stores</text>
+        <text x="136" y="286" class="sans" font-size="12" fill="#334155">• First video calling</text>
+        <text x="136" y="308" class="mono" font-size="11.5" font-weight="900" fill="#0D9488">Speed: ~2+ Mbps</text>
+        <text x="136" y="338" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Fixed typo: "Packet" not "Package"</text>
+      </g>
+    </g>
+
+    <!-- 4G -->
+    <g transform="translate(908, 84)">
+      <rect width="272" height="412" rx="16" fill="#FFF7ED" stroke="#F97316" stroke-width="2.2"/>
+      <rect width="272" height="54" rx="16" fill="#F97316"/><rect y="36" width="272" height="18" fill="#F97316"/>
+      <text x="136" y="34" text-anchor="middle" class="mono" font-size="26" font-weight="900" fill="#FFFFFF">4G</text>
+      <text x="136" y="49" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFEDD5">2009 – 2020</text>
+      <!-- Modern full-screen phone -->
+      <rect x="112" y="80" width="48" height="82" rx="9" fill="#0F2A56"/>
+      <rect x="116" y="85" width="40" height="72" rx="5" fill="#FDBA74"/>
+      <polygon points="131,113 131,129 144,121" fill="#C2410C"/>
+      <g text-anchor="middle">
+        <text x="136" y="198" class="sans" font-size="14.5" font-weight="900" fill="#C2410C">All-IP HD Streaming</text>
+        <rect x="52" y="210" width="168" height="24" rx="12" fill="#FFEDD5"/>
+        <text x="136" y="226" class="mono" font-size="11.5" font-weight="900" fill="#C2410C">LTE / WiMax</text>
+        <text x="136" y="262" class="sans" font-size="12" fill="#334155">• True all-IP network</text>
+        <text x="136" y="282" class="sans" font-size="12" fill="#334155">• HD movies &amp; live gaming</text>
+        <text x="136" y="302" class="sans" font-size="12" fill="#334155">• Ride-sharing &amp; cloud apps</text>
+        <text x="136" y="324" class="sans" font-size="12" fill="#334155">• Low latency voice (VoLTE)</text>
+        <text x="136" y="356" class="mono" font-size="12" font-weight="900" fill="#EA580C">100 Mbps – 1 Gbps</text>
+      </g>
+    </g>
+
+    <!-- 5G (tallest hero card!) -->
+    <g transform="translate(1200, 38)">
+      <rect width="272" height="458" rx="16" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+      <rect width="272" height="58" rx="16" fill="#7C3AED"/><rect y="38" width="272" height="20" fill="#7C3AED"/>
+      <text x="136" y="36" text-anchor="middle" class="mono" font-size="28" font-weight="900" fill="#FFFFFF">5G ★</text>
+      <text x="136" y="51" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#EDE9FE">2020 – Present</text>
+      <!-- Signal rays + smart hub icon -->
+      <circle cx="136" cy="118" r="24" fill="#7C3AED" opacity="0.35"/>
+      <circle cx="136" cy="118" r="14" fill="#38BDF8"/>
+      <circle cx="136" cy="118" r="6" fill="#FFFFFF"/>
+      <path d="M104,96 A44,44 0 0,0 104,140 M168,96 A44,44 0 0,1 168,140" fill="none" stroke="#86EFAC" stroke-width="3" stroke-linecap="round"/>
+      <g text-anchor="middle">
+        <text x="136" y="182" class="sans" font-size="15.5" font-weight="900" fill="#FFFFFF">Ultra-Fast &amp; IoT Era</text>
+        <rect x="34" y="196" width="204" height="26" rx="13" fill="#1E3A8A" stroke="#7DD3FC"/>
+        <text x="136" y="214" class="mono" font-size="11.5" font-weight="900" fill="#7DD3FC">5G NR / MIMO / WWWW</text>
+        <text x="136" y="252" class="sans" font-size="12.5" fill="#E2E8F0">• 4K / 8K live video &amp; VR</text>
+        <text x="136" y="274" class="sans" font-size="12.5" fill="#E2E8F0">• Smart cities &amp; self-driving</text>
+        <text x="136" y="296" class="sans" font-size="12.5" fill="#E2E8F0">• Massive IoT sensors</text>
+        <text x="136" y="318" class="sans" font-size="12.5" fill="#E2E8F0">• Remote robotic surgery</text>
+        <text x="136" y="340" class="sans" font-size="12.5" fill="#E2E8F0">• ~1 ms ultra-low delay</text>
+        <rect x="30" y="376" width="212" height="44" rx="12" fill="#16A34A"/>
+        <text x="136" y="403" class="mono" font-size="14" font-weight="900" fill="#FFFFFF">Up to 10+ Gbps!</text>
+      </g>
+    </g>
+
+    <!-- Bottom timeline header -->
+    <text x="752" y="516" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#64748B">
+      TIME →   Every ~10 years brings a brand-new jump in speed, lower delay &amp; smarter connected devices!
+    </text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Each <tspan font-weight="700">"G"</tspan> (generation) upgrades radio antennas,</text>
+    <text x="20" y="90" class="sans ep-txt">frequency bands, and switching technology —</text>
+    <text x="20" y="112" class="sans ep-txt">moving from analog circuits (1G) to digital</text>
+    <text x="20" y="134" class="sans ep-txt">packets (3G) to pure high-speed IP waves (4G/5G).</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Downloading a 2-hour HD movie could take</text>
+    <text x="527" y="90" class="sans ep-txt"><tspan font-weight="700">hours on 2G/3G</tspan>, a few <tspan font-weight="700">minutes on 4G LTE</tspan>,</text>
+    <text x="527" y="112" class="sans ep-txt">and just <tspan font-weight="700">a few seconds on 5G</tspan> — unlocking</text>
+    <text x="527" y="134" class="sans ep-txt">live VR and smart traffic networks!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">1G Voice · 2G SMS · 3G Web · 4G HD · 5G IoT.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">3G introduced HSPA (High Speed Packet Access).</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">5G uses MIMO antennas for gigabit wireless speed!</text>
+  </g>
+</svg>

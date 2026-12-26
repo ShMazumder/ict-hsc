@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2A56"/><stop offset="42%" stop-color="#1E40AF"/><stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F97316"/>
+    </marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-13</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.2.2  (p. 52)</text>
+
+  <text x="48" y="98" class="sans title">Radio Waves &amp; Ionosphere Reflection</text>
+  <text x="48" y="124" class="sans subtitle">How radio broadcasts reach far beyond the horizon — hugging Earth's curve and bouncing off the upper atmosphere!</text>
+
+  <!-- ==================== MAIN SCENE PANEL ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="1504" height="444" rx="18" fill="url(#skyG)" stroke="#0F2A56" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- Translucent Ionosphere Arc -->
+    <path d="M0,120 Q752,-42 1504,120 L1504,166 Q752,6 0,166 Z" fill="#7DD3FC" opacity="0.28"/>
+    <path d="M0,120 Q752,-42 1504,120" fill="none" stroke="#BAE6FD" stroke-width="2.5" stroke-dasharray="10 6"/>
+    <rect x="572" y="24" width="360" height="36" rx="18" fill="#0F2A56" stroke="#7DD3FC" stroke-width="2"/>
+    <text x="752" y="47" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#7DD3FC">IONOSPHERE  (Charged Atmospheric Layer)</text>
+
+    <!-- Curved Earth Horizon -->
+    <path d="M0,368 Q752,226 1504,368 L1504,444 L0,444 Z" fill="#16A34A"/>
+    <path d="M0,368 Q752,226 1504,368" fill="none" stroke="#86EFAC" stroke-width="4"/>
+    <!-- Little Hill obstructing direct line -->
+    <path d="M510,318 Q620,256 710,308 Z" fill="#15803D"/>
+
+    <!-- Sky Wave (Orange, bounces off Ionosphere!) -->
+    <polyline fill="none" stroke="#F97316" stroke-width="5" stroke-dasharray="12 7"
+      points="212,248 752,78 1280,248" marker-end="url(#arrSky)"/>
+    <circle cx="752" cy="78" r="10" fill="#FED7AA" stroke="#F97316" stroke-width="3"/>
+    <rect x="338" y="128" width="212" height="32" rx="10" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+    <text x="444" y="149" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#C2410C">Sky Wave (Long-Range!)</text>
+
+    <!-- Ground / Surface Wave (Green hugging Earth!) -->
+    <path d="M214,296 Q430,270 598,284" fill="none" stroke="#4ADE80" stroke-width="4.5" stroke-dasharray="9 6" marker-end="url(#arrGrn)"/>
+    <rect x="292" y="316" width="224" height="32" rx="10" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+    <text x="404" y="337" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#15803D">Ground / Surface Wave</text>
+
+    <!-- Direct Space Wave (Sky blue, short range stopped by horizon) -->
+    <line x1="216" y1="264" x2="544" y2="278" stroke="#38BDF8" stroke-width="3.5"/>
+    <rect x="308" y="216" width="206" height="30" rx="10" fill="#0F2A56" stroke="#38BDF8" stroke-width="1.8"/>
+    <text x="411" y="235" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#7DD3FC">Direct Wave (Short hop)</text>
+
+    <!-- Left Transmitter Tower -->
+    <g transform="translate(180, 232)">
+      <polygon points="24,114 32,20 40,114" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+      <line x1="26" y1="84" x2="38" y2="84" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="28" y1="54" x2="36" y2="54" stroke="#FFFFFF" stroke-width="3"/>
+      <circle cx="32" cy="16" r="8" fill="#F97316" stroke="#FFFFFF" stroke-width="2.5"/>
+      <circle cx="32" cy="16" r="18" fill="none" stroke="#FDBA74" stroke-width="2" stroke-dasharray="4 4"/>
+      <rect x="-54" y="122" width="172" height="38" rx="10" fill="#0F2A56"/>
+      <text x="32" y="146" text-anchor="middle" class="sans" font-size="12.5" font-weight="900" fill="#FFFFFF">Transmitter Tower</text>
+    </g>
+
+    <!-- Right Receiver Antenna (beyond hill & horizon!) -->
+    <g transform="translate(1258, 232)">
+      <polygon points="24,114 32,24 40,114" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+      <line x1="16" y1="30" x2="48" y2="30" stroke="#7DD3FC" stroke-width="3.5"/>
+      <circle cx="32" cy="20" r="8" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2.5"/>
+      <rect x="-66" y="122" width="196" height="38" rx="10" fill="#0F2A56"/>
+      <text x="32" y="146" text-anchor="middle" class="sans" font-size="12.5" font-weight="900" fill="#FFFFFF">Distant Receiver</text>
+    </g>
+
+    <!-- Horizon label -->
+    <rect x="662" y="346" width="180" height="30" rx="15" fill="#0F2A56" opacity="0.85"/>
+    <text x="752" y="366" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#86EFAC">Earth's Curvature</text>
+  </g>
+
+  <!-- ==================== SPEC STRIP ==================== -->
+  <g transform="translate(48, 614)">
+    <rect width="1504" height="72" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <g transform="translate(36, 17)" class="sans" font-size="13.5" font-weight="800">
+      <rect x="0" y="0" width="320" height="38" rx="10" fill="#E0F2FE"/>
+      <text x="160" y="24" text-anchor="middle" fill="#0369A1">Frequency: <tspan class="mono">10 kHz – 1 GHz</tspan></text>
+
+      <rect x="348" y="0" width="340" height="38" rx="10" fill="#CCFBF1"/>
+      <text x="518" y="24" text-anchor="middle" fill="#0F766E">Wavelength (λ): <tspan class="mono">30 km – 30 cm</tspan></text>
+
+      <rect x="716" y="0" width="324" height="38" rx="10" fill="#FFEDD5"/>
+      <text x="878" y="24" text-anchor="middle" fill="#C2410C">Best Antenna Size: <tspan class="mono">≈ ¼ λ</tspan></text>
+
+      <rect x="1068" y="0" width="364" height="38" rx="10" fill="#EDE9FE"/>
+      <text x="1250" y="24" text-anchor="middle" fill="#6D28D9">Omnidirectional · Passes walls ✓</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Radio waves spread in all directions and easily</text>
+    <text x="20" y="90" class="sans ep-txt">pass through walls. Lower frequencies bend along</text>
+    <text x="20" y="112" class="sans ep-txt">Earth's curve or bounce off the <tspan font-weight="700">ionosphere</tspan> like</text>
+    <text x="20" y="134" class="sans ep-txt">a sky-high mirror — reaching hundreds of kilometers!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">That's why <tspan font-weight="700">AM radio stations</tspan> can be heard</text>
+    <text x="527" y="90" class="sans ep-txt">across entire countries at night (clearer ionosphere</text>
+    <text x="527" y="112" class="sans ep-txt">bounce!) and why FM radio reaches inside your</text>
+    <text x="527" y="134" class="sans ep-txt">house without pointing an antenna at the tower.</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Radio bends around hills &amp; passes walls.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Ionosphere reflection enables over-the-horizon reach.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Next: Straight-line Microwaves (CH2-14)!</text>
+  </g>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-16</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.3.2  (p. 54)</text>
+
+  <text x="48" y="98" class="sans title">Bluetooth Piconet &amp; Scatternet</text>
+  <text x="48" y="124" class="sans subtitle">One piconet holds at most 8 active devices (1 Master + 7 Slaves) — link two together via a bridge device to form a Scatternet!</text>
+
+  <!-- ==================== MAIN DIAGRAM CARD ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="1504" height="532" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- Spanning Scatternet Banner -->
+    <rect x="432" y="24" width="640" height="44" rx="22" fill="#0F2A56"/>
+    <text x="752" y="51" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#FFFFFF">
+      <tspan fill="#7DD3FC">Piconet A</tspan>  +  <tspan fill="#C4B5FD">Piconet B</tspan>  =  <tspan fill="#86EFAC">Scatternet</tspan>  (linked by Bridge Node!)
+    </text>
+
+    <!-- PICONET A (left oval centered at 440, 300) -->
+    <ellipse cx="440" cy="306" rx="356" ry="200" fill="#EFF6FF" fill-opacity="0.7" stroke="#0EA5E9" stroke-width="3.5" stroke-dasharray="12 8"/>
+    <rect x="292" y="88" width="212" height="36" rx="18" fill="#0EA5E9"/>
+    <text x="398" y="111" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#FFFFFF">PICONET A  (8 devices)</text>
+
+    <!-- PICONET B (right oval centered at 1064, 306) -->
+    <ellipse cx="1064" cy="306" rx="356" ry="200" fill="#F5F3FF" fill-opacity="0.7" stroke="#7C3AED" stroke-width="3.5" stroke-dasharray="12 8"/>
+    <rect x="1000" y="88" width="212" height="36" rx="18" fill="#7C3AED"/>
+    <text x="1106" y="111" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#FFFFFF">PICONET B  (6 devices)</text>
+
+    <!-- Links inside Piconet A (Master at 420, 306) -->
+    <g stroke="#0EA5E9" stroke-width="3">
+      <line x1="420" y1="306" x2="220" y2="210"/>
+      <line x1="420" y1="306" x2="178" y2="306"/>
+      <line x1="420" y1="306" x2="220" y2="404"/>
+      <line x1="420" y1="306" x2="352" y2="438"/>
+      <line x1="420" y1="306" x2="518" y2="424"/>
+      <line x1="420" y1="306" x2="462" y2="174"/>
+      <!-- Link to Bridge Node (752, 306) -->
+      <line x1="420" y1="306" x2="752" y2="306" stroke="#16A34A" stroke-width="4" stroke-dasharray="8 5"/>
+    </g>
+
+    <!-- Links inside Piconet B (Master at 1084, 306) -->
+    <g stroke="#7C3AED" stroke-width="3">
+      <line x1="1084" y1="306" x2="1042" y2="174"/>
+      <line x1="1084" y1="306" x2="1282" y2="210"/>
+      <line x1="1084" y1="306" x2="1326" y2="306"/>
+      <line x1="1084" y1="306" x2="1248" y2="420"/>
+      <!-- Link to Bridge Node (752, 306) -->
+      <line x1="1084" y1="306" x2="752" y2="306" stroke="#16A34A" stroke-width="4" stroke-dasharray="8 5"/>
+    </g>
+
+    <!-- Piconet A Master -->
+    <circle cx="420" cy="306" r="52" fill="#F97316" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="420" y="302" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#FFFFFF">MASTER</text>
+    <text x="420" y="319" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFEDD5">Controls clock</text>
+
+    <!-- Piconet A Slaves 1..6 -->
+    <g font-family="SF Mono, Menlo, monospace" font-size="12.5" font-weight="900" text-anchor="middle">
+      <circle cx="462" cy="174" r="24" fill="#0D9488" stroke="#FFFFFF" stroke-width="3"/><text x="462" y="179" fill="#FFFFFF">S1</text>
+      <circle cx="220" cy="210" r="24" fill="#0D9488" stroke="#FFFFFF" stroke-width="3"/><text x="220" y="215" fill="#FFFFFF">S2</text>
+      <circle cx="178" cy="306" r="24" fill="#0D9488" stroke="#FFFFFF" stroke-width="3"/><text x="178" y="311" fill="#FFFFFF">S3</text>
+      <circle cx="220" cy="404" r="24" fill="#0D9488" stroke="#FFFFFF" stroke-width="3"/><text x="220" y="409" fill="#FFFFFF">S4</text>
+      <circle cx="352" cy="438" r="24" fill="#0D9488" stroke="#FFFFFF" stroke-width="3"/><text x="352" y="443" fill="#FFFFFF">S5</text>
+      <circle cx="518" cy="424" r="24" fill="#0D9488" stroke="#FFFFFF" stroke-width="3"/><text x="518" y="429" fill="#FFFFFF">S6</text>
+    </g>
+
+    <!-- Piconet B Master -->
+    <circle cx="1084" cy="306" r="52" fill="#F97316" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="1084" y="302" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#FFFFFF">MASTER</text>
+    <text x="1084" y="319" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFEDD5">Controls clock</text>
+
+    <!-- Piconet B Slaves -->
+    <g font-family="SF Mono, Menlo, monospace" font-size="12.5" font-weight="900" text-anchor="middle">
+      <circle cx="1042" cy="174" r="24" fill="#7C3AED" stroke="#FFFFFF" stroke-width="3"/><text x="1042" y="179" fill="#FFFFFF">S1</text>
+      <circle cx="1282" cy="210" r="24" fill="#7C3AED" stroke="#FFFFFF" stroke-width="3"/><text x="1282" y="215" fill="#FFFFFF">S2</text>
+      <circle cx="1326" cy="306" r="24" fill="#7C3AED" stroke="#FFFFFF" stroke-width="3"/><text x="1326" y="311" fill="#FFFFFF">S3</text>
+      <circle cx="1248" cy="420" r="24" fill="#7C3AED" stroke="#FFFFFF" stroke-width="3"/><text x="1248" y="425" fill="#FFFFFF">S4</text>
+    </g>
+
+    <!-- SHARED BRIDGE NODE (S7 for A, S5 for B!) -->
+    <circle cx="752" cy="306" r="36" fill="#16A34A" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="752" y="302" text-anchor="middle" class="sans" font-size="12.5" font-weight="900" fill="#FFFFFF">BRIDGE</text>
+    <text x="752" y="318" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#DCFCE7">S7 / S5</text>
+    <rect x="652" y="362" width="200" height="44" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+    <text x="752" y="381" text-anchor="middle" class="sans" font-size="11.5" font-weight="900" fill="#15803D">Shared Device</text>
+    <text x="752" y="397" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#166534">Relays between both nets</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">In a Bluetooth <tspan font-weight="700">piconet</tspan>, one <tspan font-weight="700">Master</tspan> coordinates</text>
+    <text x="20" y="90" class="sans ep-txt">timing and frequency hopping for up to <tspan font-weight="700">7 active</tspan></text>
+    <text x="20" y="112" class="sans ep-txt"><tspan font-weight="700">Slaves</tspan>. When one device joins two piconets at</text>
+    <text x="20" y="134" class="sans ep-txt">once, it bridges them into a larger <tspan font-weight="700">scatternet</tspan>!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Your <tspan font-weight="700">smartphone (Master)</tspan> linked to your earbuds,</text>
+    <text x="527" y="90" class="sans ep-txt">smartwatch, car audio, and portable speaker</text>
+    <text x="527" y="112" class="sans ep-txt">forms one classic <tspan font-weight="700">piconet</tspan> right around you</text>
+    <text x="527" y="134" class="sans ep-txt">(up to 10 meters in radius)!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">1 Piconet = 1 Master + max 7 Active Slaves.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Total active limit per piconet = 8 devices.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">2+ overlapping piconets = 1 Scatternet!</text>
+  </g>
+</svg>

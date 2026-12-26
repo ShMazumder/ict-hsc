@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-19</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1312" y="28" width="240" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1432" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.5.1–2.5.3  (pp. 60–63)</text>
+
+  <text x="48" y="98" class="sans title">Network Types by Size: PAN, LAN, CAN, MAN &amp; WAN</text>
+  <text x="48" y="124" class="sans subtitle">From 10 meters around your desk all the way up to the entire planet (replaces low-res Fig. 2.25–2.29)!</text>
+
+  <!-- ==================== 5 STEP-UP SCALE CARDS ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="1504" height="456" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- Arrow ruler -->
+    <text x="752" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#0F2A56">
+      INCREASING GEOGRAPHICAL COVERAGE   →
+    </text>
+
+    <!-- PAN -->
+    <g transform="translate(28, 198)">
+      <rect width="272" height="232" rx="16" fill="#EFF6FF" stroke="#0EA5E9" stroke-width="2.5"/>
+      <rect width="272" height="50" rx="16" fill="#0EA5E9"/><rect y="32" width="272" height="18" fill="#0EA5E9"/>
+      <text x="136" y="32" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">PAN</text>
+      <text x="136" y="76" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#0369A1">Personal Area Network</text>
+      <rect x="64" y="90" width="144" height="28" rx="14" fill="#0F2A56"/>
+      <text x="136" y="109" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#7DD3FC">~10 meters</text>
+      <text x="136" y="144" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#334155">Desk / One Person</text>
+      <text x="136" y="168" text-anchor="middle" class="sans" font-size="12" fill="#475569">Phone ↔ earbuds, watch,</text>
+      <text x="136" y="186" text-anchor="middle" class="sans" font-size="12" fill="#475569">laptop (Bluetooth / USB)</text>
+      <text x="136" y="214" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#0284C7">PRIVATE</text>
+    </g>
+
+    <!-- LAN -->
+    <g transform="translate(322, 162)">
+      <rect width="272" height="268" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+      <rect width="272" height="50" rx="16" fill="#0D9488"/><rect y="32" width="272" height="18" fill="#0D9488"/>
+      <text x="136" y="32" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">LAN</text>
+      <text x="136" y="76" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#0F766E">Local Area Network</text>
+      <rect x="64" y="90" width="144" height="28" rx="14" fill="#0F2A56"/>
+      <text x="136" y="109" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#5EEAD4">≤ 1 km</text>
+      <text x="136" y="148" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#334155">Home / Lab / Office</text>
+      <text x="136" y="174" text-anchor="middle" class="sans" font-size="12" fill="#475569">Connects PCs, printers &amp;</text>
+      <text x="136" y="192" text-anchor="middle" class="sans" font-size="12" fill="#475569">switches inside 1 building</text>
+      <text x="136" y="210" text-anchor="middle" class="sans" font-size="12" fill="#475569">(Ethernet / Wi-Fi)</text>
+      <text x="136" y="248" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#0F766E">PRIVATE</text>
+    </g>
+
+    <!-- CAN -->
+    <g transform="translate(616, 126)">
+      <rect width="272" height="304" rx="16" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.5"/>
+      <rect width="272" height="50" rx="16" fill="#16A34A"/><rect y="32" width="272" height="18" fill="#16A34A"/>
+      <text x="136" y="32" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">CAN</text>
+      <text x="136" y="76" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#15803D">Campus Area Network</text>
+      <rect x="64" y="90" width="144" height="28" rx="14" fill="#0F2A56"/>
+      <text x="136" y="109" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#86EFAC">1 – 5 km</text>
+      <text x="136" y="154" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#334155">University / Hospital</text>
+      <text x="136" y="182" text-anchor="middle" class="sans" font-size="12" fill="#475569">Links multiple nearby</text>
+      <text x="136" y="200" text-anchor="middle" class="sans" font-size="12" fill="#475569">department buildings &amp;</text>
+      <text x="136" y="218" text-anchor="middle" class="sans" font-size="12" fill="#475569">dorm LANs via fiber</text>
+      <text x="136" y="284" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#15803D">PRIVATE</text>
+    </g>
+
+    <!-- MAN -->
+    <g transform="translate(910, 90)">
+      <rect width="272" height="340" rx="16" fill="#FFF7ED" stroke="#F97316" stroke-width="2.5"/>
+      <rect width="272" height="50" rx="16" fill="#F97316"/><rect y="32" width="272" height="18" fill="#F97316"/>
+      <text x="136" y="32" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">MAN</text>
+      <text x="136" y="76" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#C2410C">Metropolitan Area Net</text>
+      <rect x="64" y="90" width="144" height="28" rx="14" fill="#0F2A56"/>
+      <text x="136" y="109" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#FDBA74">≤ 50 km</text>
+      <text x="136" y="160" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#334155">Entire City / Town</text>
+      <text x="136" y="190" text-anchor="middle" class="sans" font-size="12" fill="#475569">Connects bank branches,</text>
+      <text x="136" y="208" text-anchor="middle" class="sans" font-size="12" fill="#475569">city offices &amp; cable TV</text>
+      <text x="136" y="226" text-anchor="middle" class="sans" font-size="12" fill="#475569">across a metro area</text>
+      <text x="136" y="244" text-anchor="middle" class="sans" font-size="12" fill="#475569">(Fiber / WiMax)</text>
+      <text x="136" y="318" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#C2410C">SHARED / PRIVATE</text>
+    </g>
+
+    <!-- WAN -->
+    <g transform="translate(1204, 54)">
+      <rect width="272" height="376" rx="16" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+      <rect width="272" height="50" rx="16" fill="#7C3AED"/><rect y="32" width="272" height="18" fill="#7C3AED"/>
+      <text x="136" y="32" text-anchor="middle" class="mono" font-size="22" font-weight="900" fill="#FFFFFF">WAN</text>
+      <text x="136" y="76" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#C4B5FD">Wide Area Network</text>
+      <rect x="44" y="92" width="184" height="30" rx="15" fill="#7C3AED"/>
+      <text x="136" y="112" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#FFFFFF">Country → World!</text>
+      <!-- Mini globe icon -->
+      <circle cx="136" cy="176" r="32" fill="#0EA5E9" opacity="0.28" stroke="#38BDF8" stroke-width="2.5"/>
+      <ellipse cx="136" cy="176" rx="14" ry="32" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+      <line x1="104" y1="176" x2="168" y2="176" stroke="#38BDF8" stroke-width="1.8"/>
+      <text x="136" y="238" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">Countries &amp; Continents</text>
+      <text x="136" y="264" text-anchor="middle" class="sans" font-size="12" fill="#CBD5E1">Links LANs/MANs via</text>
+      <text x="136" y="282" text-anchor="middle" class="sans" font-size="12" fill="#CBD5E1">undersea fiber &amp; satellites.</text>
+      <text x="136" y="308" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#86EFAC">Biggest WAN = Internet!</text>
+      <text x="136" y="352" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#FDBA74">PUBLIC / GLOBAL</text>
+    </g>
+  </g>
+
+  <!-- ==================== OWNERSHIP STRIP ==================== -->
+  <g transform="translate(48, 624)">
+    <rect width="738" height="62" rx="14" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2" filter="url(#sh)"/>
+    <text x="369" y="37" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0369A1">
+      PRIVATE NETWORKS  (Owned by 1 person/org):   PAN · LAN · CAN
+    </text>
+    <rect x="766" y="0" width="738" height="62" rx="14" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2" filter="url(#sh)"/>
+    <text x="1135" y="37" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#5B21B6">
+      PUBLIC / ISP NETWORKS  (Shared worldwide):   WAN  (The Internet!)
+    </text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Big networks are simply smaller networks linked</text>
+    <text x="20" y="90" class="sans ep-txt">together! Multiple <tspan font-weight="700">LANs</tspan> form a <tspan font-weight="700">CAN</tspan> or <tspan font-weight="700">MAN</tspan>,</text>
+    <text x="20" y="112" class="sans ep-txt">and routers join MANs across borders to build</text>
+    <text x="20" y="134" class="sans ep-txt">a planet-wide <tspan font-weight="700">WAN</tspan> — the Internet itself.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Your earbuds + phone = <tspan font-weight="700">PAN</tspan>. Your college computer</text>
+    <text x="527" y="90" class="sans ep-txt">lab = <tspan font-weight="700">LAN</tspan>. Dhaka University's halls = <tspan font-weight="700">CAN</tspan>.</text>
+    <text x="527" y="112" class="sans ep-txt">A bank linking branches across Dhaka = <tspan font-weight="700">MAN</tspan>.</text>
+    <text x="527" y="134" class="sans ep-txt">Opening YouTube worldwide = <tspan font-weight="700">WAN</tspan>!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">PAN &lt; LAN &lt; CAN &lt; MAN &lt; WAN.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">10 m → 1 km → 5 km → 50 km → Global.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Next: Who owns control? (P2P vs Client-Server, CH2-20)</text>
+  </g>
+</svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-04</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.1.4  (pp. 45–46)</text>
+
+  <text x="48" y="98" class="sans title">Bit Synchronization: Async, Sync &amp; Isochronous</text>
+  <text x="48" y="124" class="sans subtitle">How the receiver knows exactly where one chunk of bits ends and the next begins — fixed with clean Header &amp; Trailer labels!</text>
+
+  <!-- ==================== 1. ASYNCHRONOUS ==================== -->
+  <g transform="translate(48, 150)">
+    <rect width="1504" height="162" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="126" rx="4" fill="#16A34A"/>
+    <text x="30" y="38" class="sans" font-size="18" font-weight="900" fill="#15803D">1. Asynchronous  (One character at a time · Uneven pauses)</text>
+    <rect x="1156" y="14" width="322" height="28" rx="14" fill="#DCFCE7"/>
+    <text x="1317" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#15803D">No RAM buffer needed · Slow (Keyboard)</text>
+
+    <!-- Frame 1 -->
+    <g transform="translate(36, 60)" font-family="SF Mono, Menlo, monospace" font-size="12.5" font-weight="900" text-anchor="middle">
+      <rect x="0" y="0" width="66" height="54" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/><text x="33" y="25" fill="#15803D">Start</text><text x="33" y="42" font-size="11" fill="#166534">0</text>
+      <rect x="68" y="0" width="210" height="54" rx="8" fill="#0F2A56"/><text x="173" y="24" fill="#FFFFFF">8-bit Char 'A'</text><text x="173" y="42" font-size="11" fill="#86EFAC">0 1 0 0 0 0 0 1</text>
+      <rect x="280" y="0" width="66" height="54" rx="8" fill="#FEE2E2" stroke="#EF4444" stroke-width="2"/><text x="313" y="25" fill="#B91C1C">Stop</text><text x="313" y="42" font-size="11" fill="#991B1B">1</text>
+
+      <!-- Uneven gap 1 -->
+      <rect x="362" y="14" width="128" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="4 3"/>
+      <text x="426" y="31" class="sans" font-size="11" font-weight="700" fill="#64748B">random gap (idle)</text>
+
+      <!-- Frame 2 -->
+      <rect x="506" y="0" width="66" height="54" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/><text x="539" y="25" fill="#15803D">Start</text><text x="539" y="42" font-size="11" fill="#166534">0</text>
+      <rect x="574" y="0" width="210" height="54" rx="8" fill="#0F2A56"/><text x="679" y="24" fill="#FFFFFF">8-bit Char 'B'</text><text x="679" y="42" font-size="11" fill="#86EFAC">0 1 0 0 0 0 1 0</text>
+      <rect x="786" y="0" width="66" height="54" rx="8" fill="#FEE2E2" stroke="#EF4444" stroke-width="2"/><text x="819" y="25" fill="#B91C1C">Stop</text><text x="819" y="42" font-size="11" fill="#991B1B">1</text>
+
+      <!-- Longer uneven gap 2 -->
+      <rect x="868" y="14" width="212" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="4 3"/>
+      <text x="974" y="31" class="sans" font-size="11" font-weight="700" fill="#64748B">longer pause while user thinks…</text>
+
+      <!-- Frame 3 -->
+      <rect x="1096" y="0" width="66" height="54" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/><text x="1129" y="25" fill="#15803D">Start</text><text x="1129" y="42" font-size="11" fill="#166534">0</text>
+      <rect x="1164" y="0" width="202" height="54" rx="8" fill="#0F2A56"/><text x="1265" y="24" fill="#FFFFFF">8-bit Char 'C'</text><text x="1265" y="42" font-size="11" fill="#86EFAC">0 1 0 0 0 0 1 1</text>
+      <rect x="1368" y="0" width="66" height="54" rx="8" fill="#FEE2E2" stroke="#EF4444" stroke-width="2"/><text x="1401" y="25" fill="#B91C1C">Stop</text><text x="1401" y="42" font-size="11" fill="#991B1B">1</text>
+    </g>
+    <text x="36" y="138" class="sans" font-size="12" font-weight="600" fill="#475569">Extra Start/Stop bits add overhead (e.g. 10 bits sent for 8 data bits), so efficiency is lower — great for slow typing!</text>
+  </g>
+
+  <!-- ==================== 2. SYNCHRONOUS ==================== -->
+  <g transform="translate(48, 326)">
+    <rect width="1504" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="136" rx="4" fill="#F97316"/>
+    <text x="30" y="38" class="sans" font-size="18" font-weight="900" fill="#C2410C">2. Synchronous  (Continuous blocks synced to a clock · Header + Trailer)</text>
+    <rect x="1156" y="14" width="322" height="28" rx="14" fill="#FFEDD5"/>
+    <text x="1317" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#C2410C">Uses RAM buffer · Very fast (Mobile / TV)</text>
+
+    <!-- Frame back-to-back -->
+    <g transform="translate(36, 58)" font-family="SF Mono, Menlo, monospace" font-size="12.5" font-weight="900" text-anchor="middle">
+      <rect x="0" y="0" width="118" height="54" rx="8" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/><text x="59" y="24" fill="#C2410C">HEADER</text><text x="59" y="42" font-size="11" fill="#9A3412">1–2 Bytes</text>
+      <rect x="122" y="0" width="460" height="54" rx="8" fill="#0F2A56"/><text x="352" y="24" fill="#FFFFFF">DATA BLOCK / FRAME  (Byte-aligned: 80–132 B)</text><text x="352" y="42" font-size="11" fill="#FDBA74">10110010  01011100  11001010  00110110  ...</text>
+      <rect x="586" y="0" width="118" height="54" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="645" y="24" fill="#6D28D9">TRAILER</text><text x="645" y="42" font-size="11" fill="#5B21B6">1–2 Bytes</text>
+
+      <!-- Immediately next block — NO idle gap! -->
+      <rect x="720" y="0" width="118" height="54" rx="8" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/><text x="779" y="24" fill="#C2410C">HEADER</text><text x="779" y="42" font-size="11" fill="#9A3412">1–2 Bytes</text>
+      <rect x="842" y="0" width="470" height="54" rx="8" fill="#0F2A56"/><text x="1077" y="24" fill="#FFFFFF">NEXT DATA BLOCK / FRAME  (NO GAP!)</text><text x="1077" y="42" font-size="11" fill="#FDBA74">01101001  11100010  01001101  10110001  ...</text>
+      <rect x="1316" y="0" width="118" height="54" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="1375" y="24" fill="#6D28D9">TRAILER</text><text x="1375" y="42" font-size="11" fill="#5B21B6">1–2 Bytes</text>
+    </g>
+
+    <!-- Clock pulse strip underneath -->
+    <text x="36" y="138" class="mono" font-size="11.5" font-weight="900" fill="#EA580C">CLOCK:</text>
+    <polyline fill="none" stroke="#F97316" stroke-width="2.2"
+      points="92,140 120,140 120,126 148,126 148,140 176,140 176,126 204,126 204,140 232,140 232,126 260,126 260,140 288,140 288,126 316,126 316,140 344,140 344,126 372,126 372,140 400,140 400,126 428,126 428,140 456,140 456,126 484,126 484,140 512,140"/>
+    <text x="536" y="139" class="sans" font-size="12" font-weight="600" fill="#475569">Sender &amp; receiver share one steady clock rhythm (corrected from textbook's incomplete 3-bit ending strip!).</text>
+  </g>
+
+  <!-- ==================== 3. ISOCHRONOUS ==================== -->
+  <g transform="translate(48, 512)">
+    <rect width="1504" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="136" rx="4" fill="#0D9488"/>
+    <text x="30" y="38" class="sans" font-size="18" font-weight="900" fill="#0F766E">3. Isochronous  (Steady, guaranteed intervals · Hybrid for live streams)</text>
+    <rect x="1156" y="14" width="322" height="28" rx="14" fill="#CCFBF1"/>
+    <text x="1317" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0F766E">Real-time Audio &amp; Video Calls!</text>
+
+    <g transform="translate(36, 58)" font-family="SF Mono, Menlo, monospace" font-size="12.5" font-weight="900" text-anchor="middle">
+      <!-- Block 1 -->
+      <rect x="0" y="0" width="54" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/><text x="27" y="31" fill="#0F766E">S</text>
+      <rect x="56" y="0" width="246" height="54" rx="8" fill="#0D9488"/><text x="179" y="31" fill="#FFFFFF">VOICE / VIDEO BLOCK 1</text>
+      <rect x="304" y="0" width="54" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/><text x="331" y="31" fill="#0F766E">E</text>
+
+      <!-- Exact equal gap 1 -->
+      <rect x="372" y="14" width="144" height="26" rx="13" fill="#E0F2FE" stroke="#0EA5E9"/>
+      <text x="444" y="30" class="sans" font-size="10.2" font-weight="800" fill="#0369A1">exact gap T (e.g. 20 ms)</text>
+
+      <!-- Block 2 -->
+      <rect x="530" y="0" width="54" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/><text x="557" y="31" fill="#0F766E">S</text>
+      <rect x="586" y="0" width="246" height="54" rx="8" fill="#0D9488"/><text x="709" y="31" fill="#FFFFFF">VOICE / VIDEO BLOCK 2</text>
+      <rect x="834" y="0" width="54" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/><text x="861" y="31" fill="#0F766E">E</text>
+
+      <!-- Exact equal gap 2 -->
+      <rect x="902" y="14" width="144" height="26" rx="13" fill="#E0F2FE" stroke="#0EA5E9"/>
+      <text x="974" y="30" class="sans" font-size="10.2" font-weight="800" fill="#0369A1">exact gap T (e.g. 20 ms)</text>
+
+      <!-- Block 3 -->
+      <rect x="1060" y="0" width="54" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/><text x="1087" y="31" fill="#0F766E">S</text>
+      <rect x="1116" y="0" width="262" height="54" rx="8" fill="#0D9488"/><text x="1247" y="31" fill="#FFFFFF">VOICE / VIDEO BLOCK 3</text>
+      <rect x="1380" y="0" width="54" height="54" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/><text x="1407" y="31" fill="#0F766E">E</text>
+    </g>
+
+    <!-- Time arrow -->
+    <line x1="36" y1="138" x2="1464" y2="138" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <text x="750" y="156" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#475569">TIME →   Equal, predictable spacing keeps live sound &amp; video smooth (zero stuttering!)</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt"><tspan font-weight="700">Async</tspan> frames each byte with Start/Stop bits.</text>
+    <text x="20" y="90" class="sans ep-txt"><tspan font-weight="700">Sync</tspan> buffers big blocks and streams them back-</text>
+    <text x="20" y="112" class="sans ep-txt">to-back using a clock. <tspan font-weight="700">Isochronous</tspan> guarantees</text>
+    <text x="20" y="134" class="sans ep-txt">equal arrival spacing for live media streams.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt"><tspan font-weight="700">Async:</tspan> Pressing keys slowly on a keyboard.</text>
+    <text x="527" y="90" class="sans ep-txt"><tspan font-weight="700">Sync:</tspan> Downloading a movie file or web page.</text>
+    <text x="527" y="112" class="sans ep-txt"><tspan font-weight="700">Isochronous:</tspan> Talking on a live Zoom or phone</text>
+    <text x="527" y="134" class="sans ep-txt">call where uneven delays ruin the conversation!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Async = chars. Sync = blocks. Iso = live.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Fastest efficiency: Synchronous (no idle gaps!).</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Least jitter for audio/video: Isochronous!</text>
+  </g>
+</svg>

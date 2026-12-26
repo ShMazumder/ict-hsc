@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-20</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1312" y="28" width="240" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1432" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.5.3  (pp. 63–64)</text>
+
+  <text x="48" y="98" class="sans title">Network Management: P2P, Centralized, Distributed &amp; Hybrid</text>
+  <text x="48" y="124" class="sans subtitle">Who holds control and files — equal teammates (P2P), one boss server, or a coordinated team of servers?</text>
+
+  <!-- ==================== 2x2 GRID OF ARCHITECTURES ==================== -->
+  <!-- 1. Peer-to-Peer -->
+  <g transform="translate(48, 152)">
+    <rect width="738" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#0EA5E9"/>
+    <text x="28" y="38" class="sans" font-size="19" font-weight="900" fill="#0369A1">1. Peer-to-Peer (P2P)</text>
+    <text x="28" y="59" class="sans" font-size="12.5" font-weight="600" fill="#64748B">No central server — every PC shares directly as equals!</text>
+
+    <!-- 4 Equal Peers connected -->
+    <g transform="translate(54, 80)">
+      <g stroke="#0EA5E9" stroke-width="3">
+        <line x1="60" y1="30" x2="230" y2="30"/><line x1="60" y1="120" x2="230" y2="120"/>
+        <line x1="60" y1="30" x2="60" y2="120"/><line x1="230" y1="30" x2="230" y2="120"/>
+        <line x1="60" y1="30" x2="230" y2="120"/><line x1="230" y1="30" x2="60" y2="120"/>
+      </g>
+      <g font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="900" text-anchor="middle">
+        <rect x="24" y="8" width="72" height="44" rx="10" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.2"/><text x="60" y="34" fill="#0369A1">PC 1</text>
+        <rect x="194" y="8" width="72" height="44" rx="10" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.2"/><text x="230" y="34" fill="#0369A1">PC 2</text>
+        <rect x="24" y="98" width="72" height="44" rx="10" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.2"/><text x="60" y="124" fill="#0369A1">PC 3</text>
+        <rect x="194" y="98" width="72" height="44" rx="10" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2.2"/><text x="230" y="124" fill="#0369A1">PC 4</text>
+      </g>
+    </g>
+
+    <g transform="translate(378, 86)" class="sans" font-size="12.5" fill="#334155">
+      <text y="16" font-weight="900" fill="#0F2A56">PROS:</text>
+      <text y="38">✓ Cheap &amp; simple to set up</text>
+      <text y="58">✓ No single server bottleneck</text>
+      <text y="88" font-weight="900" fill="#B91C1C">CONS:</text>
+      <text y="110">✗ Harder to secure / back up</text>
+      <text y="130">✗ Slows down past ~10 PCs</text>
+    </g>
+  </g>
+
+  <!-- 2. Centralized Client-Server -->
+  <g transform="translate(814, 152)">
+    <rect width="738" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#0D9488"/>
+    <text x="28" y="38" class="sans" font-size="19" font-weight="900" fill="#0F766E">2. Centralized Client–Server  (Fig. 2.30)</text>
+    <text x="28" y="59" class="sans" font-size="12.5" font-weight="600" fill="#64748B">1 central "boss" server holds all data &amp; controls clients</text>
+
+    <g transform="translate(54, 78)">
+      <g stroke="#0D9488" stroke-width="2.8">
+        <line x1="145" y1="68" x2="36" y2="26"/><line x1="145" y1="68" x2="254" y2="26"/>
+        <line x1="145" y1="68" x2="36" y2="76"/><line x1="145" y1="68" x2="254" y2="76"/>
+        <line x1="145" y1="68" x2="36" y2="126"/><line x1="145" y1="68" x2="254" y2="126"/>
+      </g>
+      <!-- Center Big Server -->
+      <rect x="98" y="36" width="94" height="68" rx="12" fill="#0F2A56" stroke="#0D9488" stroke-width="3"/>
+      <text x="145" y="66" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">CENTRAL</text>
+      <text x="145" y="84" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#5EEAD4">SERVER</text>
+      <!-- 6 Clients -->
+      <g font-family="SF Mono, Menlo, monospace" font-size="10.5" font-weight="900" text-anchor="middle">
+        <rect x="0" y="10" width="54" height="32" rx="7" fill="#CCFBF1" stroke="#0D9488"/><text x="27" y="30" fill="#0F766E">C1</text>
+        <rect x="236" y="10" width="54" height="32" rx="7" fill="#CCFBF1" stroke="#0D9488"/><text x="263" y="30" fill="#0F766E">C2</text>
+        <rect x="0" y="60" width="54" height="32" rx="7" fill="#CCFBF1" stroke="#0D9488"/><text x="27" y="80" fill="#0F766E">C3</text>
+        <rect x="236" y="60" width="54" height="32" rx="7" fill="#CCFBF1" stroke="#0D9488"/><text x="263" y="80" fill="#0F766E">C4</text>
+        <rect x="0" y="110" width="54" height="32" rx="7" fill="#CCFBF1" stroke="#0D9488"/><text x="27" y="130" fill="#0F766E">C5</text>
+        <rect x="236" y="110" width="54" height="32" rx="7" fill="#CCFBF1" stroke="#0D9488"/><text x="263" y="130" fill="#0F766E">C6</text>
+      </g>
+    </g>
+
+    <g transform="translate(378, 86)" class="sans" font-size="12.5" fill="#334155">
+      <text y="16" font-weight="900" fill="#0F2A56">PROS:</text>
+      <text y="38">✓ Strong security &amp; logins</text>
+      <text y="58">✓ One easy place to back up</text>
+      <text y="88" font-weight="900" fill="#B91C1C">CONS:</text>
+      <text y="110">✗ Server crash stops ALL!</text>
+      <text y="130">✗ Costly server hardware</text>
+    </g>
+  </g>
+
+  <!-- 3. Distributed Client-Server -->
+  <g transform="translate(48, 428)">
+    <rect width="738" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#7C3AED"/>
+    <text x="28" y="38" class="sans" font-size="19" font-weight="900" fill="#6D28D9">3. Distributed Client–Server</text>
+    <text x="28" y="59" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Multiple linked servers share storage &amp; workload worldwide!</text>
+
+    <g transform="translate(48, 82)">
+      <!-- Server triangle links -->
+      <g stroke="#7C3AED" stroke-width="3">
+        <line x1="86" y1="36" x2="210" y2="36"/>
+        <line x1="86" y1="36" x2="148" y2="108"/>
+        <line x1="210" y1="36" x2="148" y2="108"/>
+      </g>
+      <!-- Client links -->
+      <g stroke="#94A3B8" stroke-width="2">
+        <line x1="60" y1="36" x2="20" y2="80"/>
+        <line x1="236" y1="36" x2="276" y2="80"/>
+        <line x1="148" y1="126" x2="90" y2="146"/>
+        <line x1="148" y1="126" x2="206" y2="146"/>
+      </g>
+      <!-- 3 Servers -->
+      <g font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="900" text-anchor="middle">
+        <rect x="44" y="14" width="84" height="42" rx="10" fill="#0F2A56" stroke="#7C3AED" stroke-width="2.5"/><text x="86" y="39" fill="#C4B5FD">SRV 1</text>
+        <rect x="168" y="14" width="84" height="42" rx="10" fill="#0F2A56" stroke="#7C3AED" stroke-width="2.5"/><text x="210" y="39" fill="#C4B5FD">SRV 2</text>
+        <rect x="106" y="86" width="84" height="42" rx="10" fill="#0F2A56" stroke="#7C3AED" stroke-width="2.5"/><text x="148" y="111" fill="#C4B5FD">SRV 3</text>
+        <!-- Tiny clients -->
+        <circle cx="16" cy="88" r="14" fill="#EDE9FE" stroke="#7C3AED"/><text x="16" y="92" fill="#5B21B6">C</text>
+        <circle cx="280" cy="88" r="14" fill="#EDE9FE" stroke="#7C3AED"/><text x="280" y="92" fill="#5B21B6">C</text>
+        <circle cx="82" cy="148" r="14" fill="#EDE9FE" stroke="#7C3AED"/><text x="82" y="152" fill="#5B21B6">C</text>
+        <circle cx="214" cy="148" r="14" fill="#EDE9FE" stroke="#7C3AED"/><text x="214" y="152" fill="#5B21B6">C</text>
+      </g>
+    </g>
+
+    <g transform="translate(378, 86)" class="sans" font-size="12.5" fill="#334155">
+      <text y="16" font-weight="900" fill="#0F2A56">PROS:</text>
+      <text y="38">✓ If 1 server fails, others work!</text>
+      <text y="58">✓ Scales for millions of users</text>
+      <text y="88" font-weight="900" fill="#6D28D9">EXAMPLES:</text>
+      <text y="110">• Google, YouTube, Meta</text>
+      <text y="130">• Modern Cloud Data Centers</text>
+    </g>
+  </g>
+
+  <!-- 4. Hybrid Network -->
+  <g transform="translate(814, 428)">
+    <rect width="738" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#F97316"/>
+    <text x="28" y="38" class="sans" font-size="19" font-weight="900" fill="#C2410C">4. Hybrid Architecture  (Best of Both!)</text>
+    <text x="28" y="59" class="sans" font-size="12.5" font-weight="600" fill="#64748B">Combines a central server for control + direct P2P links</text>
+
+    <g transform="translate(48, 82)">
+      <g stroke="#F97316" stroke-width="2.5">
+        <line x1="148" y1="34" x2="64" y2="112"/>
+        <line x1="148" y1="34" x2="148" y2="112"/>
+        <line x1="148" y1="34" x2="232" y2="112"/>
+      </g>
+      <!-- P2P direct links among clients -->
+      <line x1="64" y1="112" x2="148" y2="112" stroke="#0EA5E9" stroke-width="3" stroke-dasharray="6 4"/>
+      <line x1="148" y1="112" x2="232" y2="112" stroke="#0EA5E9" stroke-width="3" stroke-dasharray="6 4"/>
+      <!-- Server -->
+      <rect x="92" y="10" width="112" height="44" rx="10" fill="#0F2A56" stroke="#F97316" stroke-width="2.5"/>
+      <text x="148" y="37" text-anchor="middle" class="mono" font-size="11.5" font-weight="900" fill="#FDBA74">INDEX SRV</text>
+      <!-- Clients -->
+      <g font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="900" text-anchor="middle">
+        <rect x="30" y="96" width="68" height="38" rx="9" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/><text x="64" y="119" fill="#C2410C">PC A</text>
+        <rect x="114" y="96" width="68" height="38" rx="9" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/><text x="148" y="119" fill="#C2410C">PC B</text>
+        <rect x="198" y="96" width="68" height="38" rx="9" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/><text x="232" y="119" fill="#C2410C">PC C</text>
+      </g>
+      <text x="148" y="156" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#0369A1">Direct P2P file transfer ↔</text>
+    </g>
+
+    <g transform="translate(378, 86)" class="sans" font-size="12.5" fill="#334155">
+      <text y="16" font-weight="900" fill="#0F2A56">HOW IT SHINES:</text>
+      <text y="38">✓ Central login &amp; discovery</text>
+      <text y="58">✓ Fast peer-to-peer sharing</text>
+      <text y="88" font-weight="900" fill="#C2410C">EXAMPLES:</text>
+      <text y="110">• BitTorrent tracker + peers</text>
+      <text y="130">• Modern office + cloud apps</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt"><tspan font-weight="700">Clients</tspan> request services (web pages, files, login).</text>
+    <text x="20" y="90" class="sans ep-txt"><tspan font-weight="700">Servers</tspan> store data and answer requests. Small</text>
+    <text x="20" y="112" class="sans ep-txt">groups skip servers (<tspan font-weight="700">P2P</tspan>); huge apps split load</text>
+    <text x="20" y="134" class="sans ep-txt">across many linked servers (<tspan font-weight="700">Distributed</tspan>).</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Sharing photos over <tspan font-weight="700">SHAREit / AirDrop</tspan> with a</text>
+    <text x="527" y="90" class="sans ep-txt">friend is <tspan font-weight="700">P2P</tspan>. Logging into your <tspan font-weight="700">college portal</tspan></text>
+    <text x="527" y="112" class="sans ep-txt">is <tspan font-weight="700">Client–Server</tspan>. Watching <tspan font-weight="700">YouTube</tspan> uses a</text>
+    <text x="527" y="134" class="sans ep-txt">global <tspan font-weight="700">Distributed</tspan> team of servers!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">P2P = Equal peers. Server = Boss.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Centralized has 1 failure point; Distributed avoids it.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Next: Network Devices (CH2-21) &amp; Topologies (CH2-22)!</text>
+  </g>
+</svg>

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-07</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.2  (p. 48)</text>
+
+  <text x="48" y="98" class="sans title">Overview Map of Data Communication Media</text>
+  <text x="48" y="124" class="sans subtitle">Every network signal travels either through physical cables (guided) or wireless waves through the air (unguided)!</text>
+
+  <!-- ==================== MAIN FAMILY TREE CARD ==================== -->
+  <g transform="translate(48, 150)">
+    <rect width="1504" height="534" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+
+    <!-- Root Node -->
+    <rect x="532" y="26" width="440" height="56" rx="16" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+    <text x="752" y="54" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#FFFFFF">Data Communication Media</text>
+    <text x="752" y="72" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#7DD3FC">Clean family tree (untangles Textbook Fig. 2.6)</text>
+
+    <!-- Main Fork Lines -->
+    <line x1="752" y1="82" x2="752" y2="112" stroke="#64748B" stroke-width="3.5"/>
+    <line x1="380" y1="112" x2="1124" y2="112" stroke="#64748B" stroke-width="3.5"/>
+    <line x1="380" y1="112" x2="380" y2="136" stroke="#0EA5E9" stroke-width="3.5"/>
+    <line x1="1124" y1="112" x2="1124" y2="136" stroke="#F97316" stroke-width="3.5"/>
+
+    <!-- ==================== LEFT BRANCH: WIRED (GUIDED) ==================== -->
+    <rect x="190" y="136" width="380" height="50" rx="14" fill="#0EA5E9"/>
+    <text x="380" y="160" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">1. Wired Media (Guided)</text>
+    <text x="380" y="177" text-anchor="middle" class="sans" font-size="11.5" fill="#E0F2FE">Physical cables guide electric or light signals</text>
+
+    <!-- Connectors to 3 wired cards -->
+    <line x1="380" y1="186" x2="380" y2="216" stroke="#0EA5E9" stroke-width="3"/>
+    <line x1="146" y1="216" x2="614" y2="216" stroke="#0EA5E9" stroke-width="3"/>
+    <line x1="146" y1="216" x2="146" y2="238" stroke="#0EA5E9" stroke-width="3"/>
+    <line x1="380" y1="216" x2="380" y2="238" stroke="#0EA5E9" stroke-width="3"/>
+    <line x1="614" y1="216" x2="614" y2="238" stroke="#0EA5E9" stroke-width="3"/>
+
+    <!-- Twisted Pair -->
+    <g transform="translate(36, 238)">
+      <rect width="220" height="214" rx="14" fill="#EFF6FF" stroke="#0EA5E9" stroke-width="2"/>
+      <text x="110" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#0369A1">Twisted Pair</text>
+      <text x="110" y="54" text-anchor="middle" class="sans" font-size="11.5" fill="#475569">4 pairs of copper wire</text>
+      <rect x="24" y="72" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+      <text x="110" y="92" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">UTP (Unshielded)</text>
+      <rect x="24" y="114" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+      <text x="110" y="134" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">STP (Foil Shielded)</text>
+      <text x="110" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#0284C7">Max 100 m · Ethernet</text>
+      <text x="110" y="192" text-anchor="middle" class="sans" font-size="11" fill="#475569">See CH2-08</text>
+    </g>
+
+    <!-- Coaxial -->
+    <g transform="translate(270, 238)">
+      <rect width="220" height="214" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+      <text x="110" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#0F766E">Coaxial Cable</text>
+      <text x="110" y="54" text-anchor="middle" class="sans" font-size="11.5" fill="#475569">1 core + layered shields</text>
+      <rect x="24" y="72" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+      <text x="110" y="92" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">Thinnet (185 m)</text>
+      <rect x="24" y="114" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+      <text x="110" y="134" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">Thicknet (500 m)</text>
+      <text x="110" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#0F766E">Cable TV · Old LANs</text>
+      <text x="110" y="192" text-anchor="middle" class="sans" font-size="11" fill="#475569">See CH2-09</text>
+    </g>
+
+    <!-- Optical Fiber -->
+    <g transform="translate(504, 238)">
+      <rect width="220" height="214" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+      <text x="110" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#6D28D9">Optical Fiber</text>
+      <text x="110" y="54" text-anchor="middle" class="sans" font-size="11.5" fill="#475569">Laser light in glass core</text>
+      <rect x="24" y="72" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#C4B5FD"/>
+      <text x="110" y="92" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">Single-Mode (Long)</text>
+      <rect x="24" y="114" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#C4B5FD"/>
+      <text x="110" y="134" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">Multi-Mode (Short)</text>
+      <text x="110" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#6D28D9">Gbps–Tbps · Undersea</text>
+      <text x="110" y="192" text-anchor="middle" class="sans" font-size="11" fill="#475569">See CH2-10 &amp; CH2-11</text>
+    </g>
+
+    <!-- Center Divider -->
+    <line x1="752" y1="140" x2="752" y2="508" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="6 5"/>
+
+    <!-- ==================== RIGHT BRANCH: WIRELESS (UNGUIDED) ==================== -->
+    <rect x="934" y="136" width="380" height="50" rx="14" fill="#F97316"/>
+    <text x="1124" y="160" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">2. Wireless Media (Unguided)</text>
+    <text x="1124" y="177" text-anchor="middle" class="sans" font-size="11.5" fill="#FFEDD5">Invisible electromagnetic waves travel through air</text>
+
+    <line x1="1124" y1="186" x2="1124" y2="216" stroke="#F97316" stroke-width="3"/>
+    <line x1="890" y1="216" x2="1358" y2="216" stroke="#F97316" stroke-width="3"/>
+    <line x1="890" y1="216" x2="890" y2="238" stroke="#F97316" stroke-width="3"/>
+    <line x1="1124" y1="216" x2="1124" y2="238" stroke="#F97316" stroke-width="3"/>
+    <line x1="1358" y1="216" x2="1358" y2="238" stroke="#F97316" stroke-width="3"/>
+
+    <!-- Radio Wave -->
+    <g transform="translate(780, 238)">
+      <rect width="220" height="214" rx="14" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+      <text x="110" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#C2410C">Radio Waves</text>
+      <text x="110" y="54" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#EA580C">10 kHz – 1 GHz</text>
+      <rect x="20" y="72" width="180" height="74" rx="10" fill="#FFFFFF" stroke="#FDBA74"/>
+      <text x="110" y="96" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#334155">Passes walls &amp; hills</text>
+      <text x="110" y="114" text-anchor="middle" class="sans" font-size="12" fill="#475569">Bounces off ionosphere</text>
+      <text x="110" y="132" text-anchor="middle" class="sans" font-size="11.5" fill="#475569">for long-range AM/FM</text>
+      <text x="110" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#C2410C">Broadcast · Cell Towers</text>
+      <text x="110" y="192" text-anchor="middle" class="sans" font-size="11" fill="#475569">See CH2-13</text>
+    </g>
+
+    <!-- Microwave -->
+    <g transform="translate(1014, 238)">
+      <rect width="220" height="214" rx="14" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+      <text x="110" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#15803D">Microwaves</text>
+      <text x="110" y="54" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#16A34A">1 GHz – 100 GHz</text>
+      <rect x="24" y="72" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#86EFAC"/>
+      <text x="110" y="92" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0F2A56">Terrestrial (LOS)</text>
+      <rect x="24" y="114" width="172" height="32" rx="8" fill="#FFFFFF" stroke="#86EFAC"/>
+      <text x="110" y="134" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0F2A56">Satellite (~36k km)</text>
+      <text x="110" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#15803D">Straight-line beams</text>
+      <text x="110" y="192" text-anchor="middle" class="sans" font-size="11" fill="#475569">See CH2-14</text>
+    </g>
+
+    <!-- Infrared -->
+    <g transform="translate(1248, 238)">
+      <rect width="220" height="214" rx="14" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+      <text x="110" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#B91C1C">Infrared (IR)</text>
+      <text x="110" y="54" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#DC2626">300 GHz – 300 THz</text>
+      <rect x="20" y="72" width="180" height="74" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+      <text x="110" y="96" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#334155">Very short range only</text>
+      <text x="110" y="114" text-anchor="middle" class="sans" font-size="12" fill="#475569">Cannot pass through</text>
+      <text x="110" y="132" text-anchor="middle" class="sans" font-size="11.5" fill="#475569">solid walls (safe room)</text>
+      <text x="110" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#B91C1C">TV &amp; AC Remotes</text>
+      <text x="110" y="192" text-anchor="middle" class="sans" font-size="11" fill="#475569">Direct pointing</text>
+    </g>
+
+    <!-- Clean side tag linking Bluetooth / Wi-Fi / WiMax -->
+    <rect x="780" y="468" width="688" height="44" rx="12" fill="#0F2A56"/>
+    <text x="1124" y="495" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#FFFFFF">
+      Standards:  <tspan fill="#7DD3FC">Bluetooth (2.45 GHz)</tspan>  ·  <tspan fill="#86EFAC">Wi-Fi (2.4–5 GHz)</tspan>  ·  <tspan fill="#FDBA74">WiMax (2–66 GHz)</tspan>
+    </text>
+
+    <!-- Guided summary strip -->
+    <rect x="36" y="468" width="688" height="44" rx="12" fill="#E0F2FE" stroke="#7DD3FC"/>
+    <text x="380" y="495" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#0369A1">
+      Fastest &amp; cleanest wired link: Optical Fiber  (immune to electrical noise!)
+    </text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt"><tspan font-weight="700">Guided media</tspan> trap signals inside copper or glass</text>
+    <text x="20" y="90" class="sans ep-txt">cables for speed and security. <tspan font-weight="700">Unguided media</tspan></text>
+    <text x="20" y="112" class="sans ep-txt">send invisible waves freely through space — trading</text>
+    <text x="20" y="134" class="sans ep-txt">some noise protection for complete mobility!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Your home internet arrives via <tspan font-weight="700">optical fiber</tspan></text>
+    <text x="527" y="90" class="sans ep-txt">into your router (wired), hops across your room</text>
+    <text x="527" y="112" class="sans ep-txt">via <tspan font-weight="700">Wi-Fi radio waves</tspan> (wireless) to your phone,</text>
+    <text x="527" y="134" class="sans ep-txt">while your AC remote uses <tspan font-weight="700">infrared light</tspan>!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Guided = Cables (3)  |  Unguided = Waves (3).</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Next up: Detailed cutaways of all 3 cables (CH2-08–10).</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Pick wired for speed; pick wireless for freedom!</text>
+  </g>
+</svg>

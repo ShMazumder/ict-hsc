@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="pipeSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="pipeTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="pipePurp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-02</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.1.3  (pp. 43–44)</text>
+
+  <text x="48" y="98" class="sans title">Bandwidth Explained: Water Pipe Analogy &amp; Speeds</text>
+  <text x="48" y="124" class="sans subtitle">Think of bandwidth as pipe width — wider pipes carry far more bits every second (bps, Mbps, Gbps)!</text>
+
+  <!-- ==================== LEFT: WATER PIPE ANALOGY ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="738" height="532" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#0EA5E9"/>
+    <text x="28" y="40" class="sans" font-size="20" font-weight="900" fill="#0F2A56">1. Bandwidth = Data Flow Capacity</text>
+    <text x="28" y="61" class="sans" font-size="13" font-weight="600" fill="#64748B">Measured in bits per second (bps) — maximum data allowed per second</text>
+
+    <!-- Pipe 1: Narrow (bps / kbps) -->
+    <g transform="translate(36, 108)">
+      <text x="0" y="-12" class="sans" font-size="14" font-weight="900" fill="#0369A1">Narrow Band  —  bps / kbps  (1,000 bps)</text>
+      <rect x="0" y="0" width="440" height="24" rx="12" fill="url(#pipeSky)"/>
+      <ellipse cx="440" cy="12" rx="8" ry="12" fill="#BAE6FD" stroke="#0369A1" stroke-width="2"/>
+      <text x="220" y="17" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#FFFFFF">1  ·  0  ·  1  ·  0  →</text>
+      <rect x="466" y="-2" width="198" height="28" rx="10" fill="#E0F2FE"/>
+      <text x="565" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0369A1">Plain text / basic email</text>
+    </g>
+
+    <!-- Pipe 2: Medium (Mbps) -->
+    <g transform="translate(36, 186)">
+      <text x="0" y="-12" class="sans" font-size="14" font-weight="900" fill="#0F766E">Broadband  —  Mbps  (1 million bps)</text>
+      <rect x="0" y="0" width="440" height="52" rx="18" fill="url(#pipeTeal)"/>
+      <ellipse cx="440" cy="26" rx="12" ry="26" fill="#99F6E4" stroke="#0F766E" stroke-width="2.2"/>
+      <text x="220" y="22" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#FFFFFF">1 0 1 1 0 0 1 0 1 1 0 1 →</text>
+      <text x="220" y="40" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#CCFBF1">0 1 1 0 1 0 0 1 0 1 1 0 →</text>
+      <rect x="466" y="8" width="198" height="36" rx="10" fill="#CCFBF1"/>
+      <text x="565" y="30" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0F766E">Web, video calls &amp; HD</text>
+    </g>
+
+    <!-- Pipe 3: Wide (Gbps) -->
+    <g transform="translate(36, 294)">
+      <text x="0" y="-12" class="sans" font-size="14" font-weight="900" fill="#6D28D9">Ultra-Fast Fiber  —  Gbps  (1 billion bps)</text>
+      <rect x="0" y="0" width="440" height="86" rx="22" fill="url(#pipePurp)"/>
+      <ellipse cx="440" cy="43" rx="15" ry="43" fill="#DDD6FE" stroke="#5B21B6" stroke-width="2.5"/>
+      <text x="220" y="27" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#FFFFFF">1 1 0 0 1 0 1 1 1 0 0 1 0 1 →</text>
+      <text x="220" y="48" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#EDE9FE">0 1 1 1 0 0 1 0 1 1 0 0 1 0 →</text>
+      <text x="220" y="69" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#FFFFFF">1 0 0 1 1 0 1 0 0 1 1 1 0 1 →</text>
+      <rect x="466" y="21" width="198" height="44" rx="10" fill="#EDE9FE"/>
+      <text x="565" y="40" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#5B21B6">4K streaming, offices</text>
+      <text x="565" y="55" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#6D28D9">&amp; data centers!</text>
+    </g>
+
+    <!-- Byte vs Bit Golden Rule Box -->
+    <g transform="translate(36, 412)">
+      <rect width="666" height="92" rx="14" fill="#0F2A56" stroke="#F97316" stroke-width="2.5"/>
+      <rect x="20" y="26" width="144" height="40" rx="10" fill="#F97316"/>
+      <text x="92" y="51" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">WATCH THE CASE!</text>
+      <text x="190" y="42" class="mono" font-size="20" font-weight="900" fill="#FFFFFF">1 Byte (B) = 8 bits (b)</text>
+      <text x="190" y="69" class="mono" font-size="15" font-weight="800" fill="#7DD3FC">⇒  1 MBps  =  8 Mbps   <tspan class="sans" font-size="12.5" font-weight="600" fill="#CBD5E1">(lowercase b = bits!)</tspan></text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT: TABLE 2.1 HORIZONTAL BAR CHART ==================== -->
+  <g transform="translate(814, 152)">
+    <rect width="738" height="532" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="738" height="8" rx="4" fill="#0D9488"/>
+    <text x="28" y="40" class="sans" font-size="20" font-weight="900" fill="#0F2A56">2. Minimum Bandwidth Needed  (Table 2.1)</text>
+    <text x="28" y="61" class="sans" font-size="13" font-weight="600" fill="#64748B">Recommended speed per single user stream (in Mbps)</text>
+
+    <!-- Chart Area: x=260..660 => 0..4 Mbps (100 px per 1 Mbps) -->
+    <g transform="translate(0, 96)">
+      <!-- Gridlines -->
+      <g stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4 4">
+        <line x1="252" y1="0" x2="252" y2="334"/>
+        <line x1="352" y1="0" x2="352" y2="334"/>
+        <line x1="452" y1="0" x2="452" y2="334"/>
+        <line x1="552" y1="0" x2="552" y2="334"/>
+        <line x1="652" y1="0" x2="652" y2="334"/>
+      </g>
+      <g class="mono" font-size="12" font-weight="800" fill="#64748B" text-anchor="middle">
+        <text x="252" y="354">0</text><text x="352" y="354">1 Mbps</text>
+        <text x="452" y="354">2 Mbps</text><text x="552" y="354">3 Mbps</text><text x="652" y="354">4 Mbps</text>
+      </g>
+
+      <!-- Bar 1: Web / Music / VoIP = 0.5 -->
+      <text x="236" y="44" text-anchor="end" class="sans" font-size="14" font-weight="800" fill="#0F2A56">Web, Music &amp; VoIP</text>
+      <rect x="252" y="20" width="50" height="36" rx="8" fill="#0EA5E9"/>
+      <text x="314" y="44" class="mono" font-size="14" font-weight="900" fill="#0369A1">0.5 Mbps</text>
+
+      <!-- Bar 2: Standard Video = 0.7 -->
+      <text x="236" y="108" text-anchor="end" class="sans" font-size="14" font-weight="800" fill="#0F2A56">Standard Video</text>
+      <rect x="252" y="84" width="70" height="36" rx="8" fill="#0D9488"/>
+      <text x="334" y="108" class="mono" font-size="14" font-weight="900" fill="#0F766E">0.7 Mbps</text>
+
+      <!-- Bar 3: Video Conferencing / Gaming = 1.0 -->
+      <text x="236" y="172" text-anchor="end" class="sans" font-size="14" font-weight="800" fill="#0F2A56">Video Call &amp; Gaming</text>
+      <rect x="252" y="148" width="100" height="36" rx="8" fill="#16A34A"/>
+      <text x="364" y="172" class="mono" font-size="14" font-weight="900" fill="#15803D">1.0 Mbps</text>
+
+      <!-- Bar 4: Movies = 1.5 -->
+      <text x="236" y="236" text-anchor="end" class="sans" font-size="14" font-weight="800" fill="#0F2A56">Movie Streaming</text>
+      <rect x="252" y="212" width="150" height="36" rx="8" fill="#F97316"/>
+      <text x="414" y="236" class="mono" font-size="14" font-weight="900" fill="#C2410C">1.5 Mbps</text>
+
+      <!-- Bar 5: HD Video / Movies / Gaming = 4.0 -->
+      <text x="236" y="300" text-anchor="end" class="sans" font-size="14" font-weight="800" fill="#0F2A56">HD Video / Gaming</text>
+      <rect x="252" y="276" width="400" height="36" rx="8" fill="#7C3AED"/>
+      <text x="640" y="300" text-anchor="end" class="mono" font-size="14" font-weight="900" fill="#FFFFFF">4.0 Mbps</text>
+    </g>
+
+    <!-- Unit ladder -->
+    <g transform="translate(28, 468)">
+      <rect width="682" height="40" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <text x="341" y="25" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#0F2A56">
+        1 kbps = 10³ bps   ·   1 Mbps = 10⁶ bps   ·   1 Gbps = 10⁹ bps   ·   1 Tbps = 10¹² bps
+      </text>
+    </g>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt"><tspan font-weight="700">Bandwidth</tspan> measures how many bits can pass</text>
+    <text x="20" y="90" class="sans ep-txt">through a connection in 1 second. Higher bandwidth</text>
+    <text x="20" y="112" class="sans ep-txt">lets larger files, clearer videos, and multiple</text>
+    <text x="20" y="134" class="sans ep-txt">family devices run smoothly without buffering.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">If your ISP sells an <tspan class="mono" font-weight="700">8 Mbps</tspan> broadband plan, your</text>
+    <text x="527" y="90" class="sans ep-txt">real download speed is roughly <tspan class="mono" font-weight="700">1 MB/s</tspan> (since</text>
+    <text x="527" y="112" class="sans ep-txt">8 bits = 1 Byte) — enough for 2 HD movie streams</text>
+    <text x="527" y="134" class="sans ep-txt">playing at the exact same time!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Bandwidth = pipe width (not water speed!).</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">b = bit  |  B = Byte (8 bits). Divide Mbps by 8 → MBps.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">HD video needs at least ~4 Mbps per device.</text>
+  </g>
+</svg>

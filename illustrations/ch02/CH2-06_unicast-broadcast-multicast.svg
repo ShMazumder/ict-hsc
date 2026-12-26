@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0EA5E9"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F97316"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-06</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.1.5  (pp. 47–48)</text>
+
+  <text x="48" y="98" class="sans title">Distribution Modes: Unicast, Broadcast &amp; Multicast</text>
+  <text x="48" y="124" class="sans subtitle">Who receives the message — one person (whisper), everyone (megaphone), or a chosen group (private chat)?</text>
+
+  <!-- ==================== CARD 1: UNICAST ==================== -->
+  <g transform="translate(48, 154)">
+    <rect width="484" height="530" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect width="484" height="62" rx="18" fill="#0EA5E9"/><rect y="36" width="484" height="26" fill="#0EA5E9"/>
+    <text x="242" y="34" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#FFFFFF">1. Unicast</text>
+    <text x="242" y="53" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#E0F2FE">1  →  1   (ONE-TO-ONE)</text>
+
+    <!-- Diagram area -->
+    <g transform="translate(42, 92)">
+      <!-- Sender -->
+      <circle cx="52" cy="148" r="36" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3.5"/>
+      <text x="52" y="153" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">SENDER</text>
+
+      <!-- Active arrow ONLY to Receiver #3 -->
+      <line x1="90" y1="148" x2="296" y2="148" stroke="#0EA5E9" stroke-width="5" marker-end="url(#arrB)"/>
+      <!-- Dimmed non-links -->
+      <g stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4">
+        <line x1="86" y1="130" x2="304" y2="30"/><line x1="88" y1="138" x2="304" y2="88"/>
+        <line x1="88" y1="158" x2="304" y2="208"/><line x1="86" y1="166" x2="304" y2="266"/>
+      </g>
+
+      <!-- 5 Receivers -->
+      <g font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="900" text-anchor="middle">
+        <circle cx="336" cy="26" r="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="336" y="30" fill="#94A3B8">R₁</text>
+        <circle cx="336" cy="87" r="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="336" y="91" fill="#94A3B8">R₂</text>
+        <circle cx="336" cy="148" r="26" fill="#0EA5E9" stroke="#0369A1" stroke-width="3"/><text x="336" y="153" fill="#FFFFFF">R₃ ✓</text>
+        <circle cx="336" cy="209" r="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="336" y="213" fill="#94A3B8">R₄</text>
+        <circle cx="336" cy="270" r="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="336" y="274" fill="#94A3B8">R₅</text>
+      </g>
+    </g>
+
+    <!-- Bottom info -->
+    <rect x="28" y="408" width="428" height="96" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="242" y="436" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0369A1">Supports Simplex, Half &amp; Full Duplex</text>
+    <text x="242" y="460" text-anchor="middle" class="sans" font-size="12.5" fill="#334155">Like whispering to one specific friend.</text>
+    <text x="242" y="482" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#0284C7">Examples: Phone call, SMS, Email, Fax</text>
+  </g>
+
+  <!-- ==================== CARD 2: BROADCAST ==================== -->
+  <g transform="translate(558, 154)">
+    <rect width="484" height="530" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect width="484" height="62" rx="18" fill="#F97316"/><rect y="36" width="484" height="26" fill="#F97316"/>
+    <text x="242" y="34" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#FFFFFF">2. Broadcast</text>
+    <text x="242" y="53" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#FFEDD5">1  →  ALL   (ONE-TO-ALL)</text>
+
+    <g transform="translate(42, 92)">
+      <circle cx="52" cy="148" r="36" fill="#0F2A56" stroke="#F97316" stroke-width="3.5"/>
+      <text x="52" y="153" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">SENDER</text>
+
+      <!-- ALL 5 arrows active! -->
+      <g stroke="#F97316" stroke-width="3.8" marker-end="url(#arrO)">
+        <line x1="84" y1="128" x2="306" y2="34"/>
+        <line x1="88" y1="138" x2="306" y2="88"/>
+        <line x1="90" y1="148" x2="304" y2="148"/>
+        <line x1="88" y1="158" x2="306" y2="208"/>
+        <line x1="84" y1="168" x2="306" y2="262"/>
+      </g>
+
+      <g font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="900" text-anchor="middle">
+        <circle cx="336" cy="26" r="24" fill="#F97316" stroke="#C2410C" stroke-width="2.5"/><text x="336" y="30" fill="#FFFFFF">R₁ ✓</text>
+        <circle cx="336" cy="87" r="24" fill="#F97316" stroke="#C2410C" stroke-width="2.5"/><text x="336" y="91" fill="#FFFFFF">R₂ ✓</text>
+        <circle cx="336" cy="148" r="24" fill="#F97316" stroke="#C2410C" stroke-width="2.5"/><text x="336" y="152" fill="#FFFFFF">R₃ ✓</text>
+        <circle cx="336" cy="209" r="24" fill="#F97316" stroke="#C2410C" stroke-width="2.5"/><text x="336" y="213" fill="#FFFFFF">R₄ ✓</text>
+        <circle cx="336" cy="270" r="24" fill="#F97316" stroke="#C2410C" stroke-width="2.5"/><text x="336" y="274" fill="#FFFFFF">R₅ ✓</text>
+      </g>
+    </g>
+
+    <rect x="28" y="408" width="428" height="96" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+    <text x="242" y="436" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#C2410C">Usually Simplex (One-Way Only)</text>
+    <text x="242" y="460" text-anchor="middle" class="sans" font-size="12.5" fill="#334155">Like speaking on a loud megaphone to all.</text>
+    <text x="242" y="482" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#EA580C">Examples: TV / Radio station, School bell</text>
+  </g>
+
+  <!-- ==================== CARD 3: MULTICAST ==================== -->
+  <g transform="translate(1068, 154)">
+    <rect width="484" height="530" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect width="484" height="62" rx="18" fill="#7C3AED"/><rect y="36" width="484" height="26" fill="#7C3AED"/>
+    <text x="242" y="34" text-anchor="middle" class="sans" font-size="22" font-weight="900" fill="#FFFFFF">3. Multicast</text>
+    <text x="242" y="53" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#EDE9FE">1  →  GROUP   (ONE-TO-MANY)</text>
+
+    <g transform="translate(42, 92)">
+      <!-- Subtle invited group halo around R1, R3, R5 -->
+      <rect x="294" y="-8" width="84" height="312" rx="42" fill="#EDE9FE" opacity="0.45" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <circle cx="52" cy="148" r="36" fill="#0F2A56" stroke="#7C3AED" stroke-width="3.5"/>
+      <text x="52" y="153" text-anchor="middle" class="sans" font-size="13" font-weight="900" fill="#FFFFFF">SENDER</text>
+
+      <!-- Active arrows to R1, R3, R5 -->
+      <g stroke="#7C3AED" stroke-width="4" marker-end="url(#arrP)">
+        <line x1="84" y1="128" x2="306" y2="34"/>
+        <line x1="90" y1="148" x2="304" y2="148"/>
+        <line x1="84" y1="168" x2="306" y2="262"/>
+      </g>
+      <!-- Dimmed non-group links -->
+      <g stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4">
+        <line x1="88" y1="138" x2="304" y2="88"/>
+        <line x1="88" y1="158" x2="304" y2="208"/>
+      </g>
+
+      <g font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="900" text-anchor="middle">
+        <circle cx="336" cy="26" r="24" fill="#7C3AED" stroke="#5B21B6" stroke-width="2.5"/><text x="336" y="30" fill="#FFFFFF">R₁ ✓</text>
+        <circle cx="336" cy="87" r="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="336" y="91" fill="#94A3B8">R₂</text>
+        <circle cx="336" cy="148" r="24" fill="#7C3AED" stroke="#5B21B6" stroke-width="2.5"/><text x="336" y="152" fill="#FFFFFF">R₃ ✓</text>
+        <circle cx="336" cy="209" r="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="336" y="213" fill="#94A3B8">R₄</text>
+        <circle cx="336" cy="270" r="24" fill="#7C3AED" stroke="#5B21B6" stroke-width="2.5"/><text x="336" y="274" fill="#FFFFFF">R₅ ✓</text>
+      </g>
+    </g>
+
+    <rect x="28" y="408" width="428" height="96" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5"/>
+    <text x="242" y="436" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#6D28D9">Invited Members Only (Saves Bandwidth!)</text>
+    <text x="242" y="460" text-anchor="middle" class="sans" font-size="12.5" fill="#334155">Like a private group message or meeting.</text>
+    <text x="242" y="482" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#7C3AED">Examples: Zoom class, Group video call</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">Networks deliver messages by addressing:</text>
+    <text x="20" y="90" class="sans ep-txt"><tspan font-weight="700">Unicast</tspan> targets one IP/address. <tspan font-weight="700">Broadcast</tspan> sends</text>
+    <text x="20" y="112" class="sans ep-txt">to every device in reach. <tspan font-weight="700">Multicast</tspan> sends only</text>
+    <text x="20" y="134" class="sans ep-txt">to devices that subscribed to a group!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">A <tspan font-weight="700">teacher</tspan> messaging one student privately is</text>
+    <text x="527" y="90" class="sans ep-txt">unicast. Using the <tspan font-weight="700">school PA speaker</tspan> for everyone</text>
+    <text x="527" y="112" class="sans ep-txt">is broadcast. Hosting a <tspan font-weight="700">class group chat</tspan> only for</text>
+    <text x="527" y="134" class="sans ep-txt">Section A students is multicast!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Unicast (1) · Broadcast (All) · Multicast (Group).</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Multicast avoids spamming devices outside the group.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Next: Communication media tree (CH2-07)!</text>
+  </g>
+</svg>

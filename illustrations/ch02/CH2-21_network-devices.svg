@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-21</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1312" y="28" width="240" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1432" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.5.4  (pp. 65–66)</text>
+
+  <text x="48" y="98" class="sans title">Network Devices: Modem, Hub, Switch, Router &amp; Gateway</text>
+  <text x="48" y="124" class="sans subtitle">Each hardware box has one crystal-clear job — moving traffic from your local room out to the global Internet!</text>
+
+  <!-- ==================== 5 DEVICE CARDS LEFT-TO-RIGHT ==================== -->
+  <g transform="translate(48, 154)">
+    <!-- 1. Modem -->
+    <g transform="translate(0, 0)">
+      <rect width="276" height="444" rx="18" fill="#FFFFFF" stroke="#64748B" stroke-width="2.2" filter="url(#sh)"/>
+      <rect width="276" height="58" rx="18" fill="#475569"/><rect y="36" width="276" height="22" fill="#475569"/>
+      <text x="138" y="37" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#FFFFFF">1. Modem</text>
+      <!-- Icon: Sine <-> Square -->
+      <rect x="38" y="84" width="200" height="92" rx="14" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <path d="M58,130 Q74,104 90,130 T122,130" fill="none" stroke="#F97316" stroke-width="3.5"/>
+      <text x="138" y="135" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#0F2A56">⇄</text>
+      <polyline fill="none" stroke="#0EA5E9" stroke-width="3.5" points="154,142 154,116 174,116 174,142 194,142 194,116 214,116"/>
+      <text x="138" y="210" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0F2A56">Analog ↔ Digital</text>
+      <text x="138" y="236" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">Modulator + Demodulator.</text>
+      <text x="138" y="256" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">Turns PC bits into phone /</text>
+      <text x="138" y="276" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">cable waves &amp; back again.</text>
+      <rect x="28" y="316" width="220" height="46" rx="12" fill="#F1F5F9"/>
+      <text x="138" y="344" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#475569">Older dial-up / DSL / cable</text>
+      <text x="138" y="406" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#334155">ISP Line Bridge</text>
+    </g>
+
+    <!-- 2. Hub -->
+    <g transform="translate(307, 0)">
+      <rect width="276" height="444" rx="18" fill="#FFFFFF" stroke="#EF4444" stroke-width="2.2" filter="url(#sh)"/>
+      <rect width="276" height="58" rx="18" fill="#EF4444"/><rect y="36" width="276" height="22" fill="#EF4444"/>
+      <text x="138" y="37" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#FFFFFF">2. Hub</text>
+      <!-- Icon: broadcasts to ALL ports -->
+      <rect x="38" y="84" width="200" height="92" rx="14" fill="#FEF2F2" stroke="#FCA5A5"/>
+      <rect x="108" y="114" width="60" height="32" rx="6" fill="#0F2A56"/>
+      <g stroke="#EF4444" stroke-width="2.8">
+        <line x1="138" y1="114" x2="72" y2="96"/><line x1="138" y1="114" x2="204" y2="96"/>
+        <line x1="138" y1="146" x2="72" y2="164"/><line x1="138" y1="146" x2="204" y2="164"/>
+      </g>
+      <circle cx="72" cy="96" r="6" fill="#EF4444"/><circle cx="204" cy="96" r="6" fill="#EF4444"/>
+      <circle cx="72" cy="164" r="6" fill="#EF4444"/><circle cx="204" cy="164" r="6" fill="#EF4444"/>
+      <text x="138" y="210" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#B91C1C">Shouts to ALL Ports!</text>
+      <text x="138" y="236" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">Dumb repeater — copies</text>
+      <text x="138" y="256" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">every packet to every PC</text>
+      <text x="138" y="276" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">even if not meant for them.</text>
+      <rect x="28" y="316" width="220" height="46" rx="12" fill="#FEE2E2"/>
+      <text x="138" y="344" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#B91C1C">⚠ Collisions &amp; slow speed</text>
+      <text x="138" y="406" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#B91C1C">Half-Duplex · Legacy</text>
+    </g>
+
+    <!-- 3. Switch -->
+    <g transform="translate(614, 0)">
+      <rect width="276" height="444" rx="18" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2.2" filter="url(#sh)"/>
+      <rect width="276" height="58" rx="18" fill="#0EA5E9"/><rect y="36" width="276" height="22" fill="#0EA5E9"/>
+      <text x="138" y="37" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#FFFFFF">3. Switch</text>
+      <!-- Icon: targets ONE port cleanly -->
+      <rect x="38" y="84" width="200" height="92" rx="14" fill="#EFF6FF" stroke="#93C5FD"/>
+      <rect x="108" y="114" width="60" height="32" rx="6" fill="#0F2A56"/>
+      <g stroke="#CBD5E1" stroke-width="2"><line x1="138" y1="114" x2="72" y2="96"/><line x1="138" y1="146" x2="72" y2="164"/><line x1="138" y1="146" x2="204" y2="164"/></g>
+      <line x1="138" y1="114" x2="204" y2="96" stroke="#16A34A" stroke-width="4"/>
+      <circle cx="72" cy="96" r="5" fill="#CBD5E1"/><circle cx="204" cy="96" r="8" fill="#16A34A"/>
+      <circle cx="72" cy="164" r="5" fill="#CBD5E1"/><circle cx="204" cy="164" r="5" fill="#CBD5E1"/>
+      <text x="138" y="210" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0369A1">Smart LAN Delivery</text>
+      <text x="138" y="236" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">Reads each device's</text>
+      <text x="138" y="256" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">MAC Address &amp; sends</text>
+      <text x="138" y="276" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">only to the exact port!</text>
+      <rect x="28" y="316" width="220" height="46" rx="12" fill="#E0F2FE"/>
+      <text x="138" y="344" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0369A1">8 – 48 ports · No collisions</text>
+      <text x="138" y="406" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#0369A1">Inside 1 LAN</text>
+    </g>
+
+    <!-- 4. Router -->
+    <g transform="translate(921, 0)">
+      <rect width="276" height="444" rx="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.2" filter="url(#sh)"/>
+      <rect width="276" height="58" rx="18" fill="#0D9488"/><rect y="36" width="276" height="22" fill="#0D9488"/>
+      <text x="138" y="37" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#FFFFFF">4. Router</text>
+      <!-- Icon: circle with 4 directional path arrows -->
+      <rect x="38" y="84" width="200" height="92" rx="14" fill="#F0FDFA" stroke="#5EEAD4"/>
+      <circle cx="138" cy="130" r="30" fill="#0F2A56" stroke="#0D9488" stroke-width="3"/>
+      <path d="M122,130 L154,130 M138,114 L138,146" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="154,124 162,130 154,136" fill="#5EEAD4"/>
+      <polygon points="122,124 114,130 122,136" fill="#5EEAD4"/>
+      <text x="138" y="210" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0F766E">Shortest Path Picker</text>
+      <text x="138" y="236" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">Links <tspan font-weight="800" fill="#0F2A56">same-protocol</tspan></text>
+      <text x="138" y="256" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">networks (LAN ↔ WAN)</text>
+      <text x="138" y="276" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">using IP addresses!</text>
+      <rect x="28" y="316" width="220" height="46" rx="12" fill="#CCFBF1"/>
+      <text x="138" y="344" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0F766E">Handles IP routing &amp; NAT</text>
+      <text x="138" y="406" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#0F766E">Home / ISP Traffic Cop</text>
+    </g>
+
+    <!-- 5. Gateway -->
+    <g transform="translate(1228, 0)">
+      <rect width="276" height="444" rx="18" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2" filter="url(#sh)"/>
+      <rect width="276" height="58" rx="18" fill="#7C3AED"/><rect y="36" width="276" height="22" fill="#7C3AED"/>
+      <text x="138" y="37" text-anchor="middle" class="sans" font-size="19" font-weight="900" fill="#FFFFFF">5. Gateway</text>
+      <!-- Icon: protocol translator gate -->
+      <rect x="38" y="84" width="200" height="92" rx="14" fill="#F5F3FF" stroke="#C4B5FD"/>
+      <rect x="54" y="114" width="44" height="32" rx="6" fill="#0EA5E9"/><text x="76" y="135" text-anchor="middle" class="mono" font-size="11" font-weight="900" fill="#FFFFFF">Net A</text>
+      <rect x="114" y="102" width="48" height="56" rx="8" fill="#7C3AED"/><text x="138" y="135" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#FFFFFF">⇄</text>
+      <rect x="178" y="114" width="44" height="32" rx="6" fill="#F97316"/><text x="200" y="135" text-anchor="middle" class="mono" font-size="11" font-weight="900" fill="#FFFFFF">Net B</text>
+      <text x="138" y="210" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#6D28D9">Protocol Translator</text>
+      <text x="138" y="236" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">Translates between</text>
+      <text x="138" y="256" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F2A56">different-protocol</text>
+      <text x="138" y="276" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">networks safely!</text>
+      <rect x="28" y="316" width="220" height="46" rx="12" fill="#EDE9FE"/>
+      <text x="138" y="344" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#6D28D9">Handles PAT &amp; conversion</text>
+      <text x="138" y="406" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#6D28D9">Entry / Exit Door</text>
+    </g>
+
+    <!-- Connector arrows between devices -->
+    <g stroke="#64748B" stroke-width="3" marker-end="url(#arrN)">
+      <line x1="278" y1="222" x2="302" y2="222"/>
+      <line x1="585" y1="222" x2="609" y2="222"/>
+      <line x1="892" y1="222" x2="916" y2="222"/>
+      <line x1="1199" y1="222" x2="1223" y2="222"/>
+    </g>
+  </g>
+
+  <!-- ==================== NIC SIDE NOTE STRIP ==================== -->
+  <g transform="translate(48, 616)">
+    <rect width="1504" height="68" rx="14" fill="#0F2A56" filter="url(#sh)"/>
+    <rect x="22" y="16" width="124" height="36" rx="10" fill="#F97316"/>
+    <text x="84" y="39" text-anchor="middle" class="sans" font-size="12.5" font-weight="900" fill="#FFFFFF">BONUS: NIC</text>
+    <text x="172" y="39" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">
+      Every PC or phone also needs a <tspan fill="#7DD3FC">Network Interface Card (NIC)</tspan> — built right onto modern motherboards, each with a unique <tspan fill="#86EFAC">MAC address</tspan>!
+    </text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">A <tspan font-weight="700">Switch</tspan> keeps local LAN traffic smartly separated</text>
+    <text x="20" y="90" class="sans ep-txt">by MAC address. A <tspan font-weight="700">Router</tspan> reads IP addresses to</text>
+    <text x="20" y="112" class="sans ep-txt">pick the fastest route across the Internet. A</text>
+    <text x="20" y="134" class="sans ep-txt"><tspan font-weight="700">Gateway</tspan> translates incompatible protocols.</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Your home <tspan font-weight="700">Wi-Fi router</tspan> is actually a combo box:</text>
+    <text x="527" y="90" class="sans ep-txt">it acts as a <tspan font-weight="700">switch</tspan> for your home devices,</text>
+    <text x="527" y="112" class="sans ep-txt">a <tspan font-weight="700">router</tspan> toward your ISP, and a <tspan font-weight="700">gateway</tspan> if it</text>
+    <text x="527" y="134" class="sans ep-txt">bridges different network types!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Hub shouts · Switch targets · Router routes.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Same protocol = Router. Different protocol = Gateway.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Next: The 6 Network Topologies (CH2-22)!</text>
+  </g>
+</svg>

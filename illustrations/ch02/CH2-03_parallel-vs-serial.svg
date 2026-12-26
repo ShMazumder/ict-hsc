@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0EA5E9"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-03</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.1.4  (pp. 44–45)</text>
+
+  <text x="48" y="98" class="sans title">Parallel vs. Serial Data Transmission</text>
+  <text x="48" y="124" class="sans subtitle">Sending 8 bits side-by-side on a multi-lane highway, or single-file through one clean tunnel!</text>
+
+  <!-- ==================== TOP: PARALLEL TRANSMISSION ==================== -->
+  <g transform="translate(48, 150)">
+    <rect width="1100" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="224" rx="4" fill="#0EA5E9"/>
+    <text x="30" y="38" class="sans" font-size="19" font-weight="900" fill="#0369A1">1. Parallel Transmission  (8 wires side-by-side)</text>
+    <rect x="780" y="16" width="296" height="28" rx="14" fill="#E0F2FE"/>
+    <text x="928" y="35" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0369A1">ALL 8 bits arrive in 1 clock pulse!</text>
+
+    <!-- Sender Box -->
+    <rect x="44" y="64" width="144" height="172" rx="14" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+    <text x="116" y="144" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">SENDER</text>
+    <text x="116" y="166" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">CPU / PC</text>
+
+    <!-- 8 Parallel Wires with bits: 1 0 1 1 0 0 1 0 -->
+    <g font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="900" text-anchor="middle">
+      <line x1="188" y1="74" x2="884" y2="74" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="64" width="28" height="18" rx="4" fill="#E0F2FE"/><text x="534" y="77" fill="#0369A1">1</text>
+      <line x1="188" y1="95" x2="884" y2="95" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="85" width="28" height="18" rx="4" fill="#F1F5F9"/><text x="534" y="98" fill="#475569">0</text>
+      <line x1="188" y1="116" x2="884" y2="116" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="106" width="28" height="18" rx="4" fill="#E0F2FE"/><text x="534" y="119" fill="#0369A1">1</text>
+      <line x1="188" y1="137" x2="884" y2="137" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="127" width="28" height="18" rx="4" fill="#E0F2FE"/><text x="534" y="140" fill="#0369A1">1</text>
+      <line x1="188" y1="158" x2="884" y2="158" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="148" width="28" height="18" rx="4" fill="#F1F5F9"/><text x="534" y="161" fill="#475569">0</text>
+      <line x1="188" y1="179" x2="884" y2="179" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="169" width="28" height="18" rx="4" fill="#F1F5F9"/><text x="534" y="182" fill="#475569">0</text>
+      <line x1="188" y1="200" x2="884" y2="200" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="190" width="28" height="18" rx="4" fill="#E0F2FE"/><text x="534" y="203" fill="#0369A1">1</text>
+      <line x1="188" y1="221" x2="884" y2="221" stroke="#0EA5E9" stroke-width="2.2" marker-end="url(#arrB)"/><rect x="520" y="211" width="28" height="18" rx="4" fill="#F1F5F9"/><text x="534" y="224" fill="#475569">0</text>
+    </g>
+
+    <!-- Receiver Box -->
+    <rect x="892" y="64" width="144" height="172" rx="14" fill="#0F2A56" stroke="#0EA5E9" stroke-width="3"/>
+    <text x="964" y="144" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">RECEIVER</text>
+    <text x="964" y="166" text-anchor="middle" class="mono" font-size="12" fill="#7DD3FC">RAM / Printer</text>
+
+    <text x="534" y="248" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#475569">Fast &amp; wide — but costly and prone to wire interference (skew) over long distances!</text>
+  </g>
+
+  <!-- ==================== BOTTOM: SERIAL TRANSMISSION ==================== -->
+  <g transform="translate(48, 428)">
+    <rect width="1100" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="220" rx="4" fill="#7C3AED"/>
+    <text x="30" y="38" class="sans" font-size="19" font-weight="900" fill="#6D28D9">2. Serial Transmission  (1 wire, single-file!)</text>
+    <rect x="780" y="16" width="296" height="28" rx="14" fill="#EDE9FE"/>
+    <text x="928" y="35" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#5B21B6">1 bit per tick · Zero skew · Long range!</text>
+
+    <!-- Sender -->
+    <rect x="44" y="80" width="144" height="114" rx="14" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+    <text x="116" y="132" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">SENDER</text>
+    <text x="116" y="154" text-anchor="middle" class="mono" font-size="12" fill="#C4B5FD">PC / Server</text>
+
+    <!-- Single Tunnel Wire + marching bit pills -->
+    <line x1="188" y1="137" x2="884" y2="137" stroke="#7C3AED" stroke-width="6" marker-end="url(#arrP)"/>
+    <g transform="translate(228, 117)" font-family="SF Mono, Menlo, monospace" font-size="14.5" font-weight="900" text-anchor="middle">
+      <rect x="0" y="0" width="46" height="40" rx="10" fill="#F1F5F9" stroke="#7C3AED" stroke-width="2"/><text x="23" y="25" fill="#475569">0</text>
+      <rect x="76" y="0" width="46" height="40" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="99" y="25" fill="#5B21B6">1</text>
+      <rect x="152" y="0" width="46" height="40" rx="10" fill="#F1F5F9" stroke="#7C3AED" stroke-width="2"/><text x="175" y="25" fill="#475569">0</text>
+      <rect x="228" y="0" width="46" height="40" rx="10" fill="#F1F5F9" stroke="#7C3AED" stroke-width="2"/><text x="251" y="25" fill="#475569">0</text>
+      <rect x="304" y="0" width="46" height="40" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="327" y="25" fill="#5B21B6">1</text>
+      <rect x="380" y="0" width="46" height="40" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="403" y="25" fill="#5B21B6">1</text>
+      <rect x="456" y="0" width="46" height="40" rx="10" fill="#F1F5F9" stroke="#7C3AED" stroke-width="2"/><text x="479" y="25" fill="#475569">0</text>
+      <rect x="532" y="0" width="46" height="40" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="555" y="25" fill="#5B21B6">1</text>
+    </g>
+    <text x="534" y="180" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#6D28D9">Direction of travel →   (8 bits take 8 ticks)</text>
+
+    <!-- Receiver -->
+    <rect x="892" y="80" width="144" height="114" rx="14" fill="#0F2A56" stroke="#7C3AED" stroke-width="3"/>
+    <text x="964" y="132" text-anchor="middle" class="sans" font-size="17" font-weight="900" fill="#FFFFFF">RECEIVER</text>
+    <text x="964" y="154" text-anchor="middle" class="mono" font-size="12" fill="#C4B5FD">USB / Network</text>
+
+    <text x="534" y="232" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#475569">Cheaper, cleaner, less noise — used in USB, Ethernet, optical fiber &amp; the Internet!</text>
+  </g>
+
+  <!-- ==================== RIGHT: CLEAN HIERARCHY TREE (Fixes Fig. 2.3!) ==================== -->
+  <g transform="translate(1168, 150)">
+    <rect width="384" height="534" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="0" width="384" height="8" rx="4" fill="#0D9488"/>
+    <text x="24" y="38" class="sans" font-size="16.5" font-weight="900" fill="#0F2A56">3. Clean Hierarchy Tree</text>
+    <text x="24" y="58" class="sans" font-size="11.5" font-weight="600" fill="#64748B">Clarifies Textbook Fig. 2.3 ("3 Types" label quirk)</text>
+
+    <!-- Root -->
+    <rect x="46" y="84" width="292" height="44" rx="12" fill="#0F2A56"/>
+    <text x="192" y="111" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#FFFFFF">Data Transmission Methods</text>
+
+    <!-- Branches -->
+    <line x1="192" y1="128" x2="192" y2="152" stroke="#64748B" stroke-width="2.5"/>
+    <line x1="96" y1="152" x2="288" y2="152" stroke="#64748B" stroke-width="2.5"/>
+    <line x1="96" y1="152" x2="96" y2="174" stroke="#0EA5E9" stroke-width="2.5"/>
+    <line x1="288" y1="152" x2="288" y2="174" stroke="#7C3AED" stroke-width="2.5"/>
+
+    <!-- Parallel box -->
+    <rect x="26" y="174" width="140" height="56" rx="12" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/>
+    <text x="96" y="199" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#0369A1">Parallel</text>
+    <text x="96" y="218" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#0284C7">Many wires</text>
+
+    <!-- Serial box -->
+    <rect x="218" y="174" width="140" height="56" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+    <text x="288" y="199" text-anchor="middle" class="sans" font-size="14" font-weight="900" fill="#6D28D9">Serial</text>
+    <text x="288" y="218" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#5B21B6">1 wire (3 sync types)</text>
+
+    <!-- Serial's 3 children (See CH2-04!) -->
+    <line x1="288" y1="230" x2="288" y2="410" stroke="#7C3AED" stroke-width="2.5"/>
+    <line x1="288" y1="278" x2="246" y2="278" stroke="#7C3AED" stroke-width="2.5"/>
+    <line x1="288" y1="344" x2="246" y2="344" stroke="#7C3AED" stroke-width="2.5"/>
+    <line x1="288" y1="410" x2="246" y2="410" stroke="#7C3AED" stroke-width="2.5"/>
+
+    <rect x="30" y="252" width="216" height="52" rx="11" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.8"/>
+    <text x="138" y="274" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#15803D">Asynchronous</text>
+    <text x="138" y="292" text-anchor="middle" class="sans" font-size="11" fill="#166534">Char by char, uneven gaps</text>
+
+    <rect x="30" y="318" width="216" height="52" rx="11" fill="#FFF7ED" stroke="#F97316" stroke-width="1.8"/>
+    <text x="138" y="340" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#C2410C">Synchronous</text>
+    <text x="138" y="358" text-anchor="middle" class="sans" font-size="11" fill="#9A3412">Block stream + clock ticks</text>
+
+    <rect x="30" y="384" width="216" height="52" rx="11" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <text x="138" y="406" text-anchor="middle" class="sans" font-size="13.5" font-weight="900" fill="#0F766E">Isochronous</text>
+    <text x="138" y="424" text-anchor="middle" class="sans" font-size="11" fill="#115E59">Fixed intervals (live calls)</text>
+
+    <rect x="28" y="460" width="328" height="48" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="192" y="489" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0F2A56">See next slide: CH2-04 Timing Strip →</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt"><tspan font-weight="700">Parallel</tspan> sends 8 bits together over 8 wires —</text>
+    <text x="20" y="90" class="sans ep-txt">great inside short cables, but wires interfere over</text>
+    <text x="20" y="112" class="sans ep-txt">distance. <tspan font-weight="700">Serial</tspan> sends bits one after another down</text>
+    <text x="20" y="134" class="sans ep-txt">a single wire, avoiding crosstalk across kilometers!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt"><tspan font-weight="700">Parallel:</tspan> Old wide ribbon printer cables and</text>
+    <text x="527" y="90" class="sans ep-txt">internal CPU-to-RAM data buses (centimeters).</text>
+    <text x="527" y="114" class="sans ep-txt"><tspan font-weight="700">Serial:</tspan> Modern <tspan font-weight="700">USB, SATA, HDMI, Wi-Fi</tspan>, and</text>
+    <text x="527" y="134" class="sans ep-txt">undersea fiber optic cables spanning oceans!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Short distance = Parallel. Long = Serial.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Even USB ("Universal Serial Bus") beat parallel</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">cables by being cheaper, thinner &amp; faster!</text>
+  </g>
+</svg>

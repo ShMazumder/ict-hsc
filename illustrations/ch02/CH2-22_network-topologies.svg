@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrRing" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-22</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1312" y="28" width="240" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1432" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.5.6  (pp. 67–71)</text>
+
+  <text x="48" y="98" class="sans title">The 6 Network Topologies Master Sheet</text>
+  <text x="48" y="124" class="sans subtitle">Corrected layouts: Bus terminators, Ring directional arrows, top-down Tree &amp; full 6-node Mesh (15 links)!</text>
+
+  <!-- ==================== 3x2 GRID (w=484, h=256, gap=26) ==================== -->
+  <!-- 1. BUS TOPOLOGY -->
+  <g transform="translate(48, 150)">
+    <rect width="484" height="256" rx="16" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2" filter="url(#sh)"/>
+    <rect width="484" height="40" rx="16" fill="#E0F2FE"/><rect y="26" width="484" height="14" fill="#E0F2FE"/>
+    <text x="20" y="26" class="sans" font-size="16" font-weight="900" fill="#0369A1">1. Bus Topology</text>
+    <text x="464" y="25" text-anchor="end" class="sans" font-size="11" font-weight="800" fill="#DC2626">★ Terminators added!</text>
+
+    <!-- Single Backbone + Red T Terminators -->
+    <line x1="66" y1="128" x2="418" y2="128" stroke="#0F2A56" stroke-width="6"/>
+    <!-- Left Terminator T -->
+    <rect x="46" y="110" width="20" height="36" rx="4" fill="#EF4444"/>
+    <text x="56" y="133" text-anchor="middle" class="mono" font-size="14" font-weight="900" fill="#FFFFFF">T</text>
+    <!-- Right Terminator T -->
+    <rect x="418" y="110" width="20" height="36" rx="4" fill="#EF4444"/>
+    <text x="428" y="133" text-anchor="middle" class="mono" font-size="14" font-weight="900" fill="#FFFFFF">T</text>
+    <!-- 4 Drop lines & Nodes -->
+    <g stroke="#0EA5E9" stroke-width="3">
+      <line x1="126" y1="128" x2="126" y2="86"/><line x1="208" y1="128" x2="208" y2="170"/>
+      <line x1="290" y1="128" x2="290" y2="86"/><line x1="364" y1="128" x2="364" y2="170"/>
+    </g>
+    <g fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2.5">
+      <circle cx="126" cy="82" r="14"/><circle cx="208" cy="174" r="14"/>
+      <circle cx="290" cy="82" r="14"/><circle cx="364" cy="174" r="14"/>
+    </g>
+    <text x="242" y="218" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803D">✓ Cheap &amp; simple cable run</text>
+    <text x="242" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#B91C1C">✗ Backbone break kills ALL nodes!</text>
+  </g>
+
+  <!-- 2. RING TOPOLOGY -->
+  <g transform="translate(558, 150)">
+    <rect width="484" height="256" rx="16" fill="#FFFFFF" stroke="#F97316" stroke-width="2" filter="url(#sh)"/>
+    <rect width="484" height="40" rx="16" fill="#FFEDD5"/><rect y="26" width="484" height="14" fill="#FFEDD5"/>
+    <text x="20" y="26" class="sans" font-size="16" font-weight="900" fill="#C2410C">2. Ring Topology</text>
+    <text x="464" y="25" text-anchor="end" class="sans" font-size="11" font-weight="800" fill="#C2410C">★ One-way arrows added!</text>
+
+    <!-- Circle + 4 clockwise arrows between 4 nodes -->
+    <circle cx="242" cy="126" r="56" fill="none" stroke="#FDBA74" stroke-width="3.5" stroke-dasharray="6 4"/>
+    <path d="M258,72 A56,56 0 0,1 294,108" fill="none" stroke="#F97316" stroke-width="4" marker-end="url(#arrRing)"/>
+    <path d="M296,142 A56,56 0 0,1 260,178" fill="none" stroke="#F97316" stroke-width="4" marker-end="url(#arrRing)"/>
+    <path d="M226,180 A56,56 0 0,1 190,144" fill="none" stroke="#F97316" stroke-width="4" marker-end="url(#arrRing)"/>
+    <path d="M188,110 A56,56 0 0,1 224,74" fill="none" stroke="#F97316" stroke-width="4" marker-end="url(#arrRing)"/>
+    <!-- 4 nodes -->
+    <g fill="#F97316" stroke="#FFFFFF" stroke-width="3">
+      <circle cx="242" cy="70" r="15"/><circle cx="298" cy="126" r="15"/>
+      <circle cx="242" cy="182" r="15"/><circle cx="186" cy="126" r="15"/>
+    </g>
+    <text x="242" y="131" text-anchor="middle" class="mono" font-size="11" font-weight="900" fill="#C2410C">TOKEN</text>
+    <text x="242" y="218" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803D">✓ Equal turns, zero collisions</text>
+    <text x="242" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#B91C1C">✗ 1 dead node or cut breaks ring!</text>
+  </g>
+
+  <!-- 3. STAR TOPOLOGY -->
+  <g transform="translate(1068, 150)">
+    <rect width="484" height="256" rx="16" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" filter="url(#sh)"/>
+    <rect width="484" height="40" rx="16" fill="#CCFBF1"/><rect y="26" width="484" height="14" fill="#CCFBF1"/>
+    <text x="20" y="26" class="sans" font-size="16" font-weight="900" fill="#0F766E">3. Star Topology</text>
+    <text x="464" y="25" text-anchor="end" class="sans" font-size="11" font-weight="800" fill="#0F766E">Most common LAN!</text>
+
+    <!-- 5 Spokes from central Switch -->
+    <g stroke="#0D9488" stroke-width="3.2">
+      <line x1="242" y1="128" x2="242" y2="68"/>
+      <line x1="242" y1="128" x2="318" y2="102"/>
+      <line x1="242" y1="128" x2="294" y2="180"/>
+      <line x1="242" y1="128" x2="190" y2="180"/>
+      <line x1="242" y1="128" x2="166" y2="102"/>
+    </g>
+    <rect x="208" y="108" width="68" height="40" rx="10" fill="#0F2A56" stroke="#0D9488" stroke-width="3"/>
+    <text x="242" y="132" text-anchor="middle" class="mono" font-size="11" font-weight="900" fill="#5EEAD4">SWITCH</text>
+    <g fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5">
+      <circle cx="242" cy="68" r="14"/><circle cx="318" cy="102" r="14"/>
+      <circle cx="294" cy="180" r="14"/><circle cx="190" cy="180" r="14"/><circle cx="166" cy="102" r="14"/>
+    </g>
+    <text x="242" y="218" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803D">✓ 1 broken cable won't stop others</text>
+    <text x="242" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#B91C1C">✗ Central hub/switch failure kills ALL!</text>
+  </g>
+
+  <!-- 4. TREE TOPOLOGY (TOP-DOWN!) -->
+  <g transform="translate(48, 428)">
+    <rect width="484" height="256" rx="16" fill="#FFFFFF" stroke="#16A34A" stroke-width="2" filter="url(#sh)"/>
+    <rect width="484" height="40" rx="16" fill="#DCFCE7"/><rect y="26" width="484" height="14" fill="#DCFCE7"/>
+    <text x="20" y="26" class="sans" font-size="16" font-weight="900" fill="#15803D">4. Tree Topology</text>
+    <text x="464" y="25" text-anchor="end" class="sans" font-size="11" font-weight="800" fill="#15803D">★ Top-down fixed!</text>
+
+    <!-- Root -> 2 Hubs -> 4 Leaves -->
+    <g stroke="#16A34A" stroke-width="3">
+      <line x1="242" y1="74" x2="146" y2="126"/><line x1="242" y1="74" x2="338" y2="126"/>
+      <line x1="146" y1="126" x2="96" y2="178"/><line x1="146" y1="126" x2="196" y2="178"/>
+      <line x1="338" y1="126" x2="288" y2="178"/><line x1="338" y1="126" x2="388" y2="178"/>
+    </g>
+    <rect x="200" y="56" width="84" height="32" rx="8" fill="#0F2A56" stroke="#16A34A" stroke-width="2.5"/>
+    <text x="242" y="76" text-anchor="middle" class="mono" font-size="11" font-weight="900" fill="#86EFAC">ROOT</text>
+    <rect x="116" y="112" width="60" height="28" rx="7" fill="#16A34A"/><text x="146" y="130" text-anchor="middle" class="mono" font-size="10.5" font-weight="900" fill="#FFFFFF">HUB A</text>
+    <rect x="308" y="112" width="60" height="28" rx="7" fill="#16A34A"/><text x="338" y="130" text-anchor="middle" class="mono" font-size="10.5" font-weight="900" fill="#FFFFFF">HUB B</text>
+    <g fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5">
+      <circle cx="96" cy="178" r="13"/><circle cx="196" cy="178" r="13"/>
+      <circle cx="288" cy="178" r="13"/><circle cx="388" cy="178" r="13"/>
+    </g>
+    <text x="242" y="218" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803D">✓ Easy to expand by departments</text>
+    <text x="242" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#B91C1C">✗ Root failure kills entire network!</text>
+  </g>
+
+  <!-- 5. MESH TOPOLOGY (6 nodes, 15 links!) -->
+  <g transform="translate(558, 428)">
+    <rect width="484" height="256" rx="16" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" filter="url(#sh)"/>
+    <rect width="484" height="40" rx="16" fill="#EDE9FE"/><rect y="26" width="484" height="14" fill="#EDE9FE"/>
+    <text x="20" y="26" class="sans" font-size="16" font-weight="900" fill="#6D28D9">5. Mesh Topology (Full)</text>
+    <text x="464" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="900" fill="#5B21B6">n(n−1)/2 = 15 links</text>
+
+    <!-- Hexagon vertices around (242, 126) r=60: (242,66) (294,96) (294,156) (242,186) (190,156) (190,96) -->
+    <!-- All 15 complete graph edges! -->
+    <g stroke="#7C3AED" stroke-width="1.8" opacity="0.65">
+      <line x1="242" y1="66" x2="294" y2="96"/><line x1="242" y1="66" x2="294" y2="156"/><line x1="242" y1="66" x2="242" y2="186"/><line x1="242" y1="66" x2="190" y2="156"/><line x1="242" y1="66" x2="190" y2="96"/>
+      <line x1="294" y1="96" x2="294" y2="156"/><line x1="294" y1="96" x2="242" y2="186"/><line x1="294" y1="96" x2="190" y2="156"/><line x1="294" y1="96" x2="190" y2="96"/>
+      <line x1="294" y1="156" x2="242" y2="186"/><line x1="294" y1="156" x2="190" y2="156"/><line x1="294" y1="156" x2="190" y2="96"/>
+      <line x1="242" y1="186" x2="190" y2="156"/><line x1="242" y1="186" x2="190" y2="96"/>
+      <line x1="190" y1="156" x2="190" y2="96"/>
+    </g>
+    <g fill="#7C3AED" stroke="#FFFFFF" stroke-width="2.5">
+      <circle cx="242" cy="66" r="12"/><circle cx="294" cy="96" r="12"/><circle cx="294" cy="156" r="12"/>
+      <circle cx="242" cy="186" r="12"/><circle cx="190" cy="156" r="12"/><circle cx="190" cy="96" r="12"/>
+    </g>
+    <text x="242" y="218" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803D">✓ Best fault tolerance (backup paths!)</text>
+    <text x="242" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#B91C1C">✗ Most expensive &amp; lots of cabling</text>
+  </g>
+
+  <!-- 6. HYBRID TOPOLOGY -->
+  <g transform="translate(1068, 428)">
+    <rect width="484" height="256" rx="16" fill="#FFFFFF" stroke="#0F2A56" stroke-width="2" filter="url(#sh)"/>
+    <rect width="484" height="40" rx="16" fill="#0F2A56"/><rect y="26" width="484" height="14" fill="#0F2A56"/>
+    <text x="20" y="26" class="sans" font-size="16" font-weight="900" fill="#FFFFFF">6. Hybrid Topology</text>
+    <text x="464" y="25" text-anchor="end" class="sans" font-size="11" font-weight="800" fill="#7DD3FC">Star + Ring + Bus</text>
+
+    <!-- Bus backbone joining Star (left) & Ring (right) -->
+    <line x1="126" y1="126" x2="354" y2="126" stroke="#0F2A56" stroke-width="5"/>
+    <!-- Left Mini Star -->
+    <g stroke="#0D9488" stroke-width="2.5">
+      <line x1="114" y1="126" x2="72" y2="88"/><line x1="114" y1="126" x2="72" y2="164"/>
+      <line x1="114" y1="126" x2="144" y2="84"/>
+    </g>
+    <rect x="96" y="112" width="36" height="28" rx="6" fill="#0D9488"/>
+    <circle cx="72" cy="88" r="10" fill="#0D9488"/><circle cx="72" cy="164" r="10" fill="#0D9488"/><circle cx="144" cy="84" r="10" fill="#0D9488"/>
+    <text x="108" y="192" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#0F766E">STAR</text>
+
+    <text x="242" y="116" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#0F2A56">BUS</text>
+
+    <!-- Right Mini Ring -->
+    <circle cx="378" cy="126" r="38" fill="none" stroke="#F97316" stroke-width="3"/>
+    <circle cx="340" cy="126" r="10" fill="#F97316"/><circle cx="378" cy="88" r="10" fill="#F97316"/>
+    <circle cx="416" cy="126" r="10" fill="#F97316"/><circle cx="378" cy="164" r="10" fill="#F97316"/>
+    <text x="378" y="192" text-anchor="middle" class="sans" font-size="11" font-weight="900" fill="#C2410C">RING</text>
+
+    <text x="242" y="218" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#15803D">✓ Flexible, scalable for huge orgs</text>
+    <text x="242" y="238" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#475569">Example: The global Internet!</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt"><tspan font-weight="700">Topology</tspan> is the physical map of how cables and</text>
+    <text x="20" y="90" class="sans ep-txt">computers connect. Each shape trades off cable</text>
+    <text x="20" y="112" class="sans ep-txt">cost, ease of adding PCs, and what happens when</text>
+    <text x="20" y="134" class="sans ep-txt">one single cable or switch stops working!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Your college lab uses <tspan font-weight="700">Star</tspan> (every PC wired to one</text>
+    <text x="527" y="90" class="sans ep-txt">switch). A multi-building university forms a <tspan font-weight="700">Tree</tspan>.</text>
+    <text x="527" y="112" class="sans ep-txt">Core bank servers add <tspan font-weight="700">Mesh</tspan> links so downtime</text>
+    <text x="527" y="134" class="sans ep-txt">stays zero — and the Internet is <tspan font-weight="700">Hybrid</tspan>!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Mesh cables = n(n−1) ÷ 2.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">For 6 PCs: 6 × 5 ÷ 2 = 15 cables!</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Bus needs Terminators; Ring passes tokens one way.</text>
+  </g>
+</svg>

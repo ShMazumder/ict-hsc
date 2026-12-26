@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 34px; font-weight: 900; fill: #0F2A56; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #475569; }
+      .ep-hdr { font-size: 12.5px; font-weight: 900; letter-spacing: 0.7px; }
+      .ep-txt { font-size: 13px; font-weight: 500; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#0F2A56" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7FAFC"/>
+  <rect x="0" y="0" width="540" height="8" fill="#0EA5E9"/>
+  <rect x="540" y="0" width="320" height="8" fill="#0D9488"/>
+  <rect x="860" y="0" width="240" height="8" fill="#16A34A"/>
+  <rect x="1100" y="0" width="260" height="8" fill="#F97316"/>
+  <rect x="1360" y="0" width="240" height="8" fill="#7C3AED"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="102" height="30" rx="8" fill="#0F2A56"/>
+  <text x="99" y="48" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FFFFFF">CH2-11</text>
+  <text x="166" y="48" class="sans" font-size="13.5" font-weight="700" fill="#0D9488">CHAPTER 2  ·  COMMUNICATION SYSTEMS &amp; NETWORKING</text>
+  <rect x="1328" y="28" width="224" height="30" rx="15" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="1440" y="48" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0369A1">§2.2.1  (pp. 50–51)</text>
+
+  <text x="48" y="98" class="sans title">Single-Mode vs. Multi-Mode Optical Fiber</text>
+  <text x="48" y="124" class="sans subtitle">Why a thinner glass core keeps laser pulses razor-sharp across hundreds of kilometers — zero pulse smearing!</text>
+
+  <!-- ==================== TOP: SINGLE-MODE FIBER ==================== -->
+  <g transform="translate(48, 152)">
+    <rect width="1504" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="220" rx="4" fill="#0EA5E9"/>
+    <text x="32" y="38" class="sans" font-size="20" font-weight="900" fill="#0369A1">1. Single-Mode Fiber (SMF)  —  Core: 8–12 µm</text>
+    <rect x="1156" y="14" width="320" height="28" rx="14" fill="#E0F2FE"/>
+    <text x="1316" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#0369A1">Long distance · Fastest · Laser source</text>
+
+    <!-- Index Profile on left -->
+    <g transform="translate(40, 62)">
+      <text x="58" y="12" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#475569">Index Profile</text>
+      <rect x="8" y="22" width="100" height="128" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <polyline fill="none" stroke="#0EA5E9" stroke-width="3" points="28,28 28,74 88,74 88,96 28,96 28,144"/>
+      <text x="58" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369A1">Step (thin core)</text>
+    </g>
+
+    <!-- Input Sharp Pulse -->
+    <g transform="translate(184, 96)">
+      <text x="54" y="-6" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0F2A56">Input Pulse</text>
+      <line x1="8" y1="74" x2="100" y2="74" stroke="#94A3B8" stroke-width="2"/>
+      <path d="M22,74 Q54,-12 86,74" fill="#EF4444" opacity="0.25" stroke="#EF4444" stroke-width="3"/>
+      <text x="54" y="96" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#DC2626">Sharp!</text>
+    </g>
+
+    <!-- Fiber Tube: Thick cladding + ultra-thin core -->
+    <g transform="translate(304, 80)">
+      <rect x="0" y="0" width="840" height="128" rx="10" fill="#334155"/>
+      <rect x="0" y="54" width="840" height="20" fill="#BAE6FD"/>
+      <!-- 1 single straight laser ray -->
+      <line x1="0" y1="64" x2="840" y2="64" stroke="#EF4444" stroke-width="4.5"/>
+      <text x="420" y="34" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#E2E8F0">Cladding (125 µm outer)</text>
+      <text x="420" y="106" text-anchor="middle" class="mono" font-size="12.5" font-weight="900" fill="#7DD3FC">1 straight ray  →  all light arrives together!</text>
+    </g>
+
+    <!-- Output Sharp Pulse -->
+    <g transform="translate(1174, 96)">
+      <text x="54" y="-6" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0F2A56">Output Pulse</text>
+      <line x1="8" y1="74" x2="100" y2="74" stroke="#94A3B8" stroke-width="2"/>
+      <path d="M22,74 Q54,-8 86,74" fill="#16A34A" opacity="0.28" stroke="#16A34A" stroke-width="3"/>
+      <text x="54" y="96" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#15803D">Still Sharp ✓</text>
+    </g>
+
+    <!-- Use Badge -->
+    <rect x="1312" y="96" width="164" height="86" rx="12" fill="#EFF6FF" stroke="#0EA5E9" stroke-width="1.8"/>
+    <text x="1394" y="124" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#0369A1">BEST FOR:</text>
+    <text x="1394" y="146" text-anchor="middle" class="sans" font-size="12" fill="#334155">Cities, undersea</text>
+    <text x="1394" y="164" text-anchor="middle" class="sans" font-size="12" fill="#334155">cables &amp; ISP links</text>
+  </g>
+
+  <!-- ==================== BOTTOM: MULTI-MODE FIBER ==================== -->
+  <g transform="translate(48, 428)">
+    <rect width="1504" height="256" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#sh)"/>
+    <rect x="0" y="18" width="8" height="220" rx="4" fill="#F97316"/>
+    <text x="32" y="38" class="sans" font-size="20" font-weight="900" fill="#C2410C">2. Multi-Mode Fiber (MMF)  —  Core: 50–100 µm</text>
+    <rect x="1156" y="14" width="320" height="28" rx="14" fill="#FFEDD5"/>
+    <text x="1316" y="33" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#C2410C">Short distance · Cheaper · LED source</text>
+
+    <!-- Index Profile -->
+    <g transform="translate(40, 62)">
+      <text x="58" y="12" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#475569">Index Profile</text>
+      <rect x="8" y="22" width="100" height="128" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <polyline fill="none" stroke="#F97316" stroke-width="3" points="28,28 28,46 88,46 88,124 28,124 28,144"/>
+      <text x="58" y="168" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#C2410C">Wide core</text>
+    </g>
+
+    <!-- Input Sharp Pulse -->
+    <g transform="translate(184, 96)">
+      <text x="54" y="-6" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0F2A56">Input Pulse</text>
+      <line x1="8" y1="74" x2="100" y2="74" stroke="#94A3B8" stroke-width="2"/>
+      <path d="M22,74 Q54,-12 86,74" fill="#EF4444" opacity="0.25" stroke="#EF4444" stroke-width="3"/>
+      <text x="54" y="96" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#DC2626">Sharp!</text>
+    </g>
+
+    <!-- Fiber Tube: Wide core + 3 rays bouncing -->
+    <g transform="translate(304, 80)">
+      <rect x="0" y="0" width="840" height="128" rx="10" fill="#334155"/>
+      <rect x="0" y="24" width="840" height="80" fill="#FEF3C7"/>
+      <!-- Ray 1: Straight -->
+      <line x1="0" y1="64" x2="840" y2="64" stroke="#16A34A" stroke-width="3.2"/>
+      <!-- Ray 2: Shallow bounce -->
+      <polyline fill="none" stroke="#0EA5E9" stroke-width="3.2" points="0,64 210,26 420,102 630,26 840,64"/>
+      <!-- Ray 3: Steep bounce (longest path!) -->
+      <polyline fill="none" stroke="#EF4444" stroke-width="3.2" points="0,64 105,102 210,26 315,102 420,26 525,102 630,26 735,102 840,64"/>
+      <text x="420" y="16" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#E2E8F0">Cladding</text>
+      <text x="420" y="121" text-anchor="middle" class="mono" font-size="11.5" font-weight="900" fill="#FDBA74">3 paths = different arrival times (Modal Dispersion!)</text>
+    </g>
+
+    <!-- Output Smeared Pulse -->
+    <g transform="translate(1174, 96)">
+      <text x="54" y="-6" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#0F2A56">Output Pulse</text>
+      <line x1="8" y1="74" x2="100" y2="74" stroke="#94A3B8" stroke-width="2"/>
+      <path d="M6,74 Q54,28 102,74" fill="#F97316" opacity="0.32" stroke="#F97316" stroke-width="3"/>
+      <text x="54" y="96" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#C2410C">Smeared ⚠</text>
+    </g>
+
+    <rect x="1312" y="96" width="164" height="86" rx="12" fill="#FFF7ED" stroke="#F97316" stroke-width="1.8"/>
+    <text x="1394" y="124" text-anchor="middle" class="sans" font-size="12" font-weight="900" fill="#C2410C">BEST FOR:</text>
+    <text x="1394" y="146" text-anchor="middle" class="sans" font-size="12" fill="#334155">Inside buildings,</text>
+    <text x="1394" y="164" text-anchor="middle" class="sans" font-size="12" fill="#334155">campus LANs</text>
+  </g>
+
+  <!-- ==================== 3-PART EXPLANATION PANEL ==================== -->
+  <g transform="translate(48, 706)">
+    <rect x="0" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" filter="url(#sh)"/>
+    <rect x="0" y="0" width="490" height="36" rx="16" fill="#E0F2FE"/><rect x="0" y="22" width="490" height="14" fill="#E0F2FE"/>
+    <text x="20" y="24" class="sans ep-hdr" fill="#0369A1">HOW IT WORKS</text>
+    <text x="20" y="68" class="sans ep-txt">In <tspan font-weight="700">single-mode</tspan>, the core is so narrow only one</text>
+    <text x="20" y="90" class="sans ep-txt">straight ray fits — pulses stay crisp for 100+ km.</text>
+    <text x="20" y="112" class="sans ep-txt">In <tspan font-weight="700">multi-mode</tspan>, steep rays bounce further and arrive</text>
+    <text x="20" y="134" class="sans ep-txt">slightly late, spreading the pulse out!</text>
+
+    <rect x="507" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" filter="url(#sh)"/>
+    <rect x="507" y="0" width="490" height="36" rx="16" fill="#FFEDD5"/><rect x="507" y="22" width="490" height="14" fill="#FFEDD5"/>
+    <text x="527" y="24" class="sans ep-hdr" fill="#C2410C">REAL-LIFE EXAMPLE</text>
+    <text x="527" y="68" class="sans ep-txt">Think of 3 runners on a track: the straight-line</text>
+    <text x="527" y="90" class="sans ep-txt">runner finishes first while zig-zag runners finish</text>
+    <text x="527" y="112" class="sans ep-txt">later — spreading the group out. That is exactly</text>
+    <text x="527" y="134" class="sans ep-txt">why long-distance ISPs use <tspan font-weight="700">single-mode fiber</tspan>!</text>
+
+    <rect x="1014" y="0" width="490" height="164" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2" filter="url(#sh)"/>
+    <rect x="1014" y="0" width="490" height="36" rx="16" fill="#DCFCE7"/><rect x="1014" y="22" width="490" height="14" fill="#DCFCE7"/>
+    <text x="1034" y="24" class="sans ep-hdr" fill="#15803D">REMEMBER</text>
+    <text x="1034" y="72" class="sans" font-size="14.5" font-weight="800" fill="#0F2A56">Thin core (8–12 µm) = Long &amp; sharp.</text>
+    <text x="1034" y="102" class="sans ep-txt" fill="#166534">Wide core (50–100 µm) = Short, cheaper, LED.</text>
+    <text x="1034" y="124" class="sans ep-txt" fill="#166534">Pulse spreading = "modal dispersion".</text>
+  </g>
+</svg>
