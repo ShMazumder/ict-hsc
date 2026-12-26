@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Source textbook PDF (kept locally only)
+*.pdf
+
+# Backup artifacts
+*_backup.png
